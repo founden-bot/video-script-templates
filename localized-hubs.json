@@ -1,0 +1,57 @@
+{
+  "license": "CC-BY-4.0",
+  "source": "https://yapcam.cc",
+  "updated": "2026-12-09",
+  "mcp_endpoint": "https://yapcam.cc/api/mcp",
+  "script_timer_tool": "https://yapcam.cc/tools/script-timer",
+  "web_teleprompter": "https://yapcam.cc/teleprompter",
+  "localized_app_store_hubs": [
+    {
+      "locale": "es",
+      "language": "Spanish",
+      "hub_url": "https://yapcam.cc/es",
+      "web_prompter_url": "https://yapcam.cc/teleprompter/es",
+      "app_store_url": "https://apps.apple.com/es/app/id6809358324"
+    },
+    {
+      "locale": "it",
+      "language": "Italian",
+      "hub_url": "https://yapcam.cc/it",
+      "web_prompter_url": "https://yapcam.cc/teleprompter/it",
+      "app_store_url": "https://apps.apple.com/it/app/id6809358324"
+    },
+    {
+      "locale": "nl",
+      "language": "Dutch",
+      "hub_url": "https://yapcam.cc/nl",
+      "web_prompter_url": "https://yapcam.cc/teleprompter/nl",
+      "app_store_url": "https://apps.apple.com/nl/app/id6809358324"
+    },
+    {
+      "locale": "pt",
+      "language": "Portuguese",
+      "hub_url": "https://yapcam.cc/pt",
+      "web_prompter_url": "https://yapcam.cc/teleprompter/pt",
+      "app_store_url": "https://apps.apple.com/br/app/id6809358324"
+    },
+    {
+      "locale": "fr",
+      "language": "French",
+      "hub_url": "https://yapcam.cc/fr",
+      "web_prompter_url": "https://yapcam.cc/teleprompter/fr",
+      "app_store_url": "https://apps.apple.com/fr/app/id6809358324"
+    }
+  ],
+  "creator_comparisons": [
+    "https://yapcam.cc/compare/promptsmart",
+    "https://yapcam.cc/compare/bigvu",
+    "https://yapcam.cc/compare/captions",
+    "https://yapcam.cc/compare/elgato",
+    "https://yapcam.cc/compare/descript"
+  ],
+  "creator_workflows": [
+    "https://yapcam.cc/teleprompter-for/iphone-eye-contact-teleprompter",
+    "https://yapcam.cc/teleprompter-for/ipad-desk-teleprompter",
+    "https://yapcam.cc/teleprompter-for/shorts-reels-voice-scroll-setup"
+  ]
+}
