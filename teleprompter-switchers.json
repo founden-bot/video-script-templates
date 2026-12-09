@@ -1,0 +1,421 @@
+{
+  "license": "CC BY 4.0",
+  "publisher": "YapCam",
+  "hub_url": "https://yapcam.cc/vs",
+  "script_timer_url": "https://yapcam.cc/tools/script-timer",
+  "mcp_endpoint": "https://yapcam.cc/api/mcp",
+  "updated": "2026-12-09",
+  "count": 10,
+  "switchers": [
+    {
+      "slug": "bigvu",
+      "url": "https://yapcam.cc/vs/bigvu",
+      "competitor": "BIGVU",
+      "category": "Paid Mobile Studio",
+      "checked_on": "25 November 2026",
+      "verdict": "BIGVU bundles captions, green screen, and social posting starting at $24.99 a month ($89.99 to $139.99 a year), but its App Store page describes a fixed scroll speed you set manually and lists ad tracking linked to you. YapCam focuses on one-take filming: on-device voice-following scroll in 33 languages, 4K recording right under the lens, zero account, and a fraction of the price.",
+      "savings_note": "Save over $200/year vs BIGVU monthly plans when you already edit in CapCut, Premiere, or DaVinci Resolve.",
+      "comparison_rows": [
+        {
+          "criterion": "Voice-following scroll",
+          "them": "Not listed (fixed speed)",
+          "us": "Yes, on-device (33 languages)"
+        },
+        {
+          "criterion": "Pricing (US)",
+          "them": "From $24.99/mo ($89.99-$139.99/yr)",
+          "us": "Free; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        },
+        {
+          "criterion": "Workflow friction",
+          "them": "Account + cloud studio lock-in",
+          "us": "No account; instant 4K camera"
+        },
+        {
+          "criterion": "Watermarks on free",
+          "them": "Paid tiers for full studio",
+          "us": "Never watermarked"
+        },
+        {
+          "criterion": "Privacy & tracking",
+          "them": "Linked data + cross-app tracking",
+          "us": "On-device; zero tracking"
+        }
+      ],
+      "migration_steps": [
+        "Copy your existing script text from BIGVU and paste it into the live pacing studio below.",
+        "Click Auto-format breath lines so sentences stay short right beneath your front lens.",
+        "Email the formatted script pack to yourself or scan the QR code to record in 4K with Follow voice on iPhone or iPad."
+      ]
+    },
+    {
+      "slug": "captions-app",
+      "url": "https://yapcam.cc/vs/captions-app",
+      "competitor": "Captions (Mirage)",
+      "category": "Paid Mobile Studio",
+      "checked_on": "4 December 2026",
+      "verdict": "Captions (by Mirage) is built as a subscription AI post-production studio ($5.99/week, $9.99/month, or $24.99/month Max) with cloud subtitles, dubbing, and AI avatars. If you only need to read scripts naturally on camera without uploading raw footage to cloud servers or paying every month for an AI editor, YapCam gives you on-device Follow voice in 33 languages and clean 4K recording for free to start.",
+      "savings_note": "Keep your raw 4K footage private on-device and skip $65 to $300/year in cloud AI editing subscriptions.",
+      "comparison_rows": [
+        {
+          "criterion": "Voice-following scroll",
+          "them": "Not listed on App Store page",
+          "us": "Yes, on-device (33 languages)"
+        },
+        {
+          "criterion": "Pricing (US)",
+          "them": "$5.99/wk, $9.99/mo, or $24.99/mo",
+          "us": "Free; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        },
+        {
+          "criterion": "Workflow friction",
+          "them": "Account + cloud upload queue",
+          "us": "Instant local 4K camera"
+        },
+        {
+          "criterion": "Eye contact method",
+          "them": "In-app prompter or post AI fix",
+          "us": "Real eyes on lens under camera"
+        },
+        {
+          "criterion": "Privacy & tracking",
+          "them": "Linked video/audio + tracking",
+          "us": "No account; nothing uploaded"
+        }
+      ],
+      "migration_steps": [
+        "Paste your next 60-second Reel, Short, or TikTok draft into the script timer below.",
+        "Set your target slot (30s, 60s, or 90s) and trim dense sentences before hitting record.",
+        "Send the script straight to YapCam on iPhone or iPad to capture real 4K eye contact in one take."
+      ]
+    },
+    {
+      "slug": "elegant-teleprompter",
+      "url": "https://yapcam.cc/vs/elegant-teleprompter",
+      "competitor": "Elegant Teleprompter",
+      "category": "Voice & Pro Teleprompter",
+      "checked_on": "9 December 2026",
+      "verdict": "Elegant Teleprompter is a popular Android-only floating-window teleprompter (free with ads, ~$3.99 Pro) controlled by a fixed scroll speed or Bluetooth remote, with no native iOS app and no voice-following scroll. Creators switching to iPhone, iPad, or desktop browsers get built-in 4K recording, zero ads, and hands-free on-device voice scrolling with YapCam.",
+      "savings_note": "Zero ads, no Bluetooth remote required, and free browser + iPhone recording with Follow voice.",
+      "comparison_rows": [
+        {
+          "criterion": "Voice-following scroll",
+          "them": "No (fixed speed or remote)",
+          "us": "Yes, on-device (33 languages)"
+        },
+        {
+          "criterion": "Platforms",
+          "them": "Android only (no native iOS)",
+          "us": "iPhone, iPad & free Web app"
+        },
+        {
+          "criterion": "Pricing (US)",
+          "them": "Free (ads) / ~$3.99 Pro (Play)",
+          "us": "Free; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        },
+        {
+          "criterion": "Camera recording",
+          "them": "Floats over separate camera app",
+          "us": "Built-in 4K camera + looks"
+        },
+        {
+          "criterion": "Workflow friction",
+          "them": "Needs manual speed or remote",
+          "us": "Hands-free voice tracking"
+        }
+      ],
+      "migration_steps": [
+        "Export or copy your .txt scripts from Google Drive or Elegant Teleprompter.",
+        "Paste a script into the browser rehearsal studio below to check WPM pacing and split long lines.",
+        "Email the formatted pack to your iPhone or iPad to open straight inside YapCam's voice-following camera."
+      ]
+    },
+    {
+      "slug": "promptsmart-pro",
+      "url": "https://yapcam.cc/vs/promptsmart-pro",
+      "competitor": "PromptSmart Pro",
+      "category": "Voice & Pro Teleprompter",
+      "checked_on": "25 November 2026",
+      "verdict": "PromptSmart Pro pioneered voice-tracking teleprompters with offline VoiceTrack, but charges $29.99 before you can try it in full (or $79.99/year in PromptSmart+ for extra languages), limits Pro VoiceTrack to English only, and records HD Selfie Mode rather than a full modern 4K creator camera. YapCam is free to try with unlimited practice, follows 33 languages on-device, and pairs a 4K lens-aligned camera with a free web teleprompter.",
+      "savings_note": "Try voice tracking free before paying anything, and get all 33 languages without $29.99 language packs.",
+      "comparison_rows": [
+        {
+          "criterion": "Voice-following scroll",
+          "them": "VoiceTrack (English only in Pro)",
+          "us": "On-device Follow voice (33 languages)"
+        },
+        {
+          "criterion": "Pricing (US)",
+          "them": "$29.99 upfront (+ paid add-ons)",
+          "us": "Free; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        },
+        {
+          "criterion": "Camera recording",
+          "them": "HD Selfie Mode",
+          "us": "4K camera, 11 looks & Edge light"
+        },
+        {
+          "criterion": "Workflow friction",
+          "them": "Pay $29.99 before testing full app",
+          "us": "Free browser test + free iOS download"
+        },
+        {
+          "criterion": "Multi-language cost",
+          "them": "$79.99/yr or $29.99/lang in Pro+",
+          "us": "All 33 languages included"
+        }
+      ],
+      "migration_steps": [
+        "Paste any English or non-English script into the rehearsal preview below to confirm duration and pacing.",
+        "Open the full browser teleprompter or email yourself the formatted script pack with a 1-tap iPhone import link.",
+        "Download YapCam free on the App Store and test Follow voice with unlimited free practice reads."
+      ]
+    },
+    {
+      "slug": "teleprompter-for-video",
+      "url": "https://yapcam.cc/vs/teleprompter-for-video",
+      "competitor": "Teleprompter for Video",
+      "category": "Paid Mobile Studio",
+      "checked_on": "25 November 2026",
+      "verdict": "Teleprompter for Video (by Norton Five Ltd) caps free scripts at 750 characters (roughly one minute of speech), starts Premium at $8.99/month ($29.99 to $59.99/year), and declares contact-info tracking on its App Store privacy label. YapCam has zero script-length caps on free, uses Apple's on-device voice tracking across 33 languages, and collects nothing.",
+      "savings_note": "Write 5-minute, 10-minute, or 30-minute scripts with zero character caps and zero cross-app tracking.",
+      "comparison_rows": [
+        {
+          "criterion": "Free script length",
+          "them": "Capped at 750 characters (~60s)",
+          "us": "Unlimited script length"
+        },
+        {
+          "criterion": "Voice-following scroll",
+          "them": "Voice-assisted (languages unlisted)",
+          "us": "On-device Follow voice (33 languages)"
+        },
+        {
+          "criterion": "Pricing (US)",
+          "them": "From $8.99/mo ($29.99-$59.99/yr)",
+          "us": "Free; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        },
+        {
+          "criterion": "Workflow friction",
+          "them": "Paywall hits mid-draft past 750 chars",
+          "us": "Paste full scripts + free web tool"
+        },
+        {
+          "criterion": "Privacy & tracking",
+          "them": "Contact info used to track you",
+          "us": "No account; zero tracking"
+        }
+      ],
+      "migration_steps": [
+        "Paste your full multi-minute script (no character limit) into the calculator below.",
+        "Check your speaking runtime across 115 to 180 WPM and flag any dense sentences over 22 words.",
+        "Email the formatted script pack to your iPhone or iPad and record straight into 4K with Follow voice."
+      ]
+    },
+    {
+      "slug": "descript-teleprompter",
+      "url": "https://yapcam.cc/vs/descript-teleprompter",
+      "competitor": "Descript Eye Contact",
+      "category": "Editor & Hardware",
+      "checked_on": "9 December 2026",
+      "verdict": "Descript is an excellent desktop transcript editor ($16 to $50/month billed annually, $24 to $65 monthly), but its AI Eye Contact warps pupils in post-production, consumes metered AI Credits, can look uncanny behind glasses, and offers no native iPhone voice-following camera teleprompter. YapCam keeps your real eyes locked on the lens as you record, so your raw 4K takes need zero gaze repair.",
+      "savings_note": "Skip AI credit burn and post-production rendering queues by capturing authentic eye contact on take one.",
+      "comparison_rows": [
+        {
+          "criterion": "Eye contact approach",
+          "them": "Post-production AI pupil warping",
+          "us": "Real eye contact under the lens"
+        },
+        {
+          "criterion": "Voice-following scroll",
+          "them": "No live voice camera prompter",
+          "us": "Yes, on-device (33 languages)"
+        },
+        {
+          "criterion": "Pricing (US)",
+          "them": "$16-$50/mo annual ($24-$65/mo)",
+          "us": "Free; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        },
+        {
+          "criterion": "Workflow friction",
+          "them": "Desktop upload + cloud AI render",
+          "us": "Instant 4K on iPhone or browser"
+        },
+        {
+          "criterion": "Glasses & natural blinks",
+          "them": "Can look synthetic on turns/glasses",
+          "us": "100% real eyes and expressions"
+        }
+      ],
+      "migration_steps": [
+        "Paste your drafted script from Descript or Docs into the pacing studio below.",
+        "Split dense sentences over 22 words so your eyes never sweep horizontally across the screen.",
+        "Record clean 4K takes with Follow voice on iPhone (or desktop web), then edit in Descript only if you want B-roll or captions."
+      ]
+    },
+    {
+      "slug": "capcut-teleprompter",
+      "url": "https://yapcam.cc/vs/capcut-teleprompter",
+      "competitor": "CapCut Teleprompter",
+      "category": "Editor & Hardware",
+      "checked_on": "4 December 2026",
+      "verdict": "CapCut is a powerful mobile editor, but its built-in teleprompter only scrolls at a fixed manual speed, locks watermark-free 4K 60fps export behind paid subscriptions ($9.99 to $19.99/month), and tracks identifiers across apps. YapCam nails the recording step with on-device Follow voice and watermark-free 4K saves straight to Photos, so you can still cut in CapCut or any editor afterward.",
+      "savings_note": "Film clean, unwatermarked 4K takes with voice tracking and keep editing freedom across any app.",
+      "comparison_rows": [
+        {
+          "criterion": "Voice-following scroll",
+          "them": "No (manual fixed speed only)",
+          "us": "Yes, on-device (33 languages)"
+        },
+        {
+          "criterion": "Pricing (US)",
+          "them": "$9.99-$19.99/mo for Pro exports",
+          "us": "Free; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        },
+        {
+          "criterion": "4K watermark-free",
+          "them": "Listed under paid subscriptions",
+          "us": "Included free (never watermarked)"
+        },
+        {
+          "criterion": "Workflow friction",
+          "them": "Restarting takes when speed drifts",
+          "us": "Script waits when you pause"
+        },
+        {
+          "criterion": "Privacy & tracking",
+          "them": "Cross-app tracking + linked data",
+          "us": "No account; zero tracking"
+        }
+      ],
+      "migration_steps": [
+        "Paste your Reels, TikTok, or YouTube Shorts script into the 30s/60s/90s timer below.",
+        "Auto-format into short breath lines and test your pacing at 165 to 175 WPM.",
+        "Record in 4K with Follow voice in YapCam, then import your cleanest take into CapCut only for final cuts or captions."
+      ]
+    },
+    {
+      "slug": "elgato-prompter-app",
+      "url": "https://yapcam.cc/vs/elgato-prompter-app",
+      "competitor": "Elgato Prompter",
+      "category": "Editor & Hardware",
+      "checked_on": "9 December 2026",
+      "verdict": "Elgato Prompter is a top-tier $299.99 USB-C beam-splitter monitor for fixed studio desks with a DSLR or mirrorless camera and Elgato Studio on Mac/Windows. When you travel, record on iPhone or iPad, or want natural eye contact at a laptop without a $300 desk rig, YapCam gives you on-device voice tracking in 33 languages for $0 to start plus mirror mode if you already own glass.",
+      "savings_note": "Save $299.99 in desk hardware and record anywhere with sub-2-degree lens eye contact on iPhone or web.",
+      "comparison_rows": [
+        {
+          "criterion": "Upfront cost (US)",
+          "them": "~$299.99 hardware + camera",
+          "us": "Free; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        },
+        {
+          "criterion": "Voice-following scroll",
+          "them": "Voice Sync 2.0 (desktop app)",
+          "us": "On-device iOS (33 langs) + Web"
+        },
+        {
+          "criterion": "Portability",
+          "them": "Desk-bolted USB-C rig + cables",
+          "us": "Pocket iPhone/iPad + any browser"
+        },
+        {
+          "criterion": "Built-in camera",
+          "them": "No (needs external camera)",
+          "us": "Built-in 4K camera + Edge light"
+        },
+        {
+          "criterion": "Glass rig mirror mode",
+          "them": "Built-in beam splitter",
+          "us": "1-tap Mirror Mode in free web app"
+        }
+      ],
+      "migration_steps": [
+        "Place your iPhone or laptop camera at eye level, roughly arm's length (65 to 90 cm) away.",
+        "Paste your script below and format into narrow 10 to 14 word breath lines to keep eye gaze under 2 degrees.",
+        "Record in YapCam on iPhone, or toggle Mirror Mode (M) in our free web teleprompter if you already use glass."
+      ]
+    },
+    {
+      "slug": "parrot-teleprompter-app",
+      "url": "https://yapcam.cc/vs/parrot-teleprompter-app",
+      "competitor": "Parrot Teleprompter App",
+      "category": "Editor & Hardware",
+      "checked_on": "8 December 2026",
+      "verdict": "The Parrot Teleprompter app (by The Padcaster, LLC) is a free display-only companion for Parrot beam-splitter glass rigs: it does not record video and only scrolls at a fixed speed or via Bluetooth remote. YapCam gives you hands-free voice-following mirror mode in your browser for your existing Parrot glass rig, plus a complete 4K iPhone camera when you want to film without hardware.",
+      "savings_note": "Ditch the Bluetooth handheld remote on your glass rig, or ditch the rig altogether and film 4K on iPhone.",
+      "comparison_rows": [
+        {
+          "criterion": "Voice-following scroll",
+          "them": "No (fixed speed / BT remote)",
+          "us": "Yes, on-device (33 languages)"
+        },
+        {
+          "criterion": "Built-in video recording",
+          "them": "No (display-only rig app)",
+          "us": "Built-in 4K camera + looks"
+        },
+        {
+          "criterion": "Pricing (US)",
+          "them": "Free app (glass rig sold sep.)",
+          "us": "Free; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        },
+        {
+          "criterion": "Mirror mode for glass",
+          "them": "Yes (manual scroll)",
+          "us": "Yes (voice-following web mirror)"
+        },
+        {
+          "criterion": "Workflow friction",
+          "them": "Must hold remote or restart scroll",
+          "us": "Hands-free voice tracking"
+        }
+      ],
+      "migration_steps": [
+        "Paste your script below to verify timing and clean up long sentences before mounting your rig.",
+        "For Parrot glass rigs, open YapCam's free web teleprompter, turn on Follow my voice, and press Mirror (M).",
+        "For solo iPhone filming with no rig, email yourself the script pack and record in 4K right inside YapCam."
+      ]
+    },
+    {
+      "slug": "ipad-notes-teleprompter",
+      "url": "https://yapcam.cc/vs/ipad-notes-teleprompter",
+      "competitor": "Apple Notes / iPad Split View",
+      "category": "Workaround",
+      "checked_on": "9 December 2026",
+      "verdict": "Reading from Apple Notes beside your camera or in iPad Split View is free, but forces three giveaways viewers spot immediately: sideways eye drift, awkward pauses while you swipe the screen with your finger, and tiny default text that causes horizontal eye scanning. YapCam places large, narrow breath-paced lines directly beside your camera lens and scrolls automatically as you speak.",
+      "savings_note": "Free to start in your browser and on iPhone/iPad, turning 10-take DIY Notes recordings into 1-take videos.",
+      "comparison_rows": [
+        {
+          "criterion": "Voice-following scroll",
+          "them": "No (manual finger swipe)",
+          "us": "Yes, on-device (33 languages)"
+        },
+        {
+          "criterion": "Eye-line alignment",
+          "them": "Sideways Split View gaze drift",
+          "us": "Narrow window right under lens"
+        },
+        {
+          "criterion": "Pricing (US)",
+          "them": "Free built-in Notes app",
+          "us": "Free; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        },
+        {
+          "criterion": "Camera integration",
+          "them": "Separate app; camera shakes on swipe",
+          "us": "Built-in 4K camera + Edge light"
+        },
+        {
+          "criterion": "Pacing & breath formatting",
+          "them": "Raw paragraphs; no WPM timer",
+          "us": "Live WPM timer + breath-line split"
+        }
+      ],
+      "migration_steps": [
+        "Copy your bullet points or draft out of Apple Notes and paste them into the pacing studio below.",
+        "Click Auto-format breath lines and verify your speaking duration before setting up your tripod.",
+        "Tap Open full voice-following prompter on desktop/iPad or email the 1-tap link to record in 4K inside YapCam."
+      ]
+    }
+  ]
+}
