@@ -4,81 +4,93 @@
 
 ## Files in this dataset
 
-- `templates.json`: All 56 templates with metadata, length, use case, and full spoken script text.
+- `templates.json`: All 56 templates with metadata, word counts, spoken runtimes, use cases, and full spoken script text.
 - `templates.csv`: Spreadsheet-ready CSV for Notion, Airtable, Google Sheets, or content calendars.
 
 ## Free Creator Tools on YapCam
 
+- [20 Flagship Video Script Templates Gallery](https://yapcam.cc/templates) (1-click teleprompter & iPhone/iPad handoff)
+- [Free Embeddable Script Timer Widget](https://yapcam.cc/embed) (1-line HTML iframe for creator blogs, courses, and newsletters)
 - [Free Voice-Following Web Teleprompter](https://yapcam.cc/teleprompter)
 - [Short-Form 60s Hook & Pacing Script Timer](https://yapcam.cc/short-form-script-timer)
 - [SRT, VTT & YouTube Transcript to Teleprompter Converter](https://yapcam.cc/srt-teleprompter)
 - [Teleprompter Camera Eye-Line & Reading-Distance Calculator](https://yapcam.cc/eye-line-calculator)
 - [Sponsor Ad-Read & Podcast Intro Timer](https://yapcam.cc/ad-read-timer)
 - [Printable 56-Template PDF](https://yapcam.cc/downloads/video-script-templates.pdf)
-- [Public Remote MCP Server for AI Assistants](https://yapcam.cc/assistants) (`https://yapcam.cc/api/mcp`)
+- [Public Remote MCP Server for AI Assistants](https://yapcam.cc/assistants) (`https://yapcam.cc/api/mcp`, Official MCP Registry `cc.yapcam/teleprompter` `v1.1.0`)
 
 ## Templates by Category
 
-### undefined (56)
+### Creator & Video Templates (18)
 
-| Template | Length | Best For |
+| Template | Use Case | Words & Runtime (150 WPM) |
 | --- | --- | --- |
-| [Full YouTube video](https://yapcam.cc/script-templates/youtube-video) | undefined | Every part has one job and the order never changes, so you can film it in sections and still keep viewers to the end. |
-| [YouTube video intro](https://yapcam.cc/script-templates/youtube-intro) | undefined | It names the problem, promises the payoff and gives one reason to trust you before the viewer can click away. |
-| [Short-form hook](https://yapcam.cc/script-templates/short-form-hook) | undefined | The surprise comes in the first sentence and the reason to stay in the second, so the scroll stops before second three. |
-| [UGC ad](https://yapcam.cc/script-templates/ugc-ad) | undefined | It runs hook, problem, product, proof and offer in a customer's own voice, which is what makes user-generated ads feel like a recommendation. |
-| [Sponsor read](https://yapcam.cc/script-templates/sponsor-read) | undefined | It starts from your own use of the product, so it sounds like a recommendation rather than an ad. |
-| [Product review](https://yapcam.cc/script-templates/product-review) | undefined | The verdict comes first and the details follow, which is what a viewer deciding whether to buy wants. |
-| [Step-by-step tutorial](https://yapcam.cc/script-templates/tutorial) | undefined | Saying how many steps there are and what each one is called lets the viewer follow along and find their place. |
-| [Channel trailer](https://yapcam.cc/script-templates/channel-trailer) | undefined | It tells a stranger who the channel is for and what they get every week, in under a minute. |
-| [Podcast intro](https://yapcam.cc/script-templates/podcast-intro) | undefined | It opens on the episode's best moment, then gives the show's promise, the guest's reason to be heard and three topics, so listeners know in a minute why to stay. |
-| [Course lesson opener](https://yapcam.cc/script-templates/course-lesson) | undefined | It connects the lesson to the student's goal and tells them what they will be able to do at the end. |
-| [Course promo video](https://yapcam.cc/script-templates/course-promo) | undefined | It opens on the question the student is already asking, promises a transformation and says who the course is not for, which is what makes the right people enroll. |
-| [Outro and call to action](https://yapcam.cc/script-templates/outro) | undefined | One clear next step works better than a list of five, and pointing to a specific video keeps people watching. |
-| [Wedding toast](https://yapcam.cc/script-templates/wedding-toast) | undefined | It says who you are, tells one story with a point, turns to the couple and ends on a line the whole room can raise a glass to. |
-| [Event host (emcee)](https://yapcam.cc/script-templates/emcee-script) | undefined | It gives the host a line for every moment of the evening, from the welcome to the bridges between speakers, so the room always knows what comes next. |
-| [Church announcements](https://yapcam.cc/script-templates/church-announcements) | undefined | It leads with the welcome and the one announcement that matters most, then hands the rest to the bulletin, so announcements stay short and people remember them. |
-| [Product demo in 60 seconds](https://yapcam.cc/script-templates/product-demo) | undefined | It names the problem in one line, shows the before, the one action and the after, and ends on a single next step. |
-| [Video sales letter](https://yapcam.cc/script-templates/video-sales-letter) | undefined | It moves through the eight beats a buyer needs, from the promise to the price and the guarantee, in the order their doubts come up. |
-| [Explainer video](https://yapcam.cc/script-templates/explainer-video) | undefined | It tells a short story with a person in it, names the real cause of the problem and shows three steps, so the product makes sense without a feature list. |
-| [Customer testimonial](https://yapcam.cc/script-templates/testimonial) | undefined | It follows the four beats that make a testimonial believable (before, a failed attempt, after, a recommendation) and leaves the words to the customer. |
-| [Real estate listing tour](https://yapcam.cc/script-templates/real-estate-listing) | undefined | It walks the home in the order a buyer would, gives two concrete details per room and ends on price and how to view, which is what a serious buyer is waiting for. |
-| [LinkedIn video post](https://yapcam.cc/script-templates/linkedin-video) | undefined | It opens on a point of view, backs it with one real story and ends on a question, which is what gets people to comment rather than scroll. |
-| [Introduce yourself video](https://yapcam.cc/script-templates/about-me-video) | undefined | It says who you help before it says anything about you, then backs it with one result and one human detail, which is what people remember. |
-| [Video resume](https://yapcam.cc/script-templates/video-resume) | undefined | It answers the three things a recruiter checks (can you do the job, have you done it well, why here) in under a minute. |
-| [Presentation opening](https://yapcam.cc/script-templates/presentation-opening) | undefined | It names what the audience will leave with, gives one reason it matters now and lays out the parts, so nobody wonders where it is going. |
-| [Webinar or meeting welcome](https://yapcam.cc/script-templates/webinar-welcome) | undefined | It welcomes people, says what they will get and how long it takes, and sets the one house rule, so the rest of the call runs itself. |
-| [Pitch deck video](https://yapcam.cc/script-templates/pitch-video) | undefined | It follows the order investors read a deck in and gives each slide one or two spoken sentences, so the whole pitch fits in about a minute, the length many accelerator applications ask for. |
-| [Elevator pitch](https://yapcam.cc/script-templates/elevator-pitch) | undefined | It starts with the person you help instead of your title, and ends on a step the listener can say yes to. |
-| [Employee training video](https://yapcam.cc/script-templates/training-video) | undefined | It says up front what the viewer will be able to do and how long it takes, then gives one step per paragraph with the mistake to avoid. |
-| [Customer welcome video](https://yapcam.cc/script-templates/welcome-video) | undefined | It welcomes them in one breath and then asks for exactly one action, the one that gets them their first result. |
-| [Brand story](https://yapcam.cc/script-templates/brand-story) | undefined | It tells the story as scenes instead of a timeline, and ends on what the company believes, which is what people remember and share. |
-| [FAQ video](https://yapcam.cc/script-templates/faq-video) | undefined | It answers in the first ten seconds, then explains, so the viewer gets the answer even if they leave early. |
-| [Fundraising appeal](https://yapcam.cc/script-templates/fundraising-appeal) | undefined | It starts with one person rather than statistics and ties each amount to something concrete, which is what moves people to give. |
-| [Retirement speech](https://yapcam.cc/script-templates/retirement-speech) | undefined | It is built around one true story instead of a list of praise, and closes on a toast so you know exactly how to end. |
-| [Graduation speech](https://yapcam.cc/script-templates/graduation-speech) | undefined | It is built on one memory the whole class shares and one idea to take with them, which is what people still remember from a three-minute speech. |
-| [News report](https://yapcam.cc/script-templates/news-report) | undefined | It answers who, what, where and when in the first three sentences, the way news anchors do, so viewers have the story even if they only catch the start. |
-| [30-second commercial](https://yapcam.cc/script-templates/commercial) | undefined | It fits about 75 words, the most a presenter can say clearly in 30 seconds, and ends on the product's name, so that is the last thing the viewer hears. |
-| [Investor pitch deck video](https://yapcam.cc/script-templates/investor-pitch-deck) | undefined | Investors decide in the first 20 seconds whether they understand what you built. Putting the one-liner and traction ahead of the backstory stops them from skipping ahead. |
-| [TikTok & Reels 60-second story](https://yapcam.cc/script-templates/tiktok-storytime) | undefined | Short-form viewers swipe in the first two seconds if you warm up. Starting right in the middle of the tension keeps watch time high through the payoff. |
-| [Loom async product walkthrough](https://yapcam.cc/script-templates/loom-product-walkthrough) | undefined | People watch async screen recordings at 1.5x speed and close anything that rambles. Framing the outcome first and cutting setup clicks keeps viewers to the end. |
-| [30-second sales outreach video](https://yapcam.cc/script-templates/cold-video-outreach) | undefined | Busy buyers will give a real human face 30 seconds if you prove in the first line that you actually looked at their business. |
-| [YouTube Shorts loopable script](https://yapcam.cc/script-templates/youtube-shorts-script) | undefined | Shorts win when the first two seconds promise a payoff and the final phrase leads naturally back into the opening sentence. |
-| [Instagram Reel talking-head script](https://yapcam.cc/script-templates/instagram-reel-script) | undefined | Instagram ranks saves and shares above passive likes, so three crisp, numbered points in under 90 words outperform long rambles. |
-| [SaaS launch or feature demo](https://yapcam.cc/script-templates/software-demo-video) | undefined | Buyers skip feature lists; they watch a real person solve one frustrating workflow in ninety seconds and show the result on screen. |
-| [Client onboarding welcome](https://yapcam.cc/script-templates/client-onboarding-video) | undefined | A calm face-to-camera welcome removes buyer remorse immediately and cuts repeat onboarding questions in half. |
-| [Medical or clinic patient explainer](https://yapcam.cc/script-templates/clinic-patient-video) | undefined | Patients trust a calm clinician looking straight into the lens, and a teleprompter keeps clinical details accurate without sounding stiff. |
-| [Financial or legal client update](https://yapcam.cc/script-templates/market-update-video) | undefined | Regulated professionals often have to deliver compliance-reviewed copy verbatim; reading it beside the lens preserves trust and eye contact. |
-| [Best man or maid of honor speech](https://yapcam.cc/script-templates/best-man-speech) | undefined | Three minutes is the sweet spot at a reception: long enough to feel heartfelt, short enough that the whole room stays with you. |
-| [Eulogy or memorial tribute](https://yapcam.cc/script-templates/eulogy-speech) | undefined | Short sentences and generous line breaks make it much easier to pause, catch your breath and keep your place during an emotional speech. |
-| [Kickstarter or crowdfunding video](https://yapcam.cc/script-templates/kickstarter-video) | undefined | Backers decide in the first twenty seconds whether the product actually exists and solves a frustration they recognize. |
-| [App Store preview voiceover](https://yapcam.cc/script-templates/app-preview-video) | undefined | App Store previews run fifteen to thirty seconds, so every line must narrate an actual tap and payoff visible on the phone screen. |
-| [Patreon or paid community invite](https://yapcam.cc/script-templates/membership-pitch) | undefined | Supporters join when they know both what stays free on your main channel and the exact behind-the-scenes value waiting inside. |
-| [Customer case study story](https://yapcam.cc/script-templates/case-study-video) | undefined | Decision-makers trust before-and-after numbers tied to a named workflow far more than generic praise. |
-| [60-second mid-roll sponsor integration](https://yapcam.cc/script-templates/midroll-ad-read) | undefined | Viewers skip the instant they hear 'Before we continue, a word from our sponsor.' Bridging straight from the point you just made keeps them listening. |
-| [Solo video podcast episode](https://yapcam.cc/script-templates/solo-podcast-episode) | undefined | Scripting the cold open, chapter signposts and takeaway keeps a solo episode tight while leaving breathing room for personal stories. |
-| [Internal SOP or team training clip](https://yapcam.cc/script-templates/sop-screen-recording) | undefined | Stating prerequisites and the finished definition of done upfront stops teammates from getting stuck halfway through a screen share. |
-| [Panel moderator intro and first question](https://yapcam.cc/script-templates/panel-moderator-opening) | undefined | Panels die when moderators spend eight minutes reading LinkedIn bios; thirty-second credential hooks get straight to real disagreement and stories. |
+| [Full YouTube video](https://yapcam.cc/script-templates/youtube-video) | A whole video, from hook to outro | 133 words (~53s) |
+| [YouTube video intro](https://yapcam.cc/script-templates/youtube-intro) | The first 20 seconds of a long video | 64 words (~26s) |
+| [Short-form hook](https://yapcam.cc/script-templates/short-form-hook) | TikTok, Reels and YouTube Shorts | 44 words (~18s) |
+| [UGC ad](https://yapcam.cc/script-templates/ugc-ad) | Paid social ads and brand deals filmed on a phone | 83 words (~33s) |
+| [Sponsor read](https://yapcam.cc/script-templates/sponsor-read) | A short integration inside a video | 73 words (~29s) |
+| [Product review](https://yapcam.cc/script-templates/product-review) | A review or an unboxing | 76 words (~30s) |
+| [Step-by-step tutorial](https://yapcam.cc/script-templates/tutorial) | How-to and screen-share videos | 70 words (~28s) |
+| [Channel trailer](https://yapcam.cc/script-templates/channel-trailer) | The video new visitors see first | 64 words (~26s) |
+| [Podcast intro](https://yapcam.cc/script-templates/podcast-intro) | The first minute of an audio or video podcast | 72 words (~29s) |
+| [Course lesson opener](https://yapcam.cc/script-templates/course-lesson) | The start of an online course lesson | 60 words (~24s) |
+| [Course promo video](https://yapcam.cc/script-templates/course-promo) | The promo video on an online course page | 90 words (~36s) |
+| [Outro and call to action](https://yapcam.cc/script-templates/outro) | The last 20 seconds of any video | 50 words (~20s) |
+| [TikTok & Reels 60-second story](https://yapcam.cc/script-templates/tiktok-storytime) | A 45 to 60 second vertical story video filmed directly to camera | 98 words (~39s) |
+| [YouTube Shorts loopable script](https://yapcam.cc/script-templates/youtube-shorts-script) | A 45-second YouTube Short built for high retention and replays | 69 words (~28s) |
+| [Instagram Reel talking-head script](https://yapcam.cc/script-templates/instagram-reel-script) | A 30-second Instagram Reel meant to earn saves and shares | 51 words (~20s) |
+| [Patreon or paid community invite](https://yapcam.cc/script-templates/membership-pitch) | A 60-second welcome video for Patreon, Substack, Skool or YouTube Memberships | 103 words (~41s) |
+| [60-second mid-roll sponsor integration](https://yapcam.cc/script-templates/midroll-ad-read) | A high-retention 60-second mid-roll sponsor integration inside a YouTube video or podcast | 101 words (~40s) |
+| [Solo video podcast episode](https://yapcam.cc/script-templates/solo-podcast-episode) | A 5-to-15-minute solo video podcast episode on YouTube, Spotify and Apple Podcasts | 145 words (~58s) |
+
+### Work, Sales & Presentation Templates (29)
+
+| Template | Use Case | Words & Runtime (150 WPM) |
+| --- | --- | --- |
+| [Product demo in 60 seconds](https://yapcam.cc/script-templates/product-demo) | A demo video, a pitch or a launch post | 68 words (~27s) |
+| [Video sales letter](https://yapcam.cc/script-templates/video-sales-letter) | A sales video on a landing page | 115 words (~46s) |
+| [Explainer video](https://yapcam.cc/script-templates/explainer-video) | A 60 to 90 second explainer for a product or service | 87 words (~35s) |
+| [Customer testimonial](https://yapcam.cc/script-templates/testimonial) | A customer telling their own story for your website or ads | 78 words (~31s) |
+| [Real estate listing tour](https://yapcam.cc/script-templates/real-estate-listing) | A walkthrough video of a home for sale or rent | 109 words (~44s) |
+| [LinkedIn video post](https://yapcam.cc/script-templates/linkedin-video) | A one-minute video post on LinkedIn | 67 words (~27s) |
+| [Introduce yourself video](https://yapcam.cc/script-templates/about-me-video) | An about-me video for your website, profile or channel | 82 words (~33s) |
+| [Video resume](https://yapcam.cc/script-templates/video-resume) | A one-minute video for a job application | 89 words (~36s) |
+| [Presentation opening](https://yapcam.cc/script-templates/presentation-opening) | The first minute of a talk or an online presentation | 53 words (~21s) |
+| [Webinar or meeting welcome](https://yapcam.cc/script-templates/webinar-welcome) | The first minute of a webinar or a team call | 50 words (~20s) |
+| [Pitch deck video](https://yapcam.cc/script-templates/pitch-video) | A recorded pitch for investors, an accelerator application or a pitch deck walkthrough | 98 words (~39s) |
+| [Elevator pitch](https://yapcam.cc/script-templates/elevator-pitch) | A 30-second intro at a networking event, on a call or in a video | 66 words (~26s) |
+| [Employee training video](https://yapcam.cc/script-templates/training-video) | A how-to or process video for a team, new hires or customers | 113 words (~45s) |
+| [Customer welcome video](https://yapcam.cc/script-templates/welcome-video) | The first video a new customer, client or member sees | 79 words (~32s) |
+| [Brand story](https://yapcam.cc/script-templates/brand-story) | An about-us or our-story video for a company's website or channel | 73 words (~29s) |
+| [FAQ video](https://yapcam.cc/script-templates/faq-video) | A short video answering one question customers ask again and again | 71 words (~28s) |
+| [Fundraising appeal](https://yapcam.cc/script-templates/fundraising-appeal) | A donation video, a year-end appeal or a speech at a fundraising event | 84 words (~34s) |
+| [30-second commercial](https://yapcam.cc/script-templates/commercial) | A 30-second TV, radio, YouTube or social ad read by a presenter | 58 words (~23s) |
+| [Investor pitch deck video](https://yapcam.cc/script-templates/investor-pitch-deck) | A 2-minute founder pitch video or accelerator application read over slides or to camera | 116 words (~46s) |
+| [Loom async product walkthrough](https://yapcam.cc/script-templates/loom-product-walkthrough) | An async Loom demo, feature update or onboarding video recorded on your computer | 88 words (~35s) |
+| [30-second sales outreach video](https://yapcam.cc/script-templates/cold-video-outreach) | A 30-second personalized video sent to a prospect on LinkedIn or email | 61 words (~24s) |
+| [SaaS launch or feature demo](https://yapcam.cc/script-templates/software-demo-video) | A 90-second founder launch video for a homepage, changelog or Product Launch post | 97 words (~39s) |
+| [Client onboarding welcome](https://yapcam.cc/script-templates/client-onboarding-video) | A 60-second welcome video sent right after a new client signs up | 100 words (~40s) |
+| [Medical or clinic patient explainer](https://yapcam.cc/script-templates/clinic-patient-video) | A 60 to 90 second clinic FAQ or pre-appointment video for patients | 129 words (~52s) |
+| [Financial or legal client update](https://yapcam.cc/script-templates/market-update-video) | A monthly or quarterly client update read accurately word for word | 123 words (~49s) |
+| [Kickstarter or crowdfunding video](https://yapcam.cc/script-templates/kickstarter-video) | A 90-second crowdfunding campaign video for Kickstarter or Indiegogo | 108 words (~43s) |
+| [App Store preview voiceover](https://yapcam.cc/script-templates/app-preview-video) | A 25-to-30-second App Store or Google Play preview video voiceover | 52 words (~21s) |
+| [Customer case study story](https://yapcam.cc/script-templates/case-study-video) | A 75-second case study video for a B2B landing page, LinkedIn post or sales follow-up | 100 words (~40s) |
+| [Internal SOP or team training clip](https://yapcam.cc/script-templates/sop-screen-recording) | A 2-minute repeatable SOP training video for new hires and remote teammates | 99 words (~40s) |
+
+### Speeches, Toasts & Events (9)
+
+| Template | Use Case | Words & Runtime (150 WPM) |
+| --- | --- | --- |
+| [Wedding toast](https://yapcam.cc/script-templates/wedding-toast) | A best-man, maid-of-honour or family toast | 74 words (~30s) |
+| [Event host (emcee)](https://yapcam.cc/script-templates/emcee-script) | Hosting an event, an award night or a conference | 122 words (~49s) |
+| [Church announcements](https://yapcam.cc/script-templates/church-announcements) | Sunday announcements and welcomes | 89 words (~36s) |
+| [Retirement speech](https://yapcam.cc/script-templates/retirement-speech) | A speech at a colleague's retirement party or farewell | 100 words (~40s) |
+| [Graduation speech](https://yapcam.cc/script-templates/graduation-speech) | A student or valedictorian speech at a graduation | 112 words (~45s) |
+| [News report](https://yapcam.cc/script-templates/news-report) | A school news show, morning announcements or a local news segment | 68 words (~27s) |
+| [Best man or maid of honor speech](https://yapcam.cc/script-templates/best-man-speech) | A 3-minute wedding reception speech that gets laughs without awkwardness | 172 words (~1m 09s) |
+| [Eulogy or memorial tribute](https://yapcam.cc/script-templates/eulogy-speech) | A 3-minute funeral, memorial or celebration-of-life tribute | 133 words (~53s) |
+| [Panel moderator intro and first question](https://yapcam.cc/script-templates/panel-moderator-opening) | A 90-second opening for moderating a conference panel, webinar or fireside chat | 124 words (~50s) |
 
 ## License
 
