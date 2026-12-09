@@ -6,6 +6,8 @@
 
 - `templates.json`: All 56 templates with metadata, word counts, spoken runtimes, use cases, and full spoken script text.
 - `templates.csv`: Spreadsheet-ready CSV for Notion, Airtable, Google Sheets, or content calendars.
+- `creator-script-hubs.json`: 15 high-intent creator script & camera setup hubs (30 presets, exact WPM targets, eye-contact checklists, linked to https://yapcam.cc/scripts).
+- `localized-hubs.json`: Multilingual YapCam hubs in Español (`/es`), Italiano (`/it`), Nederlands (`/nl`), Português (`/pt`), and Français (`/fr`).
 
 ## Free Creator Tools on YapCam
 
