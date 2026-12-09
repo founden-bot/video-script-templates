@@ -1,0 +1,402 @@
+{
+  "license": "CC BY 4.0",
+  "publisher": "YapCam",
+  "index_url": "https://yapcam.cc/scripts",
+  "script_timer_url": "https://yapcam.cc/tools/script-timer",
+  "web_teleprompter_url": "https://yapcam.cc/teleprompter",
+  "mcp_endpoint": "https://yapcam.cc/api/mcp",
+  "updated": "2026-12-09",
+  "count": 15,
+  "hubs": [
+    {
+      "slug": "youtube-talking-head-hooks",
+      "url": "https://yapcam.cc/scripts/youtube-talking-head-hooks",
+      "category": "Social & Video",
+      "title": "YouTube Talking-Head Hooks & Script Templates",
+      "recommended_wpm": 150,
+      "target_seconds": 60,
+      "lead": "The first 20 seconds decide whether viewers stay for a 10-minute video. Load a proven hook template below, dial in your 145 to 155 WPM pace, and open it in YapCam on desktop or iPhone so your script follows your voice while you film.",
+      "camera_setup_tips": [
+        "Keep your hook under 45 words (about 18 seconds at 150 WPM) before cutting to your first proof visual.",
+        "Sit 70 to 90 cm from the lens and tuck a narrow 4-to-6 word script column right below the camera.",
+        "Pause half a second after your opening promise; Follow voice holds the line while your point lands."
+      ],
+      "presets": [
+        {
+          "title": "YouTube Proof-First Intro",
+          "wpm": 150,
+          "script": "Most creators spend three hours editing out awkward pauses that never needed to happen in the first place.\n\nLast month I tested three simple teleprompter habits across twelve videos, and my filming time dropped from two hours per episode to twenty-five minutes.\n\nIn this video I will walk you through the exact framing distance that hides eye movement, the speaking speed that keeps retention high, and how voice-following scroll lets you pause and ad-lib without losing your place.\n\nFirst, let's look at why reading from wide monitor lines gives the teleprompter away immediately."
+        },
+        {
+          "title": "YouTube Contrarian Hook",
+          "wpm": 155,
+          "script": "If your talking-head videos feel stiff on camera, memorizing more lines is not going to fix it.\n\nTrying to recall every word from memory pulls your energy inward and makes your pacing uneven.\n\nHere is the cleaner workflow. Write twelve-word spoken sentences, check your runtime at 150 words a minute, and let the words scroll strictly when you speak.\n\nLet me show you the exact setup step by step."
+        }
+      ]
+    },
+    {
+      "slug": "tiktok-reels-60s-pacing",
+      "url": "https://yapcam.cc/scripts/tiktok-reels-60s-pacing",
+      "category": "Social & Video",
+      "title": "TikTok & Reels 60s Pacing Script Templates",
+      "recommended_wpm": 170,
+      "target_seconds": 60,
+      "lead": "Short-form clips punish hesitation. Use these 165 to 175 WPM templates to fit a 3-second hook, three tight beats, and a clean call to action inside 30 to 60 seconds, then record watermark-free 4K vertical video in YapCam.",
+      "camera_setup_tips": [
+        "Target 80 to 90 words for a 30-second clip and 155 to 170 words for a full 60-second Reel or Short.",
+        "Keep your first sentence under 10 words so the hook lands in under 3 seconds.",
+        "Trigger Start and Stop hands-free with AirPods or Camera Control so you can batch five clips in one sitting."
+      ],
+      "presets": [
+        {
+          "title": "60s 3-Beat Reel Script",
+          "wpm": 170,
+          "script": "Stop restarting your sixty-second Reels every time you forget one phrase.\n\nHere is the three-step pacing system that gets vertical videos done in two takes instead of twenty.\n\nFirst, cap your hook at ten words. State the pain or payoff in the very first breath before anyone can swipe.\n\nSecond, write three short proof points of twenty-five words each, separated by blank lines so your eyes snap cleanly from beat to beat.\n\nThird, switch off fixed-speed scrolling. When your script follows your actual voice, you can speed through the hook, pause for half a second before the punchline, and never chase the text.\n\nSave this workflow and try it on your next sixty-second clip. Tap the link to open this exact template straight in your teleprompter."
+        },
+        {
+          "title": "30s Quick Tip Short",
+          "wpm": 175,
+          "script": "One small camera tweak makes scripted Shorts look completely unscripted.\n\nMove your phone back to full arm's length and shrink your script box right underneath the front lens.\n\nAt seventy centimeters, your eyes barely move two degrees, so viewers feel direct eye contact the entire thirty seconds.\n\nTest your exact script speed free in the browser, then record in 4K with zero watermark."
+        }
+      ]
+    },
+    {
+      "slug": "linkedin-founder-video",
+      "url": "https://yapcam.cc/scripts/linkedin-founder-video",
+      "category": "Business & B2B",
+      "title": "LinkedIn Founder Video Script Templates",
+      "recommended_wpm": 145,
+      "target_seconds": 60,
+      "lead": "Clear, sixty-second founder clips build far more trust than generic text posts, yet nobody has an hour to memorize talking points between calls. Paste your update below, verify a calm 145 WPM read, and record in one clean take.",
+      "camera_setup_tips": [
+        "Aim for 130 to 160 words (55 to 65 seconds) so busy executives finish the whole clip.",
+        "Use conversational 12-word sentences and avoid corporate jargon that sounds stiff spoken aloud.",
+        "Face a window or turn on YapCam's subtle screen Edge light for crisp, flattering light at your desk."
+      ],
+      "presets": [
+        {
+          "title": "LinkedIn Founder Lesson",
+          "wpm": 145,
+          "script": "After talking to forty customers this quarter, we cut three features from our roadmap and doubled down on one.\n\nHere is what actually changed our retention. Customers did not want another dashboard full of settings. They wanted the core task done in under thirty seconds with zero setup.\n\nSo we stripped out the onboarding wizard, put the working tool straight on the first screen, and watched activation jump in the first week.\n\nIf you are debating whether to ship another feature or remove friction from what already works, remove the friction first. What is the smallest step you deleted recently that paid off?"
+        },
+        {
+          "title": "LinkedIn Hiring Update",
+          "wpm": 145,
+          "script": "We are hiring a senior engineer who prefers shipping directly to users over sitting in status meetings.\n\nYou will own our core product loop end to end, talk to real customers every week, and see your work go live the same afternoon you build it.\n\nNo five-round whiteboard circus. Send me a short note with one project you are proud of building, and let's talk this week."
+        }
+      ]
+    },
+    {
+      "slug": "podcast-intro-ad-read",
+      "url": "https://yapcam.cc/scripts/podcast-intro-ad-read",
+      "category": "Education & Audio",
+      "title": "Podcast Intro & Sponsor Ad-Read Script Templates",
+      "recommended_wpm": 140,
+      "target_seconds": 60,
+      "lead": "Sponsors expect exact slot lengths and clearly spelled URLs, while listeners skip robotic ad reads in two seconds. Time your read at 135 to 145 WPM below, include a clean pause around your promo code, and read naturally beside your mic.",
+      "camera_setup_tips": [
+        "Leave a 5-second cushion in 60-second sponsor reads (aim for 130 words) so you can spell the promo code twice clearly.",
+        "Place your iPad or laptop teleprompter slightly off-axis behind your dynamic mic to avoid plosives and paper rustle.",
+        "Use Follow voice so you can riff naturally on your personal experience with the sponsor and land straight back on the mandatory CTA."
+      ],
+      "presets": [
+        {
+          "title": "60s Host-Read Sponsor Ad",
+          "wpm": 140,
+          "script": "Before we jump into part two of today's interview, quick thanks to today's sponsor, Acme Audio.\n\nIf you record solo intros or YouTube clips every week, you already know the most frustrating part is spending an hour editing out filler words and false starts.\n\nAcme Audio cleans up room echo and levels your microphone in one click, so a bedroom recording sounds like a treated studio.\n\nI used it on this exact episode before hitting publish, and it cut my prep time in half.\n\nListeners of this show get thirty days free at acmeaudio.com slash studio. Again, that is A-C-M-E audio dot com slash studio, linked right in the show notes. Now back to the conversation."
+        },
+        {
+          "title": "Podcast Episode Cold Open",
+          "wpm": 140,
+          "script": "Welcome back to the show. Today we are unpacking a question I hear from founders every single week: how do you publish consistent video and audio without turning your calendar into a full-time production studio?\n\nMy guest built a weekly show from zero to fifty thousand subscribers while running a ten-person team. In the next thirty minutes we cover their exact batching schedule, gear list, and the script workflow that keeps every episode under an hour to film. Let's dive in."
+        }
+      ]
+    },
+    {
+      "slug": "online-course-webinar",
+      "url": "https://yapcam.cc/scripts/online-course-webinar",
+      "category": "Education & Audio",
+      "title": "Online Course & Webinar Script Templates",
+      "recommended_wpm": 135,
+      "target_seconds": 180,
+      "lead": "Students drop out of courses that ramble or sound rushed. Aim for a calm 130 to 140 WPM teaching pace with short concept blocks, test your timing below, and batch an entire module in one afternoon with voice-following scroll.",
+      "camera_setup_tips": [
+        "Keep teaching pace steady at 130 to 140 WPM so learners can take notes without pausing every ten seconds.",
+        "Insert a blank line between every concept transition so you leave a clean 1-second breath for chapter cuts.",
+        "Batch 4 to 6 lessons in one lighting setup using YapCam Pro's unlimited Follow voice takes."
+      ],
+      "presets": [
+        {
+          "title": "Online Course Module Lesson",
+          "wpm": 135,
+          "script": "Welcome to lesson two. In the last lesson we mapped out your core customer problem. Today we are turning that research into a clear, testable offer in under ten minutes.\n\nBy the end of this video you will have a one-sentence promise, three concrete deliverables, and a simple checklist you can validate before building anything complex.\n\nLet's start with the most common mistake new creators make. They describe the tool or curriculum instead of the finished result the student walks away with.\n\nTake two minutes to write down the exact outcome your learner gets on day seven. Keep that sentence visible while we build step two together."
+        },
+        {
+          "title": "Live Webinar Opening",
+          "wpm": 135,
+          "script": "Thanks for joining us live today. Over the next forty-five minutes we are covering three practical workflows you can put to work this week, with zero fluff and live Q and A at the end.\n\nBefore we dive in, drop your city and biggest bottleneck in the chat so I can tailor our live examples to your setup.\n\nEverything we walk through today comes with a downloadable checklist at the end of the session. Let's start with framework number one."
+        }
+      ]
+    },
+    {
+      "slug": "real-estate-walkthrough",
+      "url": "https://yapcam.cc/scripts/real-estate-walkthrough",
+      "category": "Business & B2B",
+      "title": "Real Estate Walkthrough & Market Update Script Templates",
+      "recommended_wpm": 145,
+      "target_seconds": 60,
+      "lead": "Home sellers hire agents who communicate effortlessly on camera. Load a property tour or monthly market update below, time it cleanly at 145 WPM, and film 4K on-site walkthroughs with on-device voice tracking that works even without Wi-Fi.",
+      "camera_setup_tips": [
+        "Plug in a compact USB-C wireless lavalier mic; YapCam displays a live audio level meter while you walk room to room.",
+        "Keep room callouts to 2 short sentences per stop so you never stall in doorways.",
+        "On-device Follow voice works completely offline inside concrete listings or basements with weak cell signal."
+      ],
+      "presets": [
+        {
+          "title": "Real Estate Listing Tour",
+          "wpm": 145,
+          "script": "Welcome inside 412 Maple Grove, a light-filled three-bedroom home two blocks from the park and five minutes from downtown.\n\nRight as you step in, notice the ten-foot ceilings and wide-plank white oak floors running straight through to the garden terrace.\n\nThe kitchen was rebuilt from the studs last year with quartz counters, a six-burner range, and a walk-in pantry that keeps daily clutter out of sight.\n\nUpstairs you get a quiet primary suite overlooking mature trees, plus a dedicated home office with double doors.\n\nOpen house runs this Saturday and Sunday from one to four. Message me for the floor plan and full disclosure packet."
+        },
+        {
+          "title": "Monthly Neighborhood Market Update",
+          "wpm": 145,
+          "script": "Here is your sixty-second Westside housing update for this month.\n\nActive listings rose twelve percent compared to last spring, giving buyers more breathing room, while well-priced homes under eight hundred thousand still averaged fourteen days on market.\n\nIf you are thinking about selling before summer, curb appeal and clean pre-listing inspections are separating top offers from price cuts.\n\nComment MARKET and I will send over the street-by-street sales report for your zip code."
+        }
+      ]
+    },
+    {
+      "slug": "saas-demo-loom",
+      "url": "https://yapcam.cc/scripts/saas-demo-loom",
+      "category": "Business & B2B",
+      "title": "SaaS Demo & Loom Video Script Templates",
+      "recommended_wpm": 150,
+      "target_seconds": 90,
+      "lead": "Prospects stop watching product demos the moment a presenter rambles through menus. Draft a 90-second problem-to-payoff script below, place YapCam's free web teleprompter right under your webcam while sharing your screen, and record in one crisp pass.",
+      "camera_setup_tips": [
+        "Open the free web teleprompter in a narrow window directly under your laptop camera while recording Loom, OBS, or Screen Studio.",
+        "Anchor every 15 seconds to one visible click on screen: state the buyer outcome first, then click.",
+        "Keep outbound sales Looms strictly under 75 seconds (about 180 words at 150 WPM)."
+      ],
+      "presets": [
+        {
+          "title": "90s SaaS Product Demo",
+          "wpm": 150,
+          "script": "In the next ninety seconds I will show you how revenue teams cut weekly reporting from four hours down to three clicks.\n\nRight now, most teams pull spreadsheets from three different tools every Monday morning and still argue over which number is current.\n\nWatch what happens when you connect your CRM once. On the overview screen, every pipeline stage updates automatically with zero manual formulas.\n\nClick any deal row to see exact activity history and next-step alerts without switching tabs. And when leadership asks for the Friday summary, press Export to share a live link in two seconds.\n\nStart your free trial below to plug in your own workspace in under five minutes."
+        },
+        {
+          "title": "60s Outbound Sales Loom",
+          "wpm": 150,
+          "script": "Hi Alex, I spent five minutes looking at your checkout flow this morning and spotted one quick win that usually lifts mobile completion by ten to fifteen percent.\n\nRight here on step two, mobile visitors have to scroll past four optional fields before seeing the payment button.\n\nWe helped two teams in your space collapse that into one clean screen last quarter without touching their billing backend.\n\nHappy to send over the exact two-minute teardown if useful. Just reply yes and I will share the notes."
+        }
+      ]
+    },
+    {
+      "slug": "product-launch-video",
+      "url": "https://yapcam.cc/scripts/product-launch-video",
+      "category": "Business & B2B",
+      "title": "Product Launch Video Script Templates",
+      "recommended_wpm": 155,
+      "target_seconds": 60,
+      "lead": "Great launch videos move fast from the old frustration to the live aha moment. Use these structured launch templates to keep every sentence tight, verify exact timing at 150 WPM, and film clean 4K founder narration on iPhone or desktop.",
+      "camera_setup_tips": [
+        "Spend at most 15 seconds on the problem, 35 seconds showing the new product in action, and 10 seconds on the call to action.",
+        "Read launch narration slightly brighter (150 to 160 WPM) with crisp pauses before unveiling the product name.",
+        "Export clean breath-spaced lines to your iPhone so you can film A-roll anywhere with natural light."
+      ],
+      "presets": [
+        {
+          "title": "60s Product Launch Script",
+          "wpm": 155,
+          "script": "Today we are launching version two, built for anyone tired of wrestling bloated tools just to ship one clean piece of work.\n\nFor the past year we watched creators bounce between three apps to write, time, and record a single two-minute clip.\n\nSo we rebuilt the entire workflow around one simple idea: paste your words, look straight at the lens, and let the software follow your voice automatically.\n\nNo complicated timelines, no steep monthly bundle, and zero cloud uploads.\n\nIt is live right now in your browser and on the App Store with a free seven-day Pro trial. Try it on your very next project and tell us what you think."
+        },
+        {
+          "title": "30s Launch Teaser",
+          "wpm": 160,
+          "script": "Tomorrow we are shipping the update our community asked for all year.\n\nFaster setup, native iPad support, and voice-following scroll in thirty-three languages, all running privately on your own device.\n\nDrop a comment if you want early access the minute it goes live."
+        }
+      ]
+    },
+    {
+      "slug": "medical-legal-explainer",
+      "url": "https://yapcam.cc/scripts/medical-legal-explainer",
+      "category": "Regulated & Live",
+      "title": "Medical, Dental & Legal Explainer Video Script Templates",
+      "recommended_wpm": 130,
+      "target_seconds": 90,
+      "lead": "Doctors, dentists, attorneys, and financial advisors cannot improvise away from approved wording or upload sensitive drafts to third-party clouds. YapCam keeps scripts, voice, and 4K video 100% on your own iPhone or browser while following your exact compliance-approved text.",
+      "camera_setup_tips": [
+        "Use a calm, reassuring 125 to 135 WPM pace so patients and clients easily follow technical terms.",
+        "Keep sentences under 18 words and place your required disclaimer cleanly in its own final paragraph.",
+        "Because YapCam runs speech recognition locally with no account or cloud sync, scripts never leave your device."
+      ],
+      "presets": [
+        {
+          "title": "Patient Education Explainer",
+          "wpm": 130,
+          "script": "One of the most common questions patients ask before their first consultation is what recovery actually looks like during week one.\n\nHere is what to expect step by step. For the first forty-eight hours, mild soreness is completely normal and usually responds well to rest and the written care plan we send home with you.\n\nBy day four most patients return to light desk work, while we recommend avoiding heavy lifting until your follow-up check on day ten.\n\nEvery patient heals at their own pace, so this video is for general education only and does not replace personal medical advice. Call our clinic anytime if you have specific symptoms or questions."
+        },
+        {
+          "title": "Legal FAQ Video Script",
+          "wpm": 130,
+          "script": "Before you sign a commercial lease, check three clauses that catch small business owners off guard every year.\n\nFirst, confirm who pays for major HVAC and structural repairs, not just routine upkeep. Second, review the personal guarantee cap so your liability steps down after two years of on-time payments. Third, verify your renewal notice window so you never miss the deadline.\n\nThis overview is general legal information, not legal advice for your specific contract. Reach out to a licensed attorney in your state before signing."
+        }
+      ]
+    },
+    {
+      "slug": "iphone-tripod-eye-contact",
+      "url": "https://yapcam.cc/scripts/iphone-tripod-eye-contact",
+      "category": "Camera Setups",
+      "title": "iPhone Tripod Eye-Contact Teleprompter Guide & Test Script",
+      "recommended_wpm": 145,
+      "target_seconds": 45,
+      "lead": "Great eye contact is geometry, not acting. Mount your iPhone at eye level, sit 65 to 90 cm away, narrow your script window directly under the front camera lens, and test this calibration script before recording your next batch.",
+      "camera_setup_tips": [
+        "Align the front camera lens directly with your eyes (never angled upward from a low desk stand).",
+        "Stand or sit at full arm's length (65 to 90 cm) so the vertical eye-drop angle stays under 2 degrees.",
+        "Pinch YapCam's script window narrow (4 to 6 words per line) right underneath the lens so your pupils never sweep left to right."
+      ],
+      "presets": [
+        {
+          "title": "iPhone Eye-Contact Calibration Script",
+          "wpm": 145,
+          "script": "This is a quick eye-contact test at arm's length from my iPhone lens.\n\nMy tripod is at eye level, my script window is pinched narrow right under the camera, and Follow voice is tracking my pace automatically.\n\nI am pausing for two full seconds right here while looking straight at the lens. Now I finish naturally and hold a calm smile for one beat before stopping."
+        },
+        {
+          "title": "60s iPhone Tripod Video",
+          "wpm": 150,
+          "script": "You do not need a three-hundred-dollar glass rig or a synthetic AI eye-contact filter to look natural on camera.\n\nPut your iPhone on a simple tripod at eye height, step back seventy centimeters, and place a narrow teleprompter strip directly beneath the front lens.\n\nWhen every sentence is twelve words long and the text moves strictly with your voice, your eyes stay locked on the viewer and every blink looks completely human.\n\nTest this calibration once, play back the ten-second clip, and you will never go back to memorizing scripts again."
+        }
+      ]
+    },
+    {
+      "slug": "ipad-pro-desk-teleprompter",
+      "url": "https://yapcam.cc/scripts/ipad-pro-desk-teleprompter",
+      "category": "Camera Setups",
+      "title": "iPad Pro Desk Teleprompter Setup & Script Templates",
+      "recommended_wpm": 140,
+      "target_seconds": 90,
+      "lead": "An iPad on an eye-level desk stand gives you crisp, comfortable reading distance for 10-minute YouTube scripts, webinars, and solo podcasts without buying a separate studio monitor. Test your script below and open it on your iPad in one tap.",
+      "camera_setup_tips": [
+        "Mount the iPad right behind your desk microphone so the camera lens aligns closely with your reading line.",
+        "Narrow the text column to the center third of your 11-inch or 13-inch iPad screen to prevent wide eye sweep.",
+        "Using an iPad inside a physical glass teleprompter tray? Press Mirror (M) in YapCam's web teleprompter to flip text cleanly."
+      ],
+      "presets": [
+        {
+          "title": "iPad Desk Teleprompter Test",
+          "wpm": 140,
+          "script": "Testing my iPad desk teleprompter setup at one meter from the camera lens.\n\nWith a narrow center text column and large white type on a dark background, reading feels relaxed even across a ten-minute script.\n\nBecause voice-following scroll waits whenever I take a breath or point at my slides, I never have to reach for a foot pedal or scroll wheel mid-take.\n\nReady to roll the full episode in one clean pass."
+        },
+        {
+          "title": "iPad Studio YouTube Opening",
+          "wpm": 145,
+          "script": "Welcome back to the studio. Today we are breaking down the complete workflow behind filming three long-form videos in a single afternoon without burning out.\n\nThe secret is separating writing from recording. Draft everything in plain spoken paragraphs first, time your runtime at 145 words a minute, and send the formatted pack straight to your iPad desk stand.\n\nOnce lighting and sound are set, you simply sit down, look straight into the lens, and read at your natural pace from start to finish. Let's get into step one."
+        }
+      ]
+    },
+    {
+      "slug": "coaching-video-scripts",
+      "url": "https://yapcam.cc/scripts/coaching-video-scripts",
+      "category": "Education & Audio",
+      "title": "Coaching & Consulting Video Script Templates",
+      "recommended_wpm": 140,
+      "target_seconds": 60,
+      "lead": "Prospective coaching clients hire your voice, clarity, and presence. Use these story-plus-action templates paced at 135 to 145 WPM so every client tip or discovery-call invite sounds like a genuine conversation straight to camera.",
+      "camera_setup_tips": [
+        "Speak at a warm 135 to 145 WPM and write with 'you' instead of 'everyone' so each viewer feels spoken to directly.",
+        "Pause for one full beat after asking a reflective coaching question; Follow voice waits right with you.",
+        "Film a week of short coaching tips in 20 minutes using YapCam on iPhone with natural window light."
+      ],
+      "presets": [
+        {
+          "title": "60s Client Coaching Insight",
+          "wpm": 140,
+          "script": "If you feel busy from eight in the morning until seven at night yet your biggest goal barely moved this month, listen closely.\n\nMost high performers do not have a time-management problem. They have a decision-fatigue problem. When you start your morning inside email, you spend your sharpest two hours reacting to someone else's priorities.\n\nTry one simple rule for the next five days. Protect the first sixty minutes of your day for one needle-moving task before opening a single message.\n\nNotice how much calmer the rest of your afternoon feels by Friday. Send me a message if you want the one-page weekly planning sheet I use with private clients."
+        },
+        {
+          "title": "New Coaching Client Welcome",
+          "wpm": 135,
+          "script": "Welcome to the program. I am genuinely glad you are here, and I want your first week to feel focused and simple.\n\nBefore our kickoff session, take ten minutes to complete the short intake form below so we can skip generic advice and focus straight on your top two priorities.\n\nBring one real decision you want solved this month, and I will see you on our call."
+        }
+      ]
+    },
+    {
+      "slug": "ugc-ad-scripts",
+      "url": "https://yapcam.cc/scripts/ugc-ad-scripts",
+      "category": "Social & Video",
+      "title": "UGC Ad Script Templates (30s & 45s Hook-Body-CTA)",
+      "recommended_wpm": 170,
+      "target_seconds": 35,
+      "lead": "Brands pay top UGC creators for crisp, natural delivery and multiple 3-second hook variations delivered on deadline. Time your 30s and 45s direct-response scripts below, then film clean 4K vertical takes on iPhone with zero watermark.",
+      "camera_setup_tips": [
+        "Record three different 3-second hooks (8 to 10 words each) before filming the shared body so brands get instant A/B test variants.",
+        "Hold the product near chest height while reading from YapCam's narrow lens-level script strip.",
+        "Deliver raw, watermark-free 4K 60 fps clips straight from Photos so media buyers can crop and caption cleanly."
+      ],
+      "presets": [
+        {
+          "title": "35s Problem-Solution UGC Ad",
+          "wpm": 170,
+          "script": "Okay, nobody warned me how much time I was wasting until I tried this.\n\nI used to spend twenty minutes every morning dealing with the exact same mess, and honestly I almost gave up on fixing it.\n\nThen a friend sent me Brand X. It took literally thirty seconds to set up, worked on the very first try, and now it is the only thing I reach for every day.\n\nIf you have been putting this off, grab it while their starter bundle is still in stock at the link below."
+        },
+        {
+          "title": "UGC 3-Hook A/B Test Pack",
+          "wpm": 170,
+          "script": "Hook one: Stop scrolling if you still do this the hard way every single week.\n\nHook two: Three reasons I finally switched after using the old version for two years.\n\nHook three: I tested this for fourteen days so you do not have to waste your money.\n\nBody: Here is what surprised me most. Setup took under a minute, the quality actually matched the demos, and I got my time back on day one. Tap below to try it yourself with their thirty-day guarantee."
+        }
+      ]
+    },
+    {
+      "slug": "keynote-rehearsal-scripts",
+      "url": "https://yapcam.cc/scripts/keynote-rehearsal-scripts",
+      "category": "Regulated & Live",
+      "title": "Keynote, Pitch & Speech Rehearsal Script Templates",
+      "recommended_wpm": 120,
+      "target_seconds": 120,
+      "lead": "Stage timers and investor pitch clocks are unforgiving. Rehearsing at a measured 115 to 130 WPM locks in your pauses, eliminates rushing under adrenaline, and ensures you finish cleanly ahead of the red light.",
+      "camera_setup_tips": [
+        "Rehearse live speeches at 115 to 125 WPM (slower than YouTube) to leave room for audience laughter, applause, and slide transitions.",
+        "Insert blank lines where you plan to pause for two full seconds and scan the room.",
+        "Practice out loud with YapCam's Follow voice on desktop or iPhone so you feel your real stage cadence."
+      ],
+      "presets": [
+        {
+          "title": "Conference Keynote Opener",
+          "wpm": 120,
+          "script": "Good morning everyone. Two years ago I walked into a room very much like this one convinced we were about to ship our biggest breakthrough.\n\nThree weeks later, almost nobody used it.\n\nThat failure taught our team more than our previous five launches combined. We had fallen in love with clever complexity while our users simply wanted one stubborn bottleneck removed from their day.\n\nOver the next fifteen minutes I want to share the three questions we now ask before writing a single line of code, and how those three questions turned our quietest idea into our fastest-growing product. Let's start with question number one."
+        },
+        {
+          "title": "60s Investor Pitch Summary",
+          "wpm": 130,
+          "script": "Every day, millions of creators, founders, and educators record talking-head video on their phones, yet almost all of them still burn hours memorizing lines or editing out false starts.\n\nWe built YapCam: a 4K camera with an on-device voice-following teleprompter that works in thirty-three languages with zero cloud upload and zero account friction.\n\nCreators find us through free browser pacing tools and convert straight into our iOS Pro subscription. Today we are scaling organic acquisition across five core languages with proven paid demand and lean unit economics."
+        }
+      ]
+    },
+    {
+      "slug": "news-commentary-teleprompter",
+      "url": "https://yapcam.cc/scripts/news-commentary-teleprompter",
+      "category": "Regulated & Live",
+      "title": "News, Field Standup & Commentary Teleprompter Scripts",
+      "recommended_wpm": 155,
+      "target_seconds": 60,
+      "lead": "Independent journalists, newsletter hosts, and daily commentators win on speed and clarity. Time your 60-to-90 second rundown at 155 WPM below, format into clean declarative lines, and record anywhere on iPhone with offline Follow voice and USB-C mic monitoring.",
+      "camera_setup_tips": [
+        "Use crisp 10-to-15 word declarative sentences at 150 to 165 WPM for authoritative broadcast cadence.",
+        "Plug in a directional USB-C handheld or lavalier mic; switch to fixed speed in one tap if heavy wind hits outdoors.",
+        "Draft your rundown in ChatGPT or Claude via YapCam's MCP server and open it straight on your phone in seconds."
+      ],
+      "presets": [
+        {
+          "title": "60s Daily News Briefing",
+          "wpm": 155,
+          "script": "Here are the three tech and market stories worth your time this morning in under sixty seconds.\n\nFirst, regulators approved updated cross-border data rules overnight, giving mid-sized software teams ninety days to simplify their consent flows.\n\nSecond, new shipment figures show mobile video creation tools outpacing traditional desktop editing seats for the third straight quarter, driven by solo creators and founder channels.\n\nThird, independent publishers are shifting back toward owned email lists and embeddable utilities as social reach grows less predictable.\n\nFull source links are in today's briefing below. See you back here tomorrow morning."
+        },
+        {
+          "title": "30s Mobile Field Standup",
+          "wpm": 155,
+          "script": "Reporting live outside City Hall where council members are wrapping up a three-hour vote on the downtown transit expansion.\n\nLocal business groups pushed for phased construction starting next spring, while neighborhood advocates pressed for dedicated bike lanes along the main corridor.\n\nWe will bring you the final tally as soon as doors open behind me."
+        }
+      ]
+    }
+  ]
+}
