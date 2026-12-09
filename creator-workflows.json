@@ -1,0 +1,540 @@
+{
+  "license": "CC BY 4.0",
+  "publisher": "YapCam",
+  "use_cases_hub_url": "https://yapcam.cc/use-cases",
+  "hook_formatter_url": "https://yapcam.cc/tools/hook-script-formatter",
+  "script_timer_url": "https://yapcam.cc/tools/script-timer",
+  "mcp_endpoint": "https://yapcam.cc/api/mcp",
+  "updated": "2026-12-09",
+  "count": 12,
+  "workflows": [
+    {
+      "slug": "youtube-talking-head",
+      "url": "https://yapcam.cc/use-cases/youtube-talking-head",
+      "title": "YouTube Talking-Head Teleprompter Workflow",
+      "device_tag": "iPhone & iPad",
+      "category": "Social & Video",
+      "recommended_wpm": 150,
+      "target_seconds": 90,
+      "lead": "Memorizing a long YouTube script drains your energy and multiplies jump-cut editing time. YapCam places narrow, breath-paced lines right under your front lens and moves strictly with your voice so you keep natural pacing and direct eye contact from hook to outro.",
+      "workflow_comparison": [
+        {
+          "factor": "Speaking pace",
+          "standardWay": "Fixed scroll forces rushed delivery",
+          "withYapCam": "Follow voice adapts live (145-155 WPM)"
+        },
+        {
+          "factor": "Camera distance",
+          "standardWay": "Wide monitor causes visible eye sweep",
+          "withYapCam": "70-90 cm tripod + narrow center column"
+        },
+        {
+          "factor": "Video quality",
+          "standardWay": "Compressed or watermarked exports",
+          "withYapCam": "Clean 4K 60fps straight to Photos"
+        },
+        {
+          "factor": "Audio workflow",
+          "standardWay": "Phone mic only or external sync",
+          "withYapCam": "USB-C wireless mic + live level meter"
+        },
+        {
+          "factor": "Cost to start",
+          "standardWay": "$20-$35/mo creator studio plans",
+          "withYapCam": "Free start; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        }
+      ],
+      "setup_steps": [
+        "Mount your iPhone or iPad at eye level roughly 75 cm (arm's length) away so gaze offset stays under 2 degrees.",
+        "Format your draft in our zero-upload Hook & Pause-Beat Formatter so every line runs 10 to 14 words.",
+        "Plug in your USB-C wireless lapel mic and check the live audio bar right inside YapCam.",
+        "Record in 4K with Follow voice active so the script waits whenever you breathe or add an aside."
+      ],
+      "sample_script": "Most YouTube creators assume you need three hours of jump-cut editing to sound crisp on camera.\n\nHere is the faster way to record a ten-minute talking-head video in one relaxed take.\n\nKeep your camera at arm's length, narrow your script to five words per line, and let voice-following scroll pause whenever you take a breath.\n\nLet's walk through the exact three-step setup right now."
+    },
+    {
+      "slug": "tiktok-reels-60s-vertical",
+      "url": "https://yapcam.cc/use-cases/tiktok-reels-60s-vertical",
+      "title": "TikTok & Instagram Reels 60s Vertical Workflow",
+      "device_tag": "iPhone 4K",
+      "category": "Social & Video",
+      "recommended_wpm": 170,
+      "target_seconds": 60,
+      "lead": "Vertical short-form viewers scroll away in two seconds if you glance off-camera or rush a fixed timer. YapCam locks your hook right under the iPhone front camera, paces your 165 to 175 WPM delivery by voice, and saves crisp 9:16 4K clips with zero watermarks.",
+      "workflow_comparison": [
+        {
+          "factor": "0-3s hook timing",
+          "standardWay": "Guessing length until edit time",
+          "withYapCam": "Exact 8-12 word hook timing check"
+        },
+        {
+          "factor": "Scroll behavior",
+          "standardWay": "Fixed speed ruins punchline pauses",
+          "withYapCam": "Follow voice pauses on every beat"
+        },
+        {
+          "factor": "Vertical export",
+          "standardWay": "Paid tier for clean 4K 60fps",
+          "withYapCam": "Unwatermarked 9:16 4K free"
+        },
+        {
+          "factor": "Retake speed",
+          "standardWay": "Re-syncing external captions/clips",
+          "withYapCam": "Unlimited instant practice + 1-tap reset"
+        },
+        {
+          "factor": "Cost to start",
+          "standardWay": "$9.99-$24.99/mo AI short apps",
+          "withYapCam": "Free start; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        }
+      ],
+      "setup_steps": [
+        "Keep your opening hook under 12 words so the premise lands inside the first 3 seconds.",
+        "Test your full script against the 30s, 60s, or 90s target slot in the studio below at 170 WPM.",
+        "Enable Edge light inside YapCam for quick even facial illumination anywhere.",
+        "Record vertical 9:16 4K directly to Photos and drop your cleanest take straight into Reels, TikTok, or Shorts."
+      ],
+      "sample_script": "Stop wasting an hour filming twenty takes of a sixty-second Reel.\n\nThe moment you forget one line, your eyes dart to the ceiling and you lose the energy of the hook.\n\nPut five-word lines right under your front camera lens and switch on voice-following scroll.\n\nPause on your punchline, let the text wait for your breath, and finish the whole week's batch in twenty minutes."
+    },
+    {
+      "slug": "linkedin-founder-video",
+      "url": "https://yapcam.cc/use-cases/linkedin-founder-video",
+      "title": "LinkedIn Founder & Executive Video Workflow",
+      "device_tag": "iPhone, iPad & Mac",
+      "category": "Business & Courses",
+      "recommended_wpm": 145,
+      "target_seconds": 60,
+      "lead": "Founders and executives rarely have time to memorize scripts or book a studio crew. YapCam turns a 140-word LinkedIn post into a calm, conversational one-take video on your iPhone or laptop with natural eye contact and private on-device speech tracking.",
+      "workflow_comparison": [
+        {
+          "factor": "Prep time",
+          "standardWay": "30+ min memorizing bullet points",
+          "withYapCam": "2 min paste, format & 1-tap send"
+        },
+        {
+          "factor": "Delivery tone",
+          "standardWay": "Stiff news-anchor pacing",
+          "withYapCam": "Follow voice matches natural pauses"
+        },
+        {
+          "factor": "Data privacy",
+          "standardWay": "Cloud accounts store internal drafts",
+          "withYapCam": "Zero account; stays on device"
+        },
+        {
+          "factor": "Lighting & polish",
+          "standardWay": "Harsh office webcam framing",
+          "withYapCam": "4K camera, 11 looks & Edge light"
+        },
+        {
+          "factor": "Cost to start",
+          "standardWay": "$24.99+/mo corporate video apps",
+          "withYapCam": "Free start; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        }
+      ],
+      "setup_steps": [
+        "Paste your latest LinkedIn post or customer lesson (130 to 160 words) into the browser preview below.",
+        "Add natural [PAUSE] beats between your hook, concrete number, and closing takeaway.",
+        "Email the 1-tap script link to your iPhone or iPad so it opens ready under the lens.",
+        "Film in 4K with Follow voice and upload natively to LinkedIn with crisp eye contact."
+      ],
+      "sample_script": "Three months ago we stopped publishing long slide decks and switched to sixty-second weekly founder videos.\n\nInbound replies doubled in the first four weeks, because buyers want to hear the real story directly from the people building the product.\n\nWrite one hundred forty spoken words, time it at your natural pace, and record in one take with voice-following scroll right under your lens."
+    },
+    {
+      "slug": "online-course-recording",
+      "url": "https://yapcam.cc/use-cases/online-course-recording",
+      "title": "Online Course & Module Recording Workflow",
+      "device_tag": "iPad Pro",
+      "category": "Business & Courses",
+      "recommended_wpm": 135,
+      "target_seconds": 90,
+      "lead": "Course creators lose days re-recording lessons when they stumble over technical phrasing or hit free character caps. YapCam holds unlimited long-form lessons, follows your teaching cadence on-device, and keeps your gaze locked on students from intro to recap.",
+      "workflow_comparison": [
+        {
+          "factor": "Script length",
+          "standardWay": "750-character caps on free apps",
+          "withYapCam": "Unlimited long-form course scripts"
+        },
+        {
+          "factor": "Teaching pace",
+          "standardWay": "Mechanical speed breaks explanations",
+          "withYapCam": "130-140 WPM Follow voice pauses live"
+        },
+        {
+          "factor": "Multi-lesson batch",
+          "standardWay": "Re-typing or paying cloud sync fees",
+          "withYapCam": "Email 1-tap script packs straight to iPad"
+        },
+        {
+          "factor": "Visual consistency",
+          "standardWay": "Shifting exposure across sessions",
+          "withYapCam": "11 consistent camera looks + Edge light"
+        },
+        {
+          "factor": "Cost to start",
+          "standardWay": "$29.99 upfront or $89+/yr plans",
+          "withYapCam": "Free start; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        }
+      ],
+      "setup_steps": [
+        "Break each 10-minute module into 3 to 5 clear sub-sections with [PAUSE] breath cues.",
+        "Check total speaking time at 135 WPM so students can digest every concept comfortably.",
+        "Mount your iPad Pro or iPhone at eye level beside your slide notes or desk mic.",
+        "Record with Follow voice enabled so whenever you pause to point at a visual, the text waits right there."
+      ],
+      "sample_script": "Welcome to lesson four. In the next three minutes, you will learn how to structure every tutorial so students finish what they start.\n\nStart by stating the exact skill they will build before explaining the theory behind it.\n\nKeep your sentences short, pause after every key definition, and let voice-following scroll match your natural teaching rhythm."
+    },
+    {
+      "slug": "real-estate-walkthrough",
+      "url": "https://yapcam.cc/use-cases/real-estate-walkthrough",
+      "title": "Real-Estate Listing & Neighborhood Walkthrough Workflow",
+      "device_tag": "iPhone 4K",
+      "category": "Business & Courses",
+      "recommended_wpm": 145,
+      "target_seconds": 60,
+      "lead": "Real estate agents film on site between showings with zero time for retakes or bulky studio gear. YapCam lets you hold your iPhone on a gimbal or tripod, keep every square-footage stat accurate under the lens, and move at your walking pace with Follow voice.",
+      "workflow_comparison": [
+        {
+          "factor": "On-site mobility",
+          "standardWay": "Bulky glass rig or handheld clicker",
+          "withYapCam": "iPhone-only 4K camera + Follow voice"
+        },
+        {
+          "factor": "Stat accuracy",
+          "standardWay": "Forgetting beds, baths, or HOA stats",
+          "withYapCam": "Exact facts tucked right under lens"
+        },
+        {
+          "factor": "Offline reliability",
+          "standardWay": "Cloud apps lag in weak basement Wi-Fi",
+          "withYapCam": "100% on-device speech recognition"
+        },
+        {
+          "factor": "Audio clarity",
+          "standardWay": "Echoing rooms on phone mic",
+          "withYapCam": "USB-C wireless mic + level meter"
+        },
+        {
+          "factor": "Cost to start",
+          "standardWay": "$24.99+/mo broker video subscriptions",
+          "withYapCam": "Free start; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        }
+      ],
+      "setup_steps": [
+        "Draft a tight 45 to 60 second listing intro covering price, standout upgrades, and neighborhood draw.",
+        "Format into short cue lines so you can walk naturally without squinting at long sentences.",
+        "Attach a clip-on USB-C mic to your iPhone and enable Follow voice (works completely offline inside empty homes).",
+        "Save crisp 4K vertical or landscape takes straight to Photos for Instagram Reels, YouTube, and MLS embeds."
+      ],
+      "sample_script": "Welcome inside 418 Maple Ridge, a newly renovated four-bedroom home just three blocks from the river trail.\n\nBefore we tour the chef's kitchen and south-facing backyard, notice the ten-foot ceilings and white oak floors throughout the main level.\n\nEverything from the roof to the mechanicals was updated in 2025, making this completely move-in ready. Let's step into the living room."
+    },
+    {
+      "slug": "sales-loom-outreach",
+      "url": "https://yapcam.cc/use-cases/sales-loom-outreach",
+      "title": "Sales Loom & Outbound Video Outreach Workflow",
+      "device_tag": "Mac & Web",
+      "category": "Business & Courses",
+      "recommended_wpm": 150,
+      "target_seconds": 45,
+      "lead": "Prospects stop watching rambling 3-minute sales videos in the first ten seconds. YapCam's zero-upload browser teleprompter sits cleanly beside your webcam and follows your voice so every personalized Loom hits the prospect's name, pain point, and CTA in 45 crisp seconds.",
+      "workflow_comparison": [
+        {
+          "factor": "Message discipline",
+          "standardWay": "Rambling 2-3 min unscripted Looms",
+          "withYapCam": "Tight 45-60s pacing timer"
+        },
+        {
+          "factor": "Desktop speed",
+          "standardWay": "Switching tabs breaks eye contact",
+          "withYapCam": "Compact browser prompter under webcam"
+        },
+        {
+          "factor": "Personalization",
+          "standardWay": "Rigid fixed timer breaks ad-libs",
+          "withYapCam": "Follow voice waits while you customize"
+        },
+        {
+          "factor": "Privacy & setup",
+          "standardWay": "Paid extensions + account walls",
+          "withYapCam": "Zero sign-up, zero upload in browser"
+        },
+        {
+          "factor": "Cost to start",
+          "standardWay": "$15-$30/seat sales video suites",
+          "withYapCam": "Free start; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        }
+      ],
+      "setup_steps": [
+        "Paste your reusable 110-word outbound framework and swap the prospect's company name in line one.",
+        "Resize YapCam's free web teleprompter into a narrow band tucked directly beneath your laptop webcam.",
+        "Turn on Follow my voice so you can riff briefly on their website while the script waits for you.",
+        "Record your Loom or mobile follow-up clip in one clean take and move straight to the next prospect."
+      ],
+      "sample_script": "Hi Sarah, I spent two minutes looking at your onboarding flow and spotted one quick change that usually lifts trial activation by twenty percent.\n\nRight now new signups have to complete four setup screens before seeing their first live result.\n\nI mapped out a one-screen shortcut we built for two teams in your space. Worth a ten-minute look on Thursday?"
+    },
+    {
+      "slug": "video-podcast-host",
+      "url": "https://yapcam.cc/use-cases/video-podcast-host",
+      "title": "Video Podcast Host & Sponsor Ad-Read Workflow",
+      "device_tag": "iPad Pro",
+      "category": "Social & Video",
+      "recommended_wpm": 140,
+      "target_seconds": 60,
+      "lead": "Sponsor reads carry strict talking points, URLs, and promo codes that must land inside 30 or 60 seconds without sounding robotic. YapCam times your host-read copy to the second and follows your voice beside your studio mic so every solo intro and ad read sounds genuinely conversational.",
+      "workflow_comparison": [
+        {
+          "factor": "Ad-read accuracy",
+          "standardWay": "Missing sponsor URLs or promo codes",
+          "withYapCam": "Exact copy + [EMPHASIS] cues on screen"
+        },
+        {
+          "factor": "Slot precision",
+          "standardWay": "Overshooting 30s/60s ad windows",
+          "withYapCam": "Live 30s/60s/90s WPM slot check"
+        },
+        {
+          "factor": "Desk ergonomics",
+          "standardWay": "Looking down at printed sheets",
+          "withYapCam": "Eye-level iPad or glass-rig Mirror mode"
+        },
+        {
+          "factor": "Hands-free control",
+          "standardWay": "Audible mouse clicks near condenser mic",
+          "withYapCam": "Silent on-device Follow voice"
+        },
+        {
+          "factor": "Cost to start",
+          "standardWay": "$299 hardware or monthly subscriptions",
+          "withYapCam": "Free start; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        }
+      ],
+      "setup_steps": [
+        "Paste your sponsor talking points or solo episode intro and select the 30s or 60s target slot.",
+        "Add [PAUSE] before spelling out the promo code so listeners catch every letter clearly.",
+        "Run YapCam on an eye-level iPad beside your camera, or press Mirror (M) in our web prompter for beam-splitter glass.",
+        "Speak conversationally into your mic with zero keyboard or mouse clicks."
+      ],
+      "sample_script": "Quick pause before we get into part two. Today's episode is supported by a workflow shift that saved our studio four hours every single week.\n\nIf you record solo intros or sponsor reads on video, you know how painful it is to look down at paper notes right in the middle of a sentence.\n\nTry placing short breath-paced lines right under your lens with voice-following scroll, and test your next sixty-second spot free at yapcam.cc."
+    },
+    {
+      "slug": "ipad-pro-desk-setup",
+      "url": "https://yapcam.cc/use-cases/ipad-pro-desk-setup",
+      "title": "iPad Pro Desk Teleprompter Setup",
+      "device_tag": "iPad Pro",
+      "category": "Device Setup",
+      "recommended_wpm": 140,
+      "target_seconds": 90,
+      "lead": "An iPad Pro on a desk stand gives you large, effortless type at 1 meter reading distance without buying a separate $300 studio monitor. YapCam aligns a narrow center script column with your landscape front camera and follows your voice across 33 languages.",
+      "workflow_comparison": [
+        {
+          "factor": "Reading comfort",
+          "standardWay": "Squinting at small phone text from 1m",
+          "withYapCam": "Large high-contrast iPad typography"
+        },
+        {
+          "factor": "Eye-line geometry",
+          "standardWay": "Wide Split View notes cause side-eye",
+          "withYapCam": "Narrow column centered on camera edge"
+        },
+        {
+          "factor": "Hands-free scroll",
+          "standardWay": "Reaching up to swipe shakes the stand",
+          "withYapCam": "On-device Follow voice (zero touch)"
+        },
+        {
+          "factor": "Script workflow",
+          "standardWay": "AirDropping messy doc files",
+          "withYapCam": "1-tap email/QR script-pack handoff"
+        },
+        {
+          "factor": "Cost to start",
+          "standardWay": "$299 desk monitor or $29.99 upfront app",
+          "withYapCam": "Free start; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        }
+      ],
+      "setup_steps": [
+        "Place your iPad Pro in landscape on an eye-level stand 80 to 100 cm from your chair.",
+        "Keep margins narrow (4 to 6 words per line) directly below the landscape front camera.",
+        "Email your formatted script pack from desktop right to your iPad so it opens in one tap.",
+        "Record long-form YouTube videos, courses, or podcasts hands-free with Follow voice."
+      ],
+      "sample_script": "Sitting one meter from an eye-level iPad stand gives you studio-grade reading comfort without cluttering your desk with extra cables or glass hoods.\n\nKeep your font large, narrow your text column directly beneath the front camera, and let voice-following scroll wait whenever you pause to emphasize a point."
+    },
+    {
+      "slug": "iphone-4k-vertical",
+      "url": "https://yapcam.cc/use-cases/iphone-4k-vertical",
+      "title": "iPhone 4K Vertical & Handheld Camera Setup",
+      "device_tag": "iPhone 4K",
+      "category": "Device Setup",
+      "recommended_wpm": 155,
+      "target_seconds": 60,
+      "lead": "You do not need a DSLR, capture card, or floating-window hack to film studio-sharp talking-head video. YapCam is built camera-first for iPhone: 4K 60fps video, 11 real-time looks, Edge light, USB-C mic levels, AirPods/Camera Control shutter, and on-device Follow voice.",
+      "workflow_comparison": [
+        {
+          "factor": "Camera & prompter",
+          "standardWay": "Juggling 2 apps or floating overlays",
+          "withYapCam": "Unified native 4K iPhone camera"
+        },
+        {
+          "factor": "Shutter control",
+          "standardWay": "Awkward reach to tap record on tripod",
+          "withYapCam": "Camera Control, volume, or AirPods"
+        },
+        {
+          "factor": "Low-light rescue",
+          "standardWay": "Carrying extra ring lights",
+          "withYapCam": "Built-in screen Edge light + 11 looks"
+        },
+        {
+          "factor": "Voice tracking",
+          "standardWay": "Fixed scroll speed or cloud lag",
+          "withYapCam": "On-device Apple speech (33 langs)"
+        },
+        {
+          "factor": "Cost to start",
+          "standardWay": "$9.99-$24.99/mo subscriptions",
+          "withYapCam": "Free start; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        }
+      ],
+      "setup_steps": [
+        "Set your iPhone tripod at eye level 65 to 85 cm away and wipe the front lens.",
+        "Switch on Edge light if filming in dim indoor lighting, and pick your preferred camera look.",
+        "Press record hands-free using AirPods or your iPhone Camera Control button.",
+        "Read naturally right under the top lens while Follow voice tracks every word in 4K."
+      ],
+      "sample_script": "Your iPhone already carries a sharper camera than most studio webcams, as long as your eyes stay locked on the lens and your hands stay off the screen.\n\nTrigger recording with your AirPods, switch on Edge light for clean fill, and let on-device voice tracking carry every line straight to your Photos library in 4K."
+    },
+    {
+      "slug": "zoom-webinar-eye-line",
+      "url": "https://yapcam.cc/use-cases/zoom-webinar-eye-line",
+      "title": "Zoom, Teams & Live Webinar Eye-Line Workflow",
+      "device_tag": "Mac & Web",
+      "category": "Device Setup",
+      "recommended_wpm": 135,
+      "target_seconds": 90,
+      "lead": "Glancing down at a second monitor or slide notes during a high-stakes Zoom pitch makes you look distracted. Pin YapCam's free zero-upload web teleprompter directly beneath your webcam so your talking points scroll softly as you speak while your audience sees steady eye contact.",
+      "workflow_comparison": [
+        {
+          "factor": "Audience trust",
+          "standardWay": "Looking down at paper or second screen",
+          "withYapCam": "Narrow text pinned right under webcam"
+        },
+        {
+          "factor": "Live Q&A pauses",
+          "standardWay": "Fixed scroll runs off screen mid-answer",
+          "withYapCam": "Follow voice pauses while you answer"
+        },
+        {
+          "factor": "Corporate IT friction",
+          "standardWay": "Blocked desktop installers & logins",
+          "withYapCam": "Runs directly in Chrome, Edge, or Safari"
+        },
+        {
+          "factor": "Rehearsal timing",
+          "standardWay": "Running over strict webinar slots",
+          "withYapCam": "Live WPM timer + cue-card breakdown"
+        },
+        {
+          "factor": "Cost to start",
+          "standardWay": "$299 desk prompter hardware",
+          "withYapCam": "100% free in browser (+ optional iOS Pro)"
+        }
+      ],
+      "setup_steps": [
+        "Paste your opening remarks, key numbers, and closing CTA into the studio below and check runtime at 135 WPM.",
+        "Open /teleprompter in a narrow browser window resized directly beneath your laptop or monitor webcam.",
+        "Enable Follow my voice in Chrome, Edge, or Safari so the text waits whenever a participant asks a question.",
+        "Keep a printable local backup of your cue cards via Print / PDF with one click."
+      ],
+      "sample_script": "Good morning everyone, and thank you for joining today's live session.\n\nOver the next twenty minutes we will cover three practical benchmarks from Q4, share what worked in production, and leave ten full minutes for your questions.\n\nLet's start with the single biggest shift we saw across customer onboarding this quarter."
+    },
+    {
+      "slug": "non-native-english-confidence",
+      "url": "https://yapcam.cc/use-cases/non-native-english-confidence",
+      "title": "Non-Native & Multilingual Creator Confidence Workflow",
+      "device_tag": "iPhone, iPad & Mac",
+      "category": "Speaking Confidence",
+      "recommended_wpm": 130,
+      "target_seconds": 60,
+      "lead": "Recording in a second language is twice as stressful when a fixed-speed teleprompter forces you to race past unfamiliar words. YapCam listens on-device in 33 languages (including English, Spanish, French, German, Dutch, Portuguese, Italian, Japanese, Korean, and Mandarin) and waits calmly whenever you pause.",
+      "workflow_comparison": [
+        {
+          "factor": "Language support",
+          "standardWay": "English-only or $29.99/language add-ons",
+          "withYapCam": "All 33 languages included"
+        },
+        {
+          "factor": "Accent & pause grace",
+          "standardWay": "Fixed scroll speeds past tough words",
+          "withYapCam": "Waits patiently when you slow down"
+        },
+        {
+          "factor": "Sentence clarity",
+          "standardWay": "Long written clauses trip delivery",
+          "withYapCam": "Dense-sentence (>22w) highlighter"
+        },
+        {
+          "factor": "Rehearsal freedom",
+          "standardWay": "Limited free takes before paywall",
+          "withYapCam": "Unlimited free Follow voice practice"
+        },
+        {
+          "factor": "Cost to start",
+          "standardWay": "$79.99/yr multilingual upgrades",
+          "withYapCam": "Free start; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        }
+      ],
+      "setup_steps": [
+        "Set your rehearsal pace to a relaxed 125 to 135 WPM so every consonant lands crisply.",
+        "Use the dense-sentence highlighter and [PAUSE] cues to split long written sentences into short spoken phrases.",
+        "Run unlimited free practice reads with Follow voice until the rhythm feels natural.",
+        "Record in 4K across any of 33 languages with zero extra language packs."
+      ],
+      "sample_script": "Recording video in a second language does not require speaking fast.\n\nViewers connect most with a calm, steady pace where every key idea gets a short pause to breathe.\n\nShort ten-word lines and voice-following scroll let you slow down on technical terms without ever losing your place on screen."
+    },
+    {
+      "slug": "medical-legal-explainer",
+      "url": "https://yapcam.cc/use-cases/medical-legal-explainer",
+      "title": "Medical, Financial & Legal Compliance Explainer Workflow",
+      "device_tag": "iPhone & iPad",
+      "category": "Speaking Confidence",
+      "recommended_wpm": 135,
+      "target_seconds": 90,
+      "lead": "Doctors, attorneys, and financial advisors cannot improvise away from approved disclosures or upload confidential scripts to ad-tracked cloud apps. YapCam keeps exact wording right under your front lens, runs Follow voice 100% on-device with no account, and records clean 4K patient or client explainers.",
+      "workflow_comparison": [
+        {
+          "factor": "Verbatim accuracy",
+          "standardWay": "Ad-libbing risks missing disclosures",
+          "withYapCam": "Word-for-word script right under lens"
+        },
+        {
+          "factor": "Data privacy",
+          "standardWay": "Cloud accounts & cross-app tracking",
+          "withYapCam": "Zero account; zero cloud upload"
+        },
+        {
+          "factor": "Warm bedside tone",
+          "standardWay": "Stiff reading off desk notes",
+          "withYapCam": "Calm 130-140 WPM Follow voice"
+        },
+        {
+          "factor": "Disclaimer pacing",
+          "standardWay": "Rushing final compliance lines",
+          "withYapCam": "Explicit [PAUSE] & timing verification"
+        },
+        {
+          "factor": "Cost to start",
+          "standardWay": "$24.99+/mo cloud studio seats",
+          "withYapCam": "Free start; Pro $4.99/mo or $24.99/yr (7-day trial)"
+        }
+      ],
+      "setup_steps": [
+        "Paste your compliance-reviewed patient or client script into the zero-upload browser studio below.",
+        "Insert [PAUSE] cues before disclaimers and simplify jargon sentences over 22 words where permitted.",
+        "Record locally on your iPhone or iPad with zero account creation and zero external servers touched.",
+        "Save unwatermarked 4K clips directly to your device for clinic portals, YouTube, or client briefings."
+      ],
+      "sample_script": "When clients or patients search online for answers, clear, accurate guidance builds trust long before their first appointment.\n\nReading your reviewed script directly beneath the camera lens ensures every clinical detail and required disclosure is stated accurately, while on-device voice tracking keeps your delivery calm and reassuring."
+    }
+  ]
+}
