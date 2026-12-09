@@ -1,5 +1,5 @@
-id,title,category,length,why,url,script
-"youtube-video","Full YouTube video","","","Every part has one job and the order never changes, so you can film it in sections and still keep viewers to the end.","https://yapcam.cc/script-templates/youtube-video","[The hook: one sentence that names the surprise or the problem.]
+id,title,category,use,words,length,why,url,script
+"youtube-video","Full YouTube video","Creators & Video","A whole video, from hook to outro","133","~53s at 150 WPM","Every part has one job and the order never changes, so you can film it in sections and still keep viewers to the end.","https://yapcam.cc/script-templates/youtube-video","[The hook: one sentence that names the surprise or the problem.]
 
 If you have ever [the problem], stay with me, because by the end of this video you will know [the result].
 
@@ -14,14 +14,14 @@ And finally, [point three]. This is the one that [why it matters most]. [Explain
 So, to recap: [point one], [point two] and [point three].
 
 If this helped, [your one call to action]. And watch [your next video] next, because it picks up right where this one ends."
-"youtube-intro","YouTube video intro","","","It names the problem, promises the payoff and gives one reason to trust you before the viewer can click away.","https://yapcam.cc/script-templates/youtube-intro","If you have ever [the problem your viewer has], this video is for you.
+"youtube-intro","YouTube video intro","Creators & Video","The first 20 seconds of a long video","64","~26s at 150 WPM","It names the problem, promises the payoff and gives one reason to trust you before the viewer can click away.","https://yapcam.cc/script-templates/youtube-intro","If you have ever [the problem your viewer has], this video is for you.
 
 By the end, you will know exactly how to [the result], even if [the obstacle they think they have].
 
 I have [your experience, in one line], and I made every mistake along the way. So let me save you the time.
 
 Here is the first thing most people get wrong."
-"short-form-hook","Short-form hook","","","The surprise comes in the first sentence and the reason to stay in the second, so the scroll stops before second three.","https://yapcam.cc/script-templates/short-form-hook","Stop [the thing your viewer is doing wrong]. Seriously.
+"short-form-hook","Short-form hook","Creators & Video","TikTok, Reels and YouTube Shorts","44","~18s at 150 WPM","The surprise comes in the first sentence and the reason to stay in the second, so the scroll stops before second three.","https://yapcam.cc/script-templates/short-form-hook","Stop [the thing your viewer is doing wrong]. Seriously.
 
 Here is why it is costing you [what they lose].
 
@@ -30,7 +30,7 @@ Instead, try this: [the one change].
 I did it for [how long], and [the result you got].
 
 Save this so you remember it next time."
-"ugc-ad","UGC ad","","","It runs hook, problem, product, proof and offer in a customer's own voice, which is what makes user-generated ads feel like a recommendation.","https://yapcam.cc/script-templates/ugc-ad","[A hook that sounds like a friend, not an ad, for example: I didn't think this would work, but here we are.]
+"ugc-ad","UGC ad","Creators & Video","Paid social ads and brand deals filmed on a phone","83","~33s at 150 WPM","It runs hook, problem, product, proof and offer in a customer's own voice, which is what makes user-generated ads feel like a recommendation.","https://yapcam.cc/script-templates/ugc-ad","[A hook that sounds like a friend, not an ad, for example: I didn't think this would work, but here we are.]
 
 I used to [the problem], and honestly, it was [how it felt].
 
@@ -41,7 +41,7 @@ Here is what happened: [the result you got], after [how long].
 The thing I love is [one detail you can show on camera].
 
 If you [who it is for], try it. [The offer, or where to get it.]"
-"sponsor-read","Sponsor read","","","It starts from your own use of the product, so it sounds like a recommendation rather than an ad.","https://yapcam.cc/script-templates/sponsor-read","Quick break, because this video is sponsored by [sponsor], and I actually use it.
+"sponsor-read","Sponsor read","Creators & Video","A short integration inside a video","73","~29s at 150 WPM","It starts from your own use of the product, so it sounds like a recommendation rather than an ad.","https://yapcam.cc/script-templates/sponsor-read","Quick break, because this video is sponsored by [sponsor], and I actually use it.
 
 Before I found it, [the problem you had]. Now I [what it does for you] in [how long].
 
@@ -50,14 +50,14 @@ What I like most is [one specific feature], because [why it matters to your view
 If you want to try it, the link is in the description, and the first [number] of you get [the offer].
 
 Okay, back to the video."
-"product-review","Product review","","","The verdict comes first and the details follow, which is what a viewer deciding whether to buy wants.","https://yapcam.cc/script-templates/product-review","I have used [product] every day for [how long], and here is my honest verdict: [your verdict, in one line].
+"product-review","Product review","Creators & Video","A review or an unboxing","76","~30s at 150 WPM","The verdict comes first and the details follow, which is what a viewer deciding whether to buy wants.","https://yapcam.cc/script-templates/product-review","I have used [product] every day for [how long], and here is my honest verdict: [your verdict, in one line].
 
 Let us start with what it does well. [First strength]. [Second strength].
 
 Now, what bothered me. [First weakness]. And [second weakness], which matters if you [the kind of user it affects].
 
 So who should buy it? If you [the ideal buyer], yes. If you [who should skip it], save your money and look at [the alternative]."
-"tutorial","Step-by-step tutorial","","","Saying how many steps there are and what each one is called lets the viewer follow along and find their place.","https://yapcam.cc/script-templates/tutorial","In this video, I will show you how to [the task] in [number] steps. It takes about [time].
+"tutorial","Step-by-step tutorial","Creators & Video","How-to and screen-share videos","70","~28s at 150 WPM","Saying how many steps there are and what each one is called lets the viewer follow along and find their place.","https://yapcam.cc/script-templates/tutorial","In this video, I will show you how to [the task] in [number] steps. It takes about [time].
 
 Step one: [first step]. Make sure you [the detail people miss].
 
@@ -66,14 +66,14 @@ Step two: [second step]. If you see [a common error], it means [what to do].
 Step three: [third step]. And that is it.
 
 If it did not work, tell me where you got stuck in the comments, and I will help."
-"channel-trailer","Channel trailer","","","It tells a stranger who the channel is for and what they get every week, in under a minute.","https://yapcam.cc/script-templates/channel-trailer","Hi, I am [your name], and this channel is for [who it is for] who want to [their goal].
+"channel-trailer","Channel trailer","Creators & Video","The video new visitors see first","64","~26s at 150 WPM","It tells a stranger who the channel is for and what they get every week, in under a minute.","https://yapcam.cc/script-templates/channel-trailer","Hi, I am [your name], and this channel is for [who it is for] who want to [their goal].
 
 Every [day of the week], I post [what kind of video]: [an example topic], [another example topic], and [a third].
 
 No fluff, just [what makes your videos different].
 
 If that sounds like you, subscribe, and start with [your best video], which is linked right here."
-"podcast-intro","Podcast intro","","","It opens on the episode's best moment, then gives the show's promise, the guest's reason to be heard and three topics, so listeners know in a minute why to stay.","https://yapcam.cc/script-templates/podcast-intro","[One line from the best moment of this episode, or the question it answers.]
+"podcast-intro","Podcast intro","Creators & Video","The first minute of an audio or video podcast","72","~29s at 150 WPM","It opens on the episode's best moment, then gives the show's promise, the guest's reason to be heard and three topics, so listeners know in a minute why to stay.","https://yapcam.cc/script-templates/podcast-intro","[One line from the best moment of this episode, or the question it answers.]
 
 Welcome to [podcast name], the show where [what the show does, and for whom]. I'm [your name].
 
@@ -84,14 +84,14 @@ We get into [topic one], [topic two], and [the most surprising thing they told m
 [A short sponsor line, if you have one.]
 
 Let's get into it."
-"course-lesson","Course lesson opener","","","It connects the lesson to the student's goal and tells them what they will be able to do at the end.","https://yapcam.cc/script-templates/course-lesson","Welcome to lesson [number]. In the last lesson, you learned [the previous lesson's skill].
+"course-lesson","Course lesson opener","Creators & Video","The start of an online course lesson","60","~24s at 150 WPM","It connects the lesson to the student's goal and tells them what they will be able to do at the end.","https://yapcam.cc/script-templates/course-lesson","Welcome to lesson [number]. In the last lesson, you learned [the previous lesson's skill].
 
 Today, we build on that. By the end of this lesson, you will be able to [the new skill], on your own.
 
 This matters because [how it gets them closer to their goal].
 
 It takes about [time]. Have [what they need] ready, and let us begin."
-"course-promo","Course promo video","","","It opens on the question the student is already asking, promises a transformation and says who the course is not for, which is what makes the right people enroll.","https://yapcam.cc/script-templates/course-promo","[A question your future student is asking themselves right now.]
+"course-promo","Course promo video","Creators & Video","The promo video on an online course page","90","~36s at 150 WPM","It opens on the question the student is already asking, promises a transformation and says who the course is not for, which is what makes the right people enroll.","https://yapcam.cc/script-templates/course-promo","[A question your future student is asking themselves right now.]
 
 In this course, you'll go from [where they are] to [where they want to be], in [length or number of lessons].
 
@@ -102,14 +102,14 @@ You'll learn [skill one], [skill two] and [skill three], by [how they learn: pro
 This course is for you if [who it is for]. It's not for you if [who should skip it].
 
 Enroll now, and [what they can do by the end of the first lesson]."
-"outro","Outro and call to action","","","One clear next step works better than a list of five, and pointing to a specific video keeps people watching.","https://yapcam.cc/script-templates/outro","That is everything you need to [the result of the video].
+"outro","Outro and call to action","Creators & Video","The last 20 seconds of any video","50","~20s at 150 WPM","One clear next step works better than a list of five, and pointing to a specific video keeps people watching.","https://yapcam.cc/script-templates/outro","That is everything you need to [the result of the video].
 
 If this helped, the best next step is [your one call to action].
 
 And if you want to go further, watch [a related video] next. It picks up exactly where this one ends.
 
 See you in the next one."
-"wedding-toast","Wedding toast","","","It says who you are, tells one story with a point, turns to the couple and ends on a line the whole room can raise a glass to.","https://yapcam.cc/script-templates/wedding-toast","Good evening, everyone. For those who don't know me, I'm [your name], and I've known [name] since [how you met].
+"wedding-toast","Wedding toast","Speeches & Events","A best-man, maid-of-honour or family toast","74","~30s at 150 WPM","It says who you are, tells one story with a point, turns to the couple and ends on a line the whole room can raise a glass to.","https://yapcam.cc/script-templates/wedding-toast","Good evening, everyone. For those who don't know me, I'm [your name], and I've known [name] since [how you met].
 
 I want to tell you one story about [name]. [The story, in three or four short sentences.]
 
@@ -118,7 +118,7 @@ That is the [one quality] person [partner's name] is marrying.
 [Partner's name], [one sentence about what you see in them together].
 
 So please raise your glasses. To [both names], and to [a wish for their life together]."
-"emcee-script","Event host (emcee)","","","It gives the host a line for every moment of the evening, from the welcome to the bridges between speakers, so the room always knows what comes next.","https://yapcam.cc/script-templates/emcee-script","Good [evening], everyone, and welcome to [event name]. I'm [your name], and I'll be your host tonight.
+"emcee-script","Event host (emcee)","Speeches & Events","Hosting an event, an award night or a conference","122","~49s at 150 WPM","It gives the host a line for every moment of the evening, from the welcome to the bridges between speakers, so the room always knows what comes next.","https://yapcam.cc/script-templates/emcee-script","Good [evening], everyone, and welcome to [event name]. I'm [your name], and I'll be your host tonight.
 
 Before we start, a few quick things. [Housekeeping: phones on silent, the exits, where to find the bar or the restrooms.]
 
@@ -129,7 +129,7 @@ To open the evening, please welcome [first speaker's role], who [one line on why
 [After each part:] Thank you, [name]. Next, [what comes next], with [who].
 
 [To close:] That brings us to the end of [event name]. Thank you to [the people to thank], and thank you all for being here. [What happens now: drinks, networking, safe travels.]"
-"church-announcements","Church announcements","","","It leads with the welcome and the one announcement that matters most, then hands the rest to the bulletin, so announcements stay short and people remember them.","https://yapcam.cc/script-templates/church-announcements","Good morning, and welcome to [church name]. If you're visiting with us for the first time, we're so glad you're here. [One thing visitors can do, such as stopping by the welcome desk.]
+"church-announcements","Church announcements","Speeches & Events","Sunday announcements and welcomes","89","~36s at 150 WPM","It leads with the welcome and the one announcement that matters most, then hands the rest to the bulletin, so announcements stay short and people remember them.","https://yapcam.cc/script-templates/church-announcements","Good morning, and welcome to [church name]. If you're visiting with us for the first time, we're so glad you're here. [One thing visitors can do, such as stopping by the welcome desk.]
 
 This week, [the most important announcement, with the day, time and place].
 
@@ -138,7 +138,7 @@ Also coming up: [second announcement], and [third announcement]. You'll find the
 [A short thank-you to a team or to volunteers.]
 
 [The hand-off into the next part of the service: worship, the offering or the sermon.]"
-"product-demo","Product demo in 60 seconds","","","It names the problem in one line, shows the before, the one action and the after, and ends on a single next step.","https://yapcam.cc/script-templates/product-demo","In the next sixty seconds I'll show you how [product] turns [the messy before] into [the clean after].
+"product-demo","Product demo in 60 seconds","Work & Sales","A demo video, a pitch or a launch post","68","~27s at 150 WPM","It names the problem in one line, shows the before, the one action and the after, and ends on a single next step.","https://yapcam.cc/script-templates/product-demo","In the next sixty seconds I'll show you how [product] turns [the messy before] into [the clean after].
 
 Here is [the before]. You have probably seen this: [the pain, in one sentence].
 
@@ -147,7 +147,7 @@ Now watch. I [the one action]. That's it.
 Here is the result: [the after], in [how long it took].
 
 [Product] is [the price, or free to try]. Try it on [their own case] today at [where]."
-"video-sales-letter","Video sales letter","","","It moves through the eight beats a buyer needs, from the promise to the price and the guarantee, in the order their doubts come up.","https://yapcam.cc/script-templates/video-sales-letter","If you [the situation your buyer is in], the next [length] will show you [the result] without [what they dread].
+"video-sales-letter","Video sales letter","Work & Sales","A sales video on a landing page","115","~46s at 150 WPM","It moves through the eight beats a buyer needs, from the promise to the price and the guarantee, in the order their doubts come up.","https://yapcam.cc/script-templates/video-sales-letter","If you [the situation your buyer is in], the next [length] will show you [the result] without [what they dread].
 
 Here's the problem. [The pain, described the way they feel it.] And it's not your fault: [the real cause].
 
@@ -162,7 +162,7 @@ Here's what you get. [First thing]. [Second thing]. And [third thing].
 It's [the price], and [the guarantee].
 
 Click the button below to [the action], and [what happens next]."
-"explainer-video","Explainer video","","","It tells a short story with a person in it, names the real cause of the problem and shows three steps, so the product makes sense without a feature list.","https://yapcam.cc/script-templates/explainer-video","Meet [a person like your viewer]. Every [day or week], [they] [the frustrating task], and it takes [how long].
+"explainer-video","Explainer video","Work & Sales","A 60 to 90 second explainer for a product or service","87","~35s at 150 WPM","It tells a short story with a person in it, names the real cause of the problem and shows three steps, so the product makes sense without a feature list.","https://yapcam.cc/script-templates/explainer-video","Meet [a person like your viewer]. Every [day or week], [they] [the frustrating task], and it takes [how long].
 
 The problem is not [them]. It is that [the real cause].
 
@@ -173,7 +173,7 @@ Here is how it works. First, [step one]. Then, [step two]. And with [the last ac
 So instead of [the old way], [they] [the new way], in [the time it takes now].
 
 [Product]. [Your tagline.] Try it free at [where]."
-"testimonial","Customer testimonial","","","It follows the four beats that make a testimonial believable (before, a failed attempt, after, a recommendation) and leaves the words to the customer.","https://yapcam.cc/script-templates/testimonial","Hi, I'm [name], and I [what you do, or your role at your company].
+"testimonial","Customer testimonial","Work & Sales","A customer telling their own story for your website or ads","78","~31s at 150 WPM","It follows the four beats that make a testimonial believable (before, a failed attempt, after, a recommendation) and leaves the words to the customer.","https://yapcam.cc/script-templates/testimonial","Hi, I'm [name], and I [what you do, or your role at your company].
 
 Before [product or company], [the problem you had], and it was costing us [time, money or stress].
 
@@ -182,7 +182,7 @@ We tried [what you tried first], but [why it did not work].
 With [product or company], [what changed]. Now we [the result, with a number if you have one].
 
 If you are [someone like you] who [has the same problem], I would tell you: [your honest recommendation]."
-"real-estate-listing","Real estate listing tour","","","It walks the home in the order a buyer would, gives two concrete details per room and ends on price and how to view, which is what a serious buyer is waiting for.","https://yapcam.cc/script-templates/real-estate-listing","Welcome to [address or neighbourhood], a [number]-bedroom [type of home] that [the one thing that makes it special].
+"real-estate-listing","Real estate listing tour","Work & Sales","A walkthrough video of a home for sale or rent","109","~44s at 150 WPM","It walks the home in the order a buyer would, gives two concrete details per room and ends on price and how to view, which is what a serious buyer is waiting for.","https://yapcam.cc/script-templates/real-estate-listing","Welcome to [address or neighbourhood], a [number]-bedroom [type of home] that [the one thing that makes it special].
 
 Let us start in [first room]. [Two details a buyer will care about, such as the light, the space or what was renovated.]
 
@@ -193,7 +193,7 @@ Upstairs, [the bedrooms and bathrooms, in one sentence], and the main bedroom ha
 Outside, [the garden, the view or the parking]. And you are [how far] from [schools, transport or the town centre].
 
 It is listed at [price]. If you would like to see it in person, [how to book a viewing]."
-"linkedin-video","LinkedIn video post","","","It opens on a point of view, backs it with one real story and ends on a question, which is what gets people to comment rather than scroll.","https://yapcam.cc/script-templates/linkedin-video","[A claim from your own work that people in your field might argue with.]
+"linkedin-video","LinkedIn video post","Work & Sales","A one-minute video post on LinkedIn","67","~27s at 150 WPM","It opens on a point of view, backs it with one real story and ends on a question, which is what gets people to comment rather than scroll.","https://yapcam.cc/script-templates/linkedin-video","[A claim from your own work that people in your field might argue with.]
 
 Here is what I mean. [The situation, in two sentences, from your own experience.]
 
@@ -202,7 +202,7 @@ What I learned: [the lesson].
 So now I [what you do differently], and [the result].
 
 If you [someone in your audience's situation], [your one suggestion]. I'd like to hear how you handle it, so tell me in the comments."
-"about-me-video","Introduce yourself video","","","It says who you help before it says anything about you, then backs it with one result and one human detail, which is what people remember.","https://yapcam.cc/script-templates/about-me-video","Hi, I'm [your name], and I help [who you help] [do what].
+"about-me-video","Introduce yourself video","Work & Sales","An about-me video for your website, profile or channel","82","~33s at 150 WPM","It says who you help before it says anything about you, then backs it with one result and one human detail, which is what people remember.","https://yapcam.cc/script-templates/about-me-video","Hi, I'm [your name], and I help [who you help] [do what].
 
 [One sentence about how you got here, or why you care about this.]
 
@@ -213,7 +213,7 @@ The thing I'm proudest of is [one result or story, specific].
 Outside of work, [one human detail people remember].
 
 If [the problem you solve] sounds familiar, [the one next step, such as booking a call]."
-"video-resume","Video resume","","","It answers the three things a recruiter checks (can you do the job, have you done it well, why here) in under a minute.","https://yapcam.cc/script-templates/video-resume","Hello, I'm [your name], and I'm applying for the [role] position at [company].
+"video-resume","Video resume","Work & Sales","A one-minute video for a job application","89","~36s at 150 WPM","It answers the three things a recruiter checks (can you do the job, have you done it well, why here) in under a minute.","https://yapcam.cc/script-templates/video-resume","Hello, I'm [your name], and I'm applying for the [role] position at [company].
 
 For the last [number] years, I've been [what you do now, at your level], where [one sentence of scope].
 
@@ -224,21 +224,21 @@ I'd like to join [company] because [a specific reason about them, not about you]
 What I'd bring from day one is [the one strength that matches the job].
 
 Thank you for watching. I'd welcome the chance to talk, and my details are in the application."
-"presentation-opening","Presentation opening","","","It names what the audience will leave with, gives one reason it matters now and lays out the parts, so nobody wonders where it is going.","https://yapcam.cc/script-templates/presentation-opening","Thank you for joining. In the next [length], I want to leave you with one thing: [the main point].
+"presentation-opening","Presentation opening","Work & Sales","The first minute of a talk or an online presentation","53","~21s at 150 WPM","It names what the audience will leave with, gives one reason it matters now and lays out the parts, so nobody wonders where it is going.","https://yapcam.cc/script-templates/presentation-opening","Thank you for joining. In the next [length], I want to leave you with one thing: [the main point].
 
 Why now? Because [what changed, or what is at stake].
 
 I'll do it in three parts. First, [part one]. Then, [part two]. And finally, [what we should do next].
 
 Let's start with [part one]."
-"webinar-welcome","Webinar or meeting welcome","","","It welcomes people, says what they will get and how long it takes, and sets the one house rule, so the rest of the call runs itself.","https://yapcam.cc/script-templates/webinar-welcome","Hi everyone, and welcome. I'm [your name], [your role].
+"webinar-welcome","Webinar or meeting welcome","Work & Sales","The first minute of a webinar or a team call","50","~20s at 150 WPM","It welcomes people, says what they will get and how long it takes, and sets the one house rule, so the rest of the call runs itself.","https://yapcam.cc/script-templates/webinar-welcome","Hi everyone, and welcome. I'm [your name], [your role].
 
 Over the next [length], we'll cover [topic one], [topic two] and [topic three], and you'll leave knowing [the result].
 
 If you have a question, put it in the chat at any time. I'll answer them at the end.
 
 Let's get started."
-"pitch-video","Pitch deck video","","","It follows the order investors read a deck in and gives each slide one or two spoken sentences, so the whole pitch fits in about a minute, the length many accelerator applications ask for.","https://yapcam.cc/script-templates/pitch-video","[Company] [does what] for [who].
+"pitch-video","Pitch deck video","Work & Sales","A recorded pitch for investors, an accelerator application or a pitch deck walkthrough","98","~39s at 150 WPM","It follows the order investors read a deck in and gives each slide one or two spoken sentences, so the whole pitch fits in about a minute, the length many accelerator applications ask for.","https://yapcam.cc/script-templates/pitch-video","[Company] [does what] for [who].
 
 [The problem, in one sentence a stranger understands.] Today, [how people deal with it, and what that costs them].
 
@@ -251,7 +251,7 @@ Why now? [What changed that makes this possible, or urgent, this year.]
 [Why us: the one fact about the team that makes you the people to build it.]
 
 We are raising [amount] to [the milestone it gets you to]. [What you want the viewer to do next.]"
-"elevator-pitch","Elevator pitch","","","It starts with the person you help instead of your title, and ends on a step the listener can say yes to.","https://yapcam.cc/script-templates/elevator-pitch","Hi, I'm [your name]. I help [who] [get what result].
+"elevator-pitch","Elevator pitch","Work & Sales","A 30-second intro at a networking event, on a call or in a video","66","~26s at 150 WPM","It starts with the person you help instead of your title, and ends on a step the listener can say yes to.","https://yapcam.cc/script-templates/elevator-pitch","Hi, I'm [your name]. I help [who] [get what result].
 
 Most [who] struggle with [the problem]. [One sentence on what it costs them.]
 
@@ -260,7 +260,7 @@ What I do is [how you solve it], so [the result, in their words].
 For example, [one client or project, and the outcome with a number if you have one].
 
 If that sounds useful, [the next step: a call, a coffee, a link]."
-"training-video","Employee training video","","","It says up front what the viewer will be able to do and how long it takes, then gives one step per paragraph with the mistake to avoid.","https://yapcam.cc/script-templates/training-video","In this video you'll learn how to [the task]. It takes about [length], and by the end you'll be able to [the result on the job].
+"training-video","Employee training video","Work & Sales","A how-to or process video for a team, new hires or customers","113","~45s at 150 WPM","It says up front what the viewer will be able to do and how long it takes, then gives one step per paragraph with the mistake to avoid.","https://yapcam.cc/script-templates/training-video","In this video you'll learn how to [the task]. It takes about [length], and by the end you'll be able to [the result on the job].
 
 Why it matters: [what goes wrong when this is done badly, for the customer or the team].
 
@@ -273,7 +273,7 @@ Step two: [the second step]. Watch out for [the most common mistake].
 Step three: [the third step]. [How to check it worked.]
 
 If you get stuck, [who to ask, or where to look]. Next, watch [the next video in the series]."
-"welcome-video","Customer welcome video","","","It welcomes them in one breath and then asks for exactly one action, the one that gets them their first result.","https://yapcam.cc/script-templates/welcome-video","Hi, I'm [your name], [your role] at [company]. Welcome, and thank you for [signing up, or your order].
+"welcome-video","Customer welcome video","Work & Sales","The first video a new customer, client or member sees","79","~32s at 150 WPM","It welcomes them in one breath and then asks for exactly one action, the one that gets them their first result.","https://yapcam.cc/script-templates/welcome-video","Hi, I'm [your name], [your role] at [company]. Welcome, and thank you for [signing up, or your order].
 
 In the next [length], I'll show you the one thing to do first: [the first step that gets them a result].
 
@@ -284,7 +284,7 @@ Once that is done, you'll [the result they get].
 If you have any question, [how to reach you]. We read every message.
 
 Glad you're here. Let's get you [the result]."
-"brand-story","Brand story","","","It tells the story as scenes instead of a timeline, and ends on what the company believes, which is what people remember and share.","https://yapcam.cc/script-templates/brand-story","[The moment it started: one scene, where you were and what happened.]
+"brand-story","Brand story","Work & Sales","An about-us or our-story video for a company's website or channel","73","~29s at 150 WPM","It tells the story as scenes instead of a timeline, and ends on what the company believes, which is what people remember and share.","https://yapcam.cc/script-templates/brand-story","[The moment it started: one scene, where you were and what happened.]
 
 [The problem you saw, and who it hurt.]
 
@@ -297,7 +297,7 @@ Today, [what the company does, for how many people, in one sentence].
 [What you believe, in one line: the reason you keep going.]
 
 [What you want the viewer to do or feel next.]"
-"faq-video","FAQ video","","","It answers in the first ten seconds, then explains, so the viewer gets the answer even if they leave early.","https://yapcam.cc/script-templates/faq-video","The question we get most is: [the question, in the customer's own words].
+"faq-video","FAQ video","Work & Sales","A short video answering one question customers ask again and again","71","~28s at 150 WPM","It answers in the first ten seconds, then explains, so the viewer gets the answer even if they leave early.","https://yapcam.cc/script-templates/faq-video","The question we get most is: [the question, in the customer's own words].
 
 The short answer: [the answer, in one sentence].
 
@@ -308,7 +308,7 @@ What that means for you: [what they should do].
 [If it depends: the one exception, and what to do then.]
 
 If your question is different, [where to ask]. And for the next question we hear most, watch [the next video]."
-"fundraising-appeal","Fundraising appeal","","","It starts with one person rather than statistics and ties each amount to something concrete, which is what moves people to give.","https://yapcam.cc/script-templates/fundraising-appeal","[Name of one person you helped] was [their situation, in one sentence].
+"fundraising-appeal","Fundraising appeal","Work & Sales","A donation video, a year-end appeal or a speech at a fundraising event","84","~34s at 150 WPM","It starts with one person rather than statistics and ties each amount to something concrete, which is what moves people to give.","https://yapcam.cc/script-templates/fundraising-appeal","[Name of one person you helped] was [their situation, in one sentence].
 
 [What happened to them, and what was at stake.]
 
@@ -321,7 +321,7 @@ But [the gap: who is still waiting, or what is missing].
 [Amount] [buys what, concretely]. [A bigger amount] [buys what].
 
 Please give at [where][, before the deadline]. [Name] is [how they are doing now], because someone like you gave."
-"retirement-speech","Retirement speech","","","It is built around one true story instead of a list of praise, and closes on a toast so you know exactly how to end.","https://yapcam.cc/script-templates/retirement-speech","Good [afternoon], everyone. For anyone who doesn't know me, I'm [your name], and I've worked with [the retiree] for [years].
+"retirement-speech","Retirement speech","Speeches & Events","A speech at a colleague's retirement party or farewell","100","~40s at 150 WPM","It is built around one true story instead of a list of praise, and closes on a toast so you know exactly how to end.","https://yapcam.cc/script-templates/retirement-speech","Good [afternoon], everyone. For anyone who doesn't know me, I'm [your name], and I've worked with [the retiree] for [years].
 
 [The retiree] joined [the company or team] in [year], when [what it was like then].
 
@@ -334,7 +334,7 @@ What I'll miss most is [one specific habit or quality].
 [The retiree], [what they are retiring to: their plans, said warmly].
 
 So please raise your glass: to [the retiree], and to [a wish for what comes next]."
-"graduation-speech","Graduation speech","","","It is built on one memory the whole class shares and one idea to take with them, which is what people still remember from a three-minute speech.","https://yapcam.cc/script-templates/graduation-speech","Good [morning], [principal's name], teachers, families, and the class of [year]. My name is [your name], and I'm honoured to speak for us today.
+"graduation-speech","Graduation speech","Speeches & Events","A student or valedictorian speech at a graduation","112","~45s at 150 WPM","It is built on one memory the whole class shares and one idea to take with them, which is what people still remember from a three-minute speech.","https://yapcam.cc/script-templates/graduation-speech","Good [morning], [principal's name], teachers, families, and the class of [year]. My name is [your name], and I'm honoured to speak for us today.
 
 [A moment from your first year that everyone in your class remembers.]
 
@@ -347,7 +347,7 @@ If I could give us one idea to take with us, it's this: [the idea]. [Why it matt
 [A line about what comes next for all of you.]
 
 Congratulations, class of [year]. [A last line that ties back to your first-year memory.]"
-"news-report","News report","","","It answers who, what, where and when in the first three sentences, the way news anchors do, so viewers have the story even if they only catch the start.","https://yapcam.cc/script-templates/news-report","Good [morning], I'm [your name], and this is [show name] for [day and date].
+"news-report","News report","Speeches & Events","A school news show, morning announcements or a local news segment","68","~27s at 150 WPM","It answers who, what, where and when in the first three sentences, the way news anchors do, so viewers have the story even if they only catch the start.","https://yapcam.cc/script-templates/news-report","Good [morning], I'm [your name], and this is [show name] for [day and date].
 
 Our top story: [the headline, in one sentence].
 
@@ -360,7 +360,7 @@ Our top story: [the headline, in one sentence].
 In other news, [a second story, in one sentence].
 
 That's [show name] for today. I'm [your name]. [Your sign-off line.]"
-"commercial","30-second commercial","","","It fits about 75 words, the most a presenter can say clearly in 30 seconds, and ends on the product's name, so that is the last thing the viewer hears.","https://yapcam.cc/script-templates/commercial","[A moment your customer knows too well, asked as a question.]
+"commercial","30-second commercial","Work & Sales","A 30-second TV, radio, YouTube or social ad read by a presenter","58","~23s at 150 WPM","It fits about 75 words, the most a presenter can say clearly in 30 seconds, and ends on the product's name, so that is the last thing the viewer hears.","https://yapcam.cc/script-templates/commercial","[A moment your customer knows too well, asked as a question.]
 
 Meet [product]. [What it does, in one sentence.]
 
@@ -371,7 +371,7 @@ Meet [product]. [What it does, in one sentence.]
 [The offer, and its deadline if it has one.]
 
 [Product]. [The line you want remembered.] [Where to get it.]"
-"investor-pitch-deck","Investor pitch deck video","","","Investors decide in the first 20 seconds whether they understand what you built. Putting the one-liner and traction ahead of the backstory stops them from skipping ahead.","https://yapcam.cc/script-templates/investor-pitch-deck","Hi, I'm [name], founder of [company]. We build [what it does, in one plain sentence] for [exact customer].
+"investor-pitch-deck","Investor pitch deck video","Work & Sales","A 2-minute founder pitch video or accelerator application read over slides or to camera","116","~46s at 150 WPM","Investors decide in the first 20 seconds whether they understand what you built. Putting the one-liner and traction ahead of the backstory stops them from skipping ahead.","https://yapcam.cc/script-templates/investor-pitch-deck","Hi, I'm [name], founder of [company]. We build [what it does, in one plain sentence] for [exact customer].
 
 Right now, [customer] loses [time or money] every [week or month] because [broken status quo].
 
@@ -382,7 +382,7 @@ Here is how it works. [Customer] does [step one], [company] handles [the hard pa
 My co-founder [name] and I spent [relevant years] building [relevant domain], so we saw this problem from the inside.
 
 We're raising [amount] to reach [specific 12-month milestone]. If you invest in [category], I'd love to send you the deck or grab 15 minutes this week."
-"tiktok-storytime","TikTok & Reels 60-second story","","","Short-form viewers swipe in the first two seconds if you warm up. Starting right in the middle of the tension keeps watch time high through the payoff.","https://yapcam.cc/script-templates/tiktok-storytime","I almost [costly mistake or surprising moment], and it taught me [unexpected lesson] in under ten minutes.
+"tiktok-storytime","TikTok & Reels 60-second story","Creators & Video","A 45 to 60 second vertical story video filmed directly to camera","98","~39s at 150 WPM","Short-form viewers swipe in the first two seconds if you warm up. Starting right in the middle of the tension keeps watch time high through the payoff.","https://yapcam.cc/script-templates/tiktok-storytime","I almost [costly mistake or surprising moment], and it taught me [unexpected lesson] in under ten minutes.
 
 Here is what happened. Last [day or week], I was trying to [goal] when [the exact thing that went wrong].
 
@@ -391,7 +391,7 @@ At first I thought [obvious wrong fix], so I [what you tried first] and made it 
 Then someone told me [the simple shift or turning point]. I tried it once and [specific result].
 
 So if you're dealing with [relatable problem], skip [old habit] and do [new habit] instead. Tell me in the comments if you've ever made the same mistake."
-"loom-product-walkthrough","Loom async product walkthrough","","","People watch async screen recordings at 1.5x speed and close anything that rambles. Framing the outcome first and cutting setup clicks keeps viewers to the end.","https://yapcam.cc/script-templates/loom-product-walkthrough","Hey [name or team], quick ninety-second walkthrough of [feature or workflow] so you can [specific outcome] today.
+"loom-product-walkthrough","Loom async product walkthrough","Work & Sales","An async Loom demo, feature update or onboarding video recorded on your computer","88","~35s at 150 WPM","People watch async screen recordings at 1.5x speed and close anything that rambles. Framing the outcome first and cutting setup clicks keeps viewers to the end.","https://yapcam.cc/script-templates/loom-product-walkthrough","Hey [name or team], quick ninety-second walkthrough of [feature or workflow] so you can [specific outcome] today.
 
 Before this, you had to [old slow step]. Now it takes two clicks.
 
@@ -400,14 +400,14 @@ First, open [screen or menu] and click [action one]. Notice how [key detail upda
 Second, pick [option or action two] and hit [confirm button]. That gives you [finished result] ready to share.
 
 I dropped the direct link right below this video. Give it a try on one [project or record] and reply here if anything feels unclear."
-"cold-video-outreach","30-second sales outreach video","","","Busy buyers will give a real human face 30 seconds if you prove in the first line that you actually looked at their business.","https://yapcam.cc/script-templates/cold-video-outreach","Hi [first name], I just spent two minutes on [their page, product or post] and noticed [specific observation].
+"cold-video-outreach","30-second sales outreach video","Work & Sales","A 30-second personalized video sent to a prospect on LinkedIn or email","61","~24s at 150 WPM","Busy buyers will give a real human face 30 seconds if you prove in the first line that you actually looked at their business.","https://yapcam.cc/script-templates/cold-video-outreach","Hi [first name], I just spent two minutes on [their page, product or post] and noticed [specific observation].
 
 Most teams in [their space] hit that exact snag because [short root cause].
 
 We helped [similar customer] fix it and get [one concrete result] in [timeframe].
 
 Happy to send over a two-minute breakdown tailored to [their company], no call needed. Worth a look?"
-"youtube-shorts-script","YouTube Shorts loopable script","","","Shorts win when the first two seconds promise a payoff and the final phrase leads naturally back into the opening sentence.","https://yapcam.cc/script-templates/youtube-shorts-script","...and that is the exact mistake that costs [audience] [what they lose].
+"youtube-shorts-script","YouTube Shorts loopable script","Creators & Video","A 45-second YouTube Short built for high retention and replays","69","~28s at 150 WPM","Shorts win when the first two seconds promise a payoff and the final phrase leads naturally back into the opening sentence.","https://yapcam.cc/script-templates/youtube-shorts-script","...and that is the exact mistake that costs [audience] [what they lose].
 
 Most people start [common task] by doing [usual first step], which looks smart until [what goes wrong].
 
@@ -416,7 +416,7 @@ Instead, do this one switch first: [the concrete fix in one short sentence].
 The reason it works is simple: [one clear cause-and-effect line].
 
 Once you test it on [next project or video], you will see why almost nobody spots it..."
-"instagram-reel-script","Instagram Reel talking-head script","","","Instagram ranks saves and shares above passive likes, so three crisp, numbered points in under 90 words outperform long rambles.","https://yapcam.cc/script-templates/instagram-reel-script","If you want [specific outcome] without [common headache], save this for later.
+"instagram-reel-script","Instagram Reel talking-head script","Creators & Video","A 30-second Instagram Reel meant to earn saves and shares","51","~20s at 150 WPM","Instagram ranks saves and shares above passive likes, so three crisp, numbered points in under 90 words outperform long rambles.","https://yapcam.cc/script-templates/instagram-reel-script","If you want [specific outcome] without [common headache], save this for later.
 
 First, [takeaway one in under twelve words].
 
@@ -425,7 +425,7 @@ Second, [takeaway two in under twelve words].
 Third, [takeaway three, the counterintuitive one most people miss].
 
 Comment ""[one keyword]"" if you want the checklist, or send this to someone working on [topic]."
-"software-demo-video","SaaS launch or feature demo","","","Buyers skip feature lists; they watch a real person solve one frustrating workflow in ninety seconds and show the result on screen.","https://yapcam.cc/script-templates/software-demo-video","Hi, I'm [name], founder of [product]. If your team still spends [time] every week on [painful task], we built this for you.
+"software-demo-video","SaaS launch or feature demo","Work & Sales","A 90-second founder launch video for a homepage, changelog or Product Launch post","97","~39s at 150 WPM","Buyers skip feature lists; they watch a real person solve one frustrating workflow in ninety seconds and show the result on screen.","https://yapcam.cc/script-templates/software-demo-video","Hi, I'm [name], founder of [product]. If your team still spends [time] every week on [painful task], we built this for you.
 
 Right now, [describe the old messy workflow in one concrete sentence].
 
@@ -438,7 +438,7 @@ Step three: [the finished output your viewer actually cares about].
 Teams like [customer type] are already cutting [metric] from [old baseline] down to [new result].
 
 You can try [product] yourself at [site or link below] in under two minutes, with no credit card needed."
-"client-onboarding-video","Client onboarding welcome","","","A calm face-to-camera welcome removes buyer remorse immediately and cuts repeat onboarding questions in half.","https://yapcam.cc/script-templates/client-onboarding-video","Welcome aboard, [client name or team]. I'm [your name], and I'm really glad we're working together on [project or goal].
+"client-onboarding-video","Client onboarding welcome","Work & Sales","A 60-second welcome video sent right after a new client signs up","100","~40s at 150 WPM","A calm face-to-camera welcome removes buyer remorse immediately and cuts repeat onboarding questions in half.","https://yapcam.cc/script-templates/client-onboarding-video","Welcome aboard, [client name or team]. I'm [your name], and I'm really glad we're working together on [project or goal].
 
 Here is exactly what happens over the next [timeframe] so nothing feels like guesswork.
 
@@ -449,7 +449,7 @@ Second, by [day or milestone], we will deliver [first concrete deliverable] for 
 If you ever need anything between check-ins, [preferred channel] is the fastest way to reach me, and we reply within [response window].
 
 Your only step today is right below this video: [single first action]. Looking forward to getting started."
-"clinic-patient-video","Medical or clinic patient explainer","","","Patients trust a calm clinician looking straight into the lens, and a teleprompter keeps clinical details accurate without sounding stiff.","https://yapcam.cc/script-templates/clinic-patient-video","Hi, I'm [title and name] at [clinic name]. If you have an upcoming [procedure or visit] or you are wondering about [common patient question], here is what to expect.
+"clinic-patient-video","Medical or clinic patient explainer","Work & Sales","A 60 to 90 second clinic FAQ or pre-appointment video for patients","129","~52s at 150 WPM","Patients trust a calm clinician looking straight into the lens, and a teleprompter keeps clinical details accurate without sounding stiff.","https://yapcam.cc/script-templates/clinic-patient-video","Hi, I'm [title and name] at [clinic name]. If you have an upcoming [procedure or visit] or you are wondering about [common patient question], here is what to expect.
 
 First, [reassure the patient about the most common fear or misconception in plain language].
 
@@ -460,7 +460,7 @@ Before you come in, the two things that help most are [prep item one] and [prep 
 Afterward, it is completely normal to notice [expected mild effect], while you should call our office right away if you notice [clear red-flag sign].
 
 This video is general information and not personal medical advice. If you have questions about your own care, call our clinic or message us through the patient portal."
-"market-update-video","Financial or legal client update","","","Regulated professionals often have to deliver compliance-reviewed copy verbatim; reading it beside the lens preserves trust and eye contact.","https://yapcam.cc/script-templates/market-update-video","Hello everyone, I'm [name] with [firm name], sharing our [month or quarter] update for [date].
+"market-update-video","Financial or legal client update","Work & Sales","A monthly or quarterly client update read accurately word for word","123","~49s at 150 WPM","Regulated professionals often have to deliver compliance-reviewed copy verbatim; reading it beside the lens preserves trust and eye contact.","https://yapcam.cc/script-templates/market-update-video","Hello everyone, I'm [name] with [firm name], sharing our [month or quarter] update for [date].
 
 There are three developments worth paying attention to right now, and one headline you can safely ignore.
 
@@ -473,7 +473,7 @@ Third, [actionable deadline or planning checkpoint coming up next].
 As always, our long-term plan is built for cycles like this, so we are not making knee-jerk changes based on one week of headlines.
 
 This update is for informational purposes only and is not individualized [financial or legal] advice. Reach out to our team if you would like to review how this applies to your own situation."
-"best-man-speech","Best man or maid of honor speech","","","Three minutes is the sweet spot at a reception: long enough to feel heartfelt, short enough that the whole room stays with you.","https://yapcam.cc/script-templates/best-man-speech","Good evening everyone. For those who do not know me, I'm [your name], and I've been [person A]'s [relationship] for [number] years.
+"best-man-speech","Best man or maid of honor speech","Speeches & Events","A 3-minute wedding reception speech that gets laughs without awkwardness","172","~1m 09s at 150 WPM","Three minutes is the sweet spot at a reception: long enough to feel heartfelt, short enough that the whole room stays with you.","https://yapcam.cc/script-templates/best-man-speech","Good evening everyone. For those who do not know me, I'm [your name], and I've been [person A]'s [relationship] for [number] years.
 
 Before anything else, thank you to both families for putting together such an unforgettable day, and [person B], you look incredible tonight.
 
@@ -484,7 +484,7 @@ That is [person A] in a nutshell: [two honest qualities everyone in the room rec
 Then [person B] came along. I knew this was different the first time I saw [one small, specific moment showing how happy they are together]. You bring out the very best in [person A], and all of us who love them are so grateful you found each other.
 
 Please raise your glasses to [person A] and [person B]: may your home always be loud with laughter, generous with patience, and full of days as joyful as today. Cheers!"
-"eulogy-speech","Eulogy or memorial tribute","","","Short sentences and generous line breaks make it much easier to pause, catch your breath and keep your place during an emotional speech.","https://yapcam.cc/script-templates/eulogy-speech","Thank you all for being here today to remember [name]. For those I haven't met, I'm [your name], [name]'s [relationship].
+"eulogy-speech","Eulogy or memorial tribute","Speeches & Events","A 3-minute funeral, memorial or celebration-of-life tribute","133","~53s at 150 WPM","Short sentences and generous line breaks make it much easier to pause, catch your breath and keep your place during an emotional speech.","https://yapcam.cc/script-templates/eulogy-speech","Thank you all for being here today to remember [name]. For those I haven't met, I'm [your name], [name]'s [relationship].
 
 It is hard to put a whole life into a few minutes, so I want to share the [name] I will carry with me every day.
 
@@ -495,7 +495,7 @@ One memory I keep coming back to is [a specific, gentle story in three short sen
 What [name] taught all of us, without ever making a speech about it, was [one quiet value they lived by].
 
 We are going to miss [name] more than words can say, but every time we [everyday reminder of them], they are still right here with us. Rest peacefully, [name]."
-"kickstarter-video","Kickstarter or crowdfunding video","","","Backers decide in the first twenty seconds whether the product actually exists and solves a frustration they recognize.","https://yapcam.cc/script-templates/kickstarter-video","Every time you try to [everyday task], you run into the same problem: [specific frustration].
+"kickstarter-video","Kickstarter or crowdfunding video","Work & Sales","A 90-second crowdfunding campaign video for Kickstarter or Indiegogo","108","~43s at 150 WPM","Backers decide in the first twenty seconds whether the product actually exists and solves a frustration they recognize.","https://yapcam.cc/script-templates/kickstarter-video","Every time you try to [everyday task], you run into the same problem: [specific frustration].
 
 Meet [product name]: [what it is and the core benefit in one clear sentence].
 
@@ -506,7 +506,7 @@ I'm [your name], and over the past [timeframe] we built and tested [number] work
 Our tooling and suppliers are ready. We are launching on [platform] to fund our first production run of [quantity] units.
 
 Back the campaign today to lock in the early-bird tier at [price or discount] before we ship in [delivery month]."
-"app-preview-video","App Store preview voiceover","","","App Store previews run fifteen to thirty seconds, so every line must narrate an actual tap and payoff visible on the phone screen.","https://yapcam.cc/script-templates/app-preview-video","[Action verb] [outcome] right on your [device], without [biggest friction].
+"app-preview-video","App Store preview voiceover","Work & Sales","A 25-to-30-second App Store or Google Play preview video voiceover","52","~21s at 150 WPM","App Store previews run fifteen to thirty seconds, so every line must narrate an actual tap and payoff visible on the phone screen.","https://yapcam.cc/script-templates/app-preview-video","[Action verb] [outcome] right on your [device], without [biggest friction].
 
 Open [app name] and [first action shown on screen].
 
@@ -515,7 +515,7 @@ Watch as [key feature] automatically [result in under eight words].
 Customize [second feature] in a tap, with [privacy or speed proof].
 
 Download [app name] free today and try it on your next [task]."
-"membership-pitch","Patreon or paid community invite","","","Supporters join when they know both what stays free on your main channel and the exact behind-the-scenes value waiting inside.","https://yapcam.cc/script-templates/membership-pitch","If my free videos on [topic] have helped you [result], here is how we go deeper together inside [membership name].
+"membership-pitch","Patreon or paid community invite","Creators & Video","A 60-second welcome video for Patreon, Substack, Skool or YouTube Memberships","103","~41s at 150 WPM","Supporters join when they know both what stays free on your main channel and the exact behind-the-scenes value waiting inside.","https://yapcam.cc/script-templates/membership-pitch","If my free videos on [topic] have helped you [result], here is how we go deeper together inside [membership name].
 
 First, everything on my main channel stays free. Nothing is getting taken away.
 
@@ -526,7 +526,7 @@ Right now there are already [archive size or bonus] waiting for you the moment y
 It costs [price per month], less than [relatable comparison], and you can cancel in one click anytime.
 
 Tap Join below, introduce yourself in the welcome thread, and I will see you inside."
-"case-study-video","Customer case study story","","","Decision-makers trust before-and-after numbers tied to a named workflow far more than generic praise.","https://yapcam.cc/script-templates/case-study-video","Six months ago, [customer company], a [size and industry] team, was losing [metric or hours] every week to [specific bottleneck].
+"case-study-video","Customer case study story","Work & Sales","A 75-second case study video for a B2B landing page, LinkedIn post or sales follow-up","100","~40s at 150 WPM","Decision-makers trust before-and-after numbers tied to a named workflow far more than generic praise.","https://yapcam.cc/script-templates/case-study-video","Six months ago, [customer company], a [size and industry] team, was losing [metric or hours] every week to [specific bottleneck].
 
 They had already tried [previous workaround], but [why it stalled].
 
@@ -537,7 +537,7 @@ Within [timeframe], [metric one] moved from [before] to [after], and [metric two
 As their [role], [person's name], put it: ""[one-sentence plain-spoken quote].""
 
 If your team is running into that same ceiling, read the full teardown or book a fifteen-minute walkthrough at [link]."
-"midroll-ad-read","60-second mid-roll sponsor integration","","","Viewers skip the instant they hear 'Before we continue, a word from our sponsor.' Bridging straight from the point you just made keeps them listening.","https://yapcam.cc/script-templates/midroll-ad-read","And that exact [problem you just discussed in the video] is why I've been using [sponsor] for my own [workflow], and why they're sponsoring today's video.
+"midroll-ad-read","60-second mid-roll sponsor integration","Creators & Video","A high-retention 60-second mid-roll sponsor integration inside a YouTube video or podcast","101","~40s at 150 WPM","Viewers skip the instant they hear 'Before we continue, a word from our sponsor.' Bridging straight from the point you just made keeps them listening.","https://yapcam.cc/script-templates/midroll-ad-read","And that exact [problem you just discussed in the video] is why I've been using [sponsor] for my own [workflow], and why they're sponsoring today's video.
 
 Whenever I'm working on [personal example], the part that normally slows me down is [friction].
 
@@ -546,7 +546,7 @@ With [sponsor], I just [show or describe one specific feature in action], and it
 My favorite detail is [one honest, specific touch that proves you actually use it].
 
 You can try [sponsor] free, or get [discount offer], at [vanity URL] or with code [code] in the description. Now let's look at [next chapter hook]."
-"solo-podcast-episode","Solo video podcast episode","","","Scripting the cold open, chapter signposts and takeaway keeps a solo episode tight while leaving breathing room for personal stories.","https://yapcam.cc/script-templates/solo-podcast-episode","Most people assume [common belief about today's topic], until [surprising moment or reality check]. Today we are breaking down [episode promise in one line].
+"solo-podcast-episode","Solo video podcast episode","Creators & Video","A 5-to-15-minute solo video podcast episode on YouTube, Spotify and Apple Podcasts","145","~58s at 150 WPM","Scripting the cold open, chapter signposts and takeaway keeps a solo episode tight while leaving breathing room for personal stories.","https://yapcam.cc/script-templates/solo-podcast-episode","Most people assume [common belief about today's topic], until [surprising moment or reality check]. Today we are breaking down [episode promise in one line].
 
 Welcome back to [show name]. I'm [your name], and this week started with a question from [listener, client or event]: ""[the exact question].""
 
@@ -557,7 +557,7 @@ That brings us to part two: what works instead. Notice the shift when you [core 
 And here is part three, the one test you can run this week: [simple experiment listeners can try in ten minutes].
 
 If this clicked for you, send this episode to one friend working through [problem], leave a quick rating on Spotify or Apple, and I will talk to you next [day]."
-"sop-screen-recording","Internal SOP or team training clip","","","Stating prerequisites and the finished definition of done upfront stops teammates from getting stuck halfway through a screen share.","https://yapcam.cc/script-templates/sop-screen-recording","This two-minute SOP shows [role] how to complete [process name] from start to finish.
+"sop-screen-recording","Internal SOP or team training clip","Work & Sales","A 2-minute repeatable SOP training video for new hires and remote teammates","99","~40s at 150 WPM","Stating prerequisites and the finished definition of done upfront stops teammates from getting stuck halfway through a screen share.","https://yapcam.cc/script-templates/sop-screen-recording","This two-minute SOP shows [role] how to complete [process name] from start to finish.
 
 Before you start, make sure you already have [two prerequisites: permissions, links or files].
 
@@ -568,7 +568,7 @@ Step two: fill in [required fields], paying close attention to [the one mistake 
 Step three: verify the output by checking that [definition of done], then post [confirmation] in [channel or ticket].
 
 The written checklist and links are pinned right below this video. If anything on the screen changes, flag [owner] in [channel] so we keep this SOP current."
-"panel-moderator-opening","Panel moderator intro and first question","","","Panels die when moderators spend eight minutes reading LinkedIn bios; thirty-second credential hooks get straight to real disagreement and stories.","https://yapcam.cc/script-templates/panel-moderator-opening","Good [morning/afternoon], everyone. Over the next [duration], we are tackling one question almost every person in this room is wrestling with right now: [sharp central question].
+"panel-moderator-opening","Panel moderator intro and first question","Speeches & Events","A 90-second opening for moderating a conference panel, webinar or fireside chat","124","~50s at 150 WPM","Panels die when moderators spend eight minutes reading LinkedIn bios; thirty-second credential hooks get straight to real disagreement and stories.","https://yapcam.cc/script-templates/panel-moderator-opening","Good [morning/afternoon], everyone. Over the next [duration], we are tackling one question almost every person in this room is wrestling with right now: [sharp central question].
 
 Instead of reading long bios you already have in the program, let me introduce the three perspectives we have on stage.
 
