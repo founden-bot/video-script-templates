@@ -7,6 +7,7 @@
 - `templates.json`: All 56 templates with metadata, word counts, spoken runtimes, use cases, and full spoken script text.
 - `templates.csv`: Spreadsheet-ready CSV for Notion, Airtable, Google Sheets, or content calendars.
 - `creator-script-hubs.json`: 15 high-intent creator script & camera setup hubs (30 presets, exact WPM targets, eye-contact checklists, linked to https://yapcam.cc/scripts).
+- `creator-workflows.json`: 12 creator workflow & device setups (iPhone 4K, iPad Pro, Mac/Zoom, YouTube, TikTok/Reels, courses, real estate, sales Looms, podcasts, multilingual, medical/legal) linked to https://yapcam.cc/use-cases and https://yapcam.cc/tools/hook-script-formatter.
 - `teleprompter-switchers.json`: 10 side-by-side teleprompter switcher comparisons (BIGVU, Captions App, Elegant Teleprompter, PromptSmart Pro, Teleprompter for Video, Descript Eye Contact, CapCut, Elgato Prompter, Parrot, and Apple Notes) linked to https://yapcam.cc/vs.
 - `localized-hubs.json`: Multilingual YapCam hubs in Español (`/es`), Italiano (`/it`), Nederlands (`/nl`), Português (`/pt`), and Français (`/fr`).
 
