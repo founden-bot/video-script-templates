@@ -1,0 +1,178 @@
+{
+  "locale": "pt",
+  "language": "Português",
+  "hub_url": "https://yapcam.cc/teleprompter/pt/roteiros",
+  "pdf_url": "https://yapcam.cc/downloads/roteiros-yapcam.pdf",
+  "docx_url": "https://yapcam.cc/downloads/roteiros-yapcam.docx",
+  "offers": {
+    "ios_monthly_2wk_free": "https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=JAN2027",
+    "ios_yearly_1mo_free": "https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=START2027",
+    "web_pro_25pct_off_trial": "https://yapcam.cc/pricing"
+  },
+  "scripts": [
+    {
+      "id": "youtube-video",
+      "slug": "roteiro-video-youtube",
+      "name": "Vídeo do YouTube",
+      "url": "https://yapcam.cc/teleprompter/pt/roteiro-video-youtube",
+      "script": "[O gancho: uma frase com a surpresa ou o problema.]\n\nSe você já [o problema do seu público], fica comigo, porque no fim deste vídeo você vai saber [o resultado].\n\nEu sou [seu nome] e [por que você entende disso, em uma frase].\n\nVamos começar por [ponto um]. [Explique em três ou quatro frases curtas.] Na prática fica assim: [um exemplo rápido].\n\nAgora, [ponto dois]. Quase todo mundo [o erro comum]. Em vez disso, [o que fazer], porque [por que funciona].\n\nE por último, [ponto três]. Esse é o mais importante, porque [o motivo]. [Explique e mostre.]\n\nResumindo: [ponto um], [ponto dois] e [ponto três].\n\nSe isso te ajudou, [um pedido só]. E assiste agora [seu próximo vídeo], que continua exatamente daqui.",
+      "parts": [
+        "O gancho: uma frase, antes de qualquer oi.",
+        "Com quem você fala e o que a pessoa ganha. O resto do vídeo cumpre essa promessa.",
+        "Quem é você, em uma frase.",
+        "O primeiro ponto, com exemplo. É do exemplo que as pessoas lembram.",
+        "O segundo ponto, contra o erro comum. O contraste segura a atenção no meio.",
+        "O terceiro, o mais forte, guardado para o final.",
+        "O resumo em uma frase, para quem pulou alguma parte.",
+        "Um pedido e um próximo vídeo."
+      ]
+    },
+    {
+      "id": "channel-trailer",
+      "slug": "roteiro-trailer-canal-youtube",
+      "name": "Trailer do canal",
+      "url": "https://yapcam.cc/teleprompter/pt/roteiro-trailer-canal-youtube",
+      "script": "Se você quer [o que o seu público busca], você está no canal certo.\n\nEu sou [seu nome] e toda [dia da semana] eu posto um vídeo sobre [seu assunto], sem [o que irrita nos outros canais].\n\nAqui você vai encontrar [tipo de vídeo um], [tipo de vídeo dois] e [tipo de vídeo três].\n\nEu comecei este canal porque [seu motivo, em uma frase].\n\nSe era isso que você procurava, se inscreva e comece por [o vídeo que você indica]. Até [dia da semana].",
+      "parts": [
+        "O que o público quer, antes do seu nome.",
+        "Quem é você, o que posta e em que dia.",
+        "Três tipos de vídeo, para a pessoa imaginar o canal inteiro.",
+        "Um motivo pessoal. Uma frase basta.",
+        "Um pedido só e um vídeo para começar."
+      ]
+    },
+    {
+      "id": "short-form-hook",
+      "slug": "roteiro-reels-tiktok",
+      "name": "Reels, TikTok ou Shorts",
+      "url": "https://yapcam.cc/teleprompter/pt/roteiro-reels-tiktok",
+      "script": "Para de [o que o seu público faz errado].\n\nEu sei, [por que todo mundo faz]. Eu também fazia.\n\nMas olha só: [a mudança, em uma frase].\n\nFaz assim: [passo um], [passo dois] e [passo três].\n\nTesta hoje e me conta [uma pergunta fácil de responder].",
+      "parts": [
+        "O gancho é uma ordem. Ele interrompe a rolagem.",
+        "Você dá razão ao público antes de discordar.",
+        "A ideia inteira em uma frase.",
+        "Três passos curtos, um plano para cada um.",
+        "Uma pergunta que se responde em duas palavras."
+      ]
+    },
+    {
+      "id": "linkedin-video",
+      "slug": "roteiro-video-linkedin",
+      "name": "Vídeo para o LinkedIn",
+      "url": "https://yapcam.cc/teleprompter/pt/roteiro-video-linkedin",
+      "script": "Há [tempo], a gente cometeu um erro que custou [o que custou].\n\nA gente achava que [o que vocês achavam]. Na verdade, [o que acontecia].\n\nSó percebemos quando [o momento exato].\n\nDesde então, [a mudança], e [o resultado, com um número se você tiver].\n\nSe você está [a situação de quem assiste], comece por [o primeiro passo].\n\nE aí na sua equipe, como vocês resolvem isso?",
+      "parts": [
+        "Um erro e o preço dele. É o contrário de se gabar, e por isso as pessoas escutam.",
+        "O que vocês achavam e o que acontecia.",
+        "O momento exato. Um detalhe real vale mais que três conselhos.",
+        "O que mudou. Use só números que você pode provar.",
+        "Um passo possível ainda nesta semana.",
+        "Uma pergunta de verdade, que pede resposta."
+      ]
+    },
+    {
+      "id": "course-lesson",
+      "slug": "roteiro-videoaula",
+      "name": "Videoaula",
+      "url": "https://yapcam.cc/teleprompter/pt/roteiro-videoaula",
+      "script": "No fim desta aula, você vai conseguir [o que o aluno vai saber fazer].\n\nPara isso, você precisa de [o que separar antes]. Se faltar alguma coisa, pause o vídeo e volte.\n\nA ideia principal é esta: [a ideia, em uma frase].\n\nVamos a um exemplo. [O exemplo, passo a passo, em frases curtas.]\n\nUm erro comum é [o erro]. Você percebe porque [o sinal]. Para corrigir, [a solução].\n\nAgora é a sua vez: [o exercício, com um tempo].\n\nNa próxima aula, a gente usa isso para [o próximo passo].",
+      "parts": [
+        "O objetivo, como algo que dá para fazer e conferir.",
+        "O que separar, antes de começar.",
+        "Uma ideia só por aula.",
+        "O exemplo ocupa a maior parte. Mostre enquanto fala.",
+        "O erro e o sinal para reconhecer.",
+        "Um exercício com tempo, para fazer na hora.",
+        "A ligação com a próxima aula."
+      ]
+    },
+    {
+      "id": "course-promo",
+      "slug": "roteiro-video-apresentacao-curso",
+      "name": "Apresentação de um curso",
+      "url": "https://yapcam.cc/teleprompter/pt/roteiro-video-apresentacao-curso",
+      "script": "Você quer [o resultado que o aluno busca], mas [o que atrapalha]?\n\nEu sou [seu nome]. [Sua experiência, em uma frase.] Neste curso eu te ensino a [o que o aluno vai saber fazer], passo a passo.\n\nA gente começa por [módulo um]. Depois vem [módulo dois], e você termina com [o projeto final].\n\nÉ para você se [para quem é]. Não é para você se [para quem não é].\n\nCada aula tem [duração] e termina com [um exercício concreto].\n\nAssista à primeira aula de graça e decida se o meu jeito de explicar funciona para você.",
+      "parts": [
+        "O desejo e o obstáculo na mesma pergunta.",
+        "Quem ensina e o que o aluno vai saber fazer.",
+        "O caminho em três etapas, com um final que dá para mostrar.",
+        "Dizer para quem não é dá confiança a quem é.",
+        "Quanto tempo pede e o que se pratica.",
+        "Uma aula de teste em vez de pressa."
+      ]
+    },
+    {
+      "id": "real-estate-listing",
+      "slug": "roteiro-video-imobiliario",
+      "name": "Tour por um imóvel",
+      "url": "https://yapcam.cc/teleprompter/pt/roteiro-video-imobiliario",
+      "script": "[O melhor do imóvel, em uma frase], e fica em [bairro].\n\nEu sou [seu nome], da [sua imobiliária], e te mostro tudo em um minuto.\n\nA gente entra por [a entrada], e a primeira coisa que chama a atenção é [um detalhe visível].\n\nA cozinha [o que ela tem de bom]. Daqui, [o que se vê ou o que se faz].\n\nSão [número] quartos. O principal [um detalhe], e este aqui serve de [um uso concreto].\n\nÉ um imóvel para [para quem combina], porque [o motivo].\n\nO valor é [preço]. Para visitar, me manda uma mensagem que eu te passo os próximos horários.",
+      "parts": [
+        "O melhor e o bairro, já na primeira frase.",
+        "Quem é você e quanto tempo vai durar.",
+        "Um detalhe que a câmera mostra enquanto você fala.",
+        "A cozinha contada como um momento do dia.",
+        "Os quartos com um uso, em vez de medidas.",
+        "Para quem combina. Quem se reconhece manda mensagem.",
+        "O preço e um próximo passo só."
+      ]
+    },
+    {
+      "id": "agent-intro",
+      "slug": "roteiro-apresentacao-corretor-imoveis",
+      "name": "Apresentação de corretor de imóveis",
+      "url": "https://yapcam.cc/teleprompter/pt/roteiro-apresentacao-corretor-imoveis",
+      "script": "Se você está pensando em vender em [sua região], este minuto é para você.\n\nEu sou [seu nome] e trabalho só em [bairros ou cidade]. Eu sei [um detalhe que só quem é daqui conhece].\n\nQuando você vende comigo, primeiro [passo um]. Depois, [passo dois]. E toda [frequência] eu te conto [o que você informa].\n\nO que eu não faço é [uma prática comum que você recusa].\n\nSe quer saber por quanto o seu imóvel venderia, me manda o endereço. Eu respondo em [prazo], sem compromisso.",
+      "parts": [
+        "Com quem você fala e onde. Os outros podem passar.",
+        "A sua região, com um detalhe que prova.",
+        "Como é trabalhar com você: dois passos e uma rotina.",
+        "O que você não faz. Fica mais na memória do que outra promessa.",
+        "A pergunta que o vendedor já tem e um prazo que você cumpre."
+      ]
+    },
+    {
+      "id": "cold-video-outreach",
+      "slug": "roteiro-video-vendas",
+      "name": "Vídeo de vendas para um cliente",
+      "url": "https://yapcam.cc/teleprompter/pt/roteiro-video-vendas",
+      "script": "Oi, [nome]. Vi que [algo concreto e recente da empresa].\n\nEu trabalho com [empresas parecidas], e quando isso acontece costuma aparecer [um problema].\n\nCom [um cliente], a gente resolveu [como, em uma frase], e [o resultado].\n\nNão sei se é o seu caso. Se for, eu te mostro em [duração] como a gente fez.\n\nMe responde só com um sim que eu mando dois horários.",
+      "parts": [
+        "O nome e algo que só vale para essa empresa.",
+        "O problema que costuma vir depois. Você descreve, não acusa.",
+        "Uma prova, com um resultado que você consegue mostrar.",
+        "Uma saída fácil: talvez não seja o caso.",
+        "Uma resposta de uma palavra."
+      ]
+    },
+    {
+      "id": "sales-follow-up",
+      "slug": "roteiro-video-follow-up-vendas",
+      "name": "Follow-up depois de uma reunião",
+      "url": "https://yapcam.cc/teleprompter/pt/roteiro-video-follow-up-vendas",
+      "script": "Oi, [nome], obrigado pela conversa de [dia]. Aqui vai o resumo em um minuto, caso você queira mostrar para [quem decide].\n\nVocê me contou que [o problema, com as palavras dele], e que isso custa [o que custa].\n\nA minha proposta é [a oferta, em uma frase]. Eu começaria por [o primeiro passo], que leva [prazo].\n\nFicou uma dúvida: [a dúvida]. A resposta é [a resposta, clara].\n\nO próximo passo é [uma ação só], até [data]. Se alguma coisa não encaixar, me fala que a gente muda.",
+      "parts": [
+        "O obrigado, e para quem mais é o vídeo.",
+        "O problema com as palavras do cliente. Mostra que você ouviu.",
+        "A proposta e por onde começa.",
+        "A dúvida em aberto, respondida sem rodeio.",
+        "Uma ação com data, e a liberdade de dizer não."
+      ]
+    },
+    {
+      "id": "about-me-video",
+      "slug": "roteiro-video-apresentacao-pessoal",
+      "name": "Apresentação pessoal",
+      "url": "https://yapcam.cc/teleprompter/pt/roteiro-video-apresentacao-pessoal",
+      "script": "Oi, eu sou [seu nome] e eu [o que você faz, como contaria para um vizinho].\n\nTrabalho principalmente com [com quem], quando [a situação em que te chamam].\n\nUm exemplo: [um caso, em duas ou três frases, com o final].\n\nO que mais importa para mim é [um valor, com uma prova].\n\nFora do trabalho, [um detalhe seu].\n\nSe você acha que eu posso ajudar, [como falar com você].",
+      "parts": [
+        "O seu nome e o que você faz, sem o nome do cargo.",
+        "Com quem e quando. Quem precisa de você se reconhece.",
+        "Um exemplo com final. É a parte que fica.",
+        "Um valor que dá para conferir.",
+        "Um detalhe humano, curto.",
+        "Um jeito só de falar com você."
+      ]
+    }
+  ]
+}

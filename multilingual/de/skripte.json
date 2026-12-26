@@ -1,0 +1,178 @@
+{
+  "locale": "de",
+  "language": "Deutsch",
+  "hub_url": "https://yapcam.cc/teleprompter/de/skripte",
+  "pdf_url": "https://yapcam.cc/downloads/skripte-yapcam.pdf",
+  "docx_url": "https://yapcam.cc/downloads/skripte-yapcam.docx",
+  "offers": {
+    "ios_monthly_2wk_free": "https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=JAN2027",
+    "ios_yearly_1mo_free": "https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=START2027",
+    "web_pro_25pct_off_trial": "https://yapcam.cc/pricing"
+  },
+  "scripts": [
+    {
+      "id": "youtube-video",
+      "slug": "youtube-video-skript",
+      "name": "YouTube-Video",
+      "url": "https://yapcam.cc/teleprompter/de/youtube-video-skript",
+      "script": "[Der Einstieg: ein Satz mit der Überraschung oder dem Problem.]\n\nWenn du auch schon [das Problem deines Publikums], bleib dran. Am Ende dieses Videos weißt du, [das Ergebnis].\n\nIch bin [dein Name], und [warum du dich damit auskennst, in einem Satz].\n\nFangen wir an mit [Punkt eins]. [Erkläre ihn in drei, vier kurzen Sätzen.] Das sieht dann so aus: [ein kurzes Beispiel].\n\nWeiter mit [Punkt zwei]. Die meisten [der übliche Fehler]. Besser ist: [was man stattdessen tut], weil [warum es funktioniert].\n\nUnd zum Schluss [Punkt drei]. Der ist der wichtigste, denn [warum]. [Erkläre ihn und zeig ihn.]\n\nAlso noch einmal kurz: [Punkt eins], [Punkt zwei] und [Punkt drei].\n\nWenn dir das geholfen hat, [eine einzige Bitte]. Und schau dir als Nächstes [dein nächstes Video] an, das macht genau hier weiter.",
+      "parts": [
+        "Der Einstieg: ein Satz, noch vor jeder Begrüßung.",
+        "Wen du ansprichst und was am Ende dabei herauskommt.",
+        "Wer du bist, in einem Satz.",
+        "Punkt eins mit Beispiel. Das Beispiel bleibt hängen.",
+        "Punkt zwei als Gegensatz zum üblichen Fehler. Das hält die Mitte des Videos spannend.",
+        "Punkt drei, dein stärkster, steht am Ende.",
+        "Die Zusammenfassung in einem Satz, für alle, die gesprungen sind.",
+        "Eine Bitte und ein nächstes Video."
+      ]
+    },
+    {
+      "id": "channel-trailer",
+      "slug": "youtube-kanaltrailer-skript",
+      "name": "Kanaltrailer",
+      "url": "https://yapcam.cc/teleprompter/de/youtube-kanaltrailer-skript",
+      "script": "Wenn du [was dein Publikum erreichen will], bist du hier richtig.\n\nIch bin [dein Name], und jeden [Tag] kommt ein neues Video über [dein Thema], ohne [was an anderen Kanälen nervt].\n\nHier findest du [Videoart eins], [Videoart zwei] und [Videoart drei].\n\nIch habe den Kanal gestartet, weil [dein Grund, in einem Satz].\n\nWenn das passt, abonniere den Kanal und fang mit [deine Empfehlung] an. Bis [Tag].",
+      "parts": [
+        "Das Ziel deines Publikums kommt vor deinem Namen.",
+        "Wer du bist, was kommt und an welchem Tag.",
+        "Drei Videoarten, damit man sich den Kanal vorstellen kann.",
+        "Ein persönlicher Grund. Ein Satz reicht.",
+        "Eine Bitte und ein Video für den Anfang."
+      ]
+    },
+    {
+      "id": "short-form-hook",
+      "slug": "reel-tiktok-skript",
+      "name": "Reel, TikTok oder Short",
+      "url": "https://yapcam.cc/teleprompter/de/reel-tiktok-skript",
+      "script": "Hör auf, [was dein Publikum falsch macht].\n\nIch weiß, [warum es alle so machen]. Hab ich auch gemacht.\n\nAber schau mal: [die Änderung, in einem Satz].\n\nMach es so: [Schritt eins], [Schritt zwei], [Schritt drei].\n\nProbier es heute aus und schreib mir, [eine Frage, die man schnell beantwortet].",
+      "parts": [
+        "Der Einstieg ist eine Aufforderung. Er stoppt das Weiterwischen.",
+        "Du gibst erst recht und widersprichst dann.",
+        "Die ganze Idee in einem Satz.",
+        "Drei kurze Schritte, im Bild je eine Einstellung.",
+        "Eine Frage, auf die zwei Wörter reichen."
+      ]
+    },
+    {
+      "id": "linkedin-video",
+      "slug": "linkedin-video-skript",
+      "name": "LinkedIn-Video",
+      "url": "https://yapcam.cc/teleprompter/de/linkedin-video-skript",
+      "script": "Vor [Zeitraum] haben wir einen Fehler gemacht, der uns [was er gekostet hat] gekostet hat.\n\nWir dachten, [eure Annahme]. In Wirklichkeit [was los war].\n\nGemerkt haben wir es, als [der genaue Moment].\n\nSeitdem [die Änderung], und [das Ergebnis, mit einer Zahl, wenn du eine hast].\n\nWenn du gerade [die Lage deiner Leser], fang mit [der erste Schritt] an.\n\nWie macht ihr das im Team?",
+      "parts": [
+        "Ein Fehler mit seinem Preis. Das Gegenteil von Eigenlob, deshalb hört man zu.",
+        "Eure Annahme und was wirklich los war.",
+        "Der genaue Moment. Ein echtes Detail wiegt mehr als drei Tipps.",
+        "Was sich geändert hat. Nenne nur Zahlen, die du belegen kannst.",
+        "Ein Schritt, der diese Woche machbar ist.",
+        "Eine echte Frage, die Antworten einlädt."
+      ]
+    },
+    {
+      "id": "course-lesson",
+      "slug": "lernvideo-skript",
+      "name": "Lernvideo oder Kurslektion",
+      "url": "https://yapcam.cc/teleprompter/de/lernvideo-skript",
+      "script": "Nach dieser Lektion kannst du [was man danach kann].\n\nDu brauchst dafür [was man bereitlegt]. Wenn dir etwas fehlt, halte das Video kurz an.\n\nDer wichtigste Gedanke ist: [die Idee, in einem Satz].\n\nSchauen wir uns das an einem Beispiel an. [Das Beispiel, Schritt für Schritt, in kurzen Sätzen.]\n\nEin häufiger Fehler ist [der Fehler]. Du erkennst ihn daran, dass [das Zeichen]. So behebst du ihn: [die Lösung].\n\nJetzt bist du dran: [die Übung, mit einer Zeit].\n\nIn der nächsten Lektion nutzen wir das Ergebnis, um [der nächste Schritt].",
+      "parts": [
+        "Das Lernziel als etwas, das man tun und prüfen kann.",
+        "Was bereitliegen muss, bevor es losgeht.",
+        "Ein Gedanke pro Lektion.",
+        "Das Beispiel nimmt den größten Teil ein. Zeig es, während du es sagst.",
+        "Der Fehler und woran man ihn erkennt.",
+        "Eine Übung mit Zeitangabe, damit sie gleich gemacht wird.",
+        "Die Brücke zur nächsten Lektion."
+      ]
+    },
+    {
+      "id": "course-promo",
+      "slug": "onlinekurs-vorstellung-skript",
+      "name": "Vorstellung eines Onlinekurses",
+      "url": "https://yapcam.cc/teleprompter/de/onlinekurs-vorstellung-skript",
+      "script": "Du möchtest [das Ziel deiner Teilnehmer], aber [was sie aufhält]?\n\nIch bin [dein Name]. [Deine Erfahrung, in einem Satz.] In diesem Kurs lernst du Schritt für Schritt, wie du [was man danach kann].\n\nWir starten mit [Modul eins]. Danach kommt [Modul zwei], und am Ende hast du [das fertige Ergebnis].\n\nDer Kurs ist richtig für dich, wenn [für wen]. Er ist nichts für dich, wenn [für wen nicht].\n\nJede Lektion dauert [Dauer] und endet mit [einer konkreten Übung].\n\nSchau dir die erste Lektion kostenlos an und entscheide dann, ob dir meine Art zu erklären liegt.",
+      "parts": [
+        "Wunsch und Hindernis in einer Frage.",
+        "Wer unterrichtet und was man danach kann.",
+        "Der Weg in drei Schritten, mit einem Ergebnis, das man zeigen kann.",
+        "Zu sagen, für wen er nichts ist, schafft Vertrauen.",
+        "Wie viel Zeit es braucht und was geübt wird.",
+        "Ausprobieren statt Zeitdruck."
+      ]
+    },
+    {
+      "id": "real-estate-listing",
+      "slug": "immobilienvideo-skript",
+      "name": "Rundgang durch eine Immobilie",
+      "url": "https://yapcam.cc/teleprompter/de/immobilienvideo-skript",
+      "script": "[Das Beste an der Wohnung, in einem Satz], und das mitten in [Stadtteil].\n\nIch bin [dein Name] von [deine Firma], und ich zeige sie dir in einer Minute.\n\nWir kommen durch [der Eingang], und als Erstes fällt [ein sichtbares Detail] auf.\n\nDie Küche [was an ihr gut ist]. Von hier aus [was man sieht oder tut].\n\nEs gibt [Anzahl] Zimmer. Das Schlafzimmer [ein Detail], und dieses hier eignet sich als [eine konkrete Nutzung].\n\nDie Wohnung passt zu [für wen], weil [der Grund].\n\nSie kostet [Preis]. Wenn du sie sehen möchtest, schreib mir, dann nenne ich dir die nächsten Termine.",
+      "parts": [
+        "Das Beste und der Stadtteil im ersten Satz. Danach entscheidet sich, wer weiterschaut.",
+        "Wer du bist und wie lange es dauert.",
+        "Ein Detail, das die Kamera zeigt, während du es sagst.",
+        "Die Küche als Moment im Alltag.",
+        "Zimmer mit einer Nutzung statt mit Maßen.",
+        "Für wen sie passt. Wer sich erkennt, meldet sich.",
+        "Der Preis und ein einziger nächster Schritt."
+      ]
+    },
+    {
+      "id": "agent-intro",
+      "slug": "immobilienmakler-vorstellung-skript",
+      "name": "Vorstellung als Immobilienmakler",
+      "url": "https://yapcam.cc/teleprompter/de/immobilienmakler-vorstellung-skript",
+      "script": "Wenn du überlegst, in [dein Gebiet] zu verkaufen, ist diese Minute für dich.\n\nIch bin [dein Name], und ich arbeite nur in [Stadtteile oder Ort]. Ich weiß, [ein Detail, das nur jemand von hier kennt].\n\nWenn du mit mir verkaufst, [Schritt eins]. Danach [Schritt zwei]. Und jeden [Rhythmus] hörst du von mir, [was du berichtest].\n\nWas ich nicht mache: [eine übliche Praxis, die du ablehnst].\n\nWenn du wissen willst, was dein Haus bringen würde, schick mir die Adresse. Du bekommst in [Frist] eine Antwort, unverbindlich.",
+      "parts": [
+        "Wen du ansprichst und wo. Alle anderen dürfen weiterscrollen.",
+        "Dein Gebiet, mit einem Detail als Beweis.",
+        "Wie die Zusammenarbeit läuft: zwei Schritte und ein fester Rhythmus.",
+        "Was du nicht machst. Das bleibt eher hängen als ein weiteres Versprechen.",
+        "Die Frage, die Verkäufer ohnehin haben, und eine Frist, die du einhältst."
+      ]
+    },
+    {
+      "id": "cold-video-outreach",
+      "slug": "verkaufsvideo-skript",
+      "name": "Videonachricht an Interessenten",
+      "url": "https://yapcam.cc/teleprompter/de/verkaufsvideo-skript",
+      "script": "Hallo [Name], ich habe gesehen, dass [etwas Konkretes und Aktuelles aus der Firma].\n\nIch arbeite mit [ähnliche Firmen], und dann taucht oft [ein Problem] auf.\n\nBei [ein Kunde] haben wir das [wie, in einem Satz] gelöst, und [das Ergebnis].\n\nIch weiß nicht, ob das bei euch so ist. Falls ja, zeige ich dir in [Dauer], wie wir es gemacht haben.\n\nAntworte einfach mit Ja, dann schlage ich zwei Termine vor.",
+      "parts": [
+        "Der Name und etwas, das nur für diese Firma gilt.",
+        "Das Problem, das oft folgt. Du beschreibst und unterstellst nichts.",
+        "Ein Beleg mit einem Ergebnis, das du nachweisen kannst.",
+        "Du lässt den Ausweg offen: Vielleicht trifft es nicht zu.",
+        "Eine Antwort, für die ein Wort reicht."
+      ]
+    },
+    {
+      "id": "sales-follow-up",
+      "slug": "follow-up-video-skript",
+      "name": "Nachfassen nach einem Gespräch",
+      "url": "https://yapcam.cc/teleprompter/de/follow-up-video-skript",
+      "script": "Hallo [Name], danke für das Gespräch am [Tag]. Hier die Zusammenfassung in einer Minute, falls du sie [wer entscheidet] zeigen möchtest.\n\nDu hast erzählt, dass [das Problem, in den Worten des Kunden] und euch das [was es kostet] kostet.\n\nMein Vorschlag: [das Angebot, in einem Satz]. Anfangen würde ich mit [der erste Schritt], das dauert [Zeitraum].\n\nEine Frage war noch offen: [die Frage]. Die Antwort ist: [die Antwort, klar].\n\nDer nächste Schritt ist [eine einzige Handlung] bis [Datum]. Wenn etwas nicht passt, sag es mir, dann ändern wir es.",
+      "parts": [
+        "Der Dank, und für wen das Video noch ist.",
+        "Das Problem in den Worten des Kunden. So merkt man, dass du zugehört hast.",
+        "Der Vorschlag und womit es losgeht.",
+        "Die offene Frage, ohne Umwege beantwortet.",
+        "Eine Handlung mit Datum, und die Erlaubnis, Nein zu sagen."
+      ]
+    },
+    {
+      "id": "about-me-video",
+      "slug": "vorstellungsvideo-skript",
+      "name": "Vorstellungsvideo",
+      "url": "https://yapcam.cc/teleprompter/de/vorstellungsvideo-skript",
+      "script": "Hallo, ich bin [dein Name], und ich [was du machst, so wie du es einem Nachbarn sagen würdest].\n\nIch arbeite vor allem mit [mit wem], wenn [die Situation, in der man dich ruft].\n\nEin Beispiel: [ein Fall, in zwei, drei Sätzen, und wie er ausging].\n\nAm wichtigsten ist mir [ein Wert, mit einem Beleg].\n\nNach Feierabend [ein persönliches Detail].\n\nWenn du glaubst, dass ich helfen kann, [wie man dich erreicht].",
+      "parts": [
+        "Dein Name und was du machst, ohne Berufsbezeichnung.",
+        "Mit wem und wann. Wer dich braucht, erkennt sich wieder.",
+        "Ein Beispiel mit Ausgang. Dieser Teil bleibt im Kopf.",
+        "Ein Wert, den man überprüfen kann.",
+        "Ein kurzes persönliches Detail.",
+        "Ein einziger Weg, dich zu erreichen."
+      ]
+    }
+  ]
+}

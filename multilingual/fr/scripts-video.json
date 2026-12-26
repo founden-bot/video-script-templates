@@ -1,0 +1,178 @@
+{
+  "locale": "fr",
+  "language": "Français",
+  "hub_url": "https://yapcam.cc/teleprompter/fr/scripts-video",
+  "pdf_url": "https://yapcam.cc/downloads/scripts-video-yapcam.pdf",
+  "docx_url": "https://yapcam.cc/downloads/scripts-video-yapcam.docx",
+  "offers": {
+    "ios_monthly_2wk_free": "https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=JAN2027",
+    "ios_yearly_1mo_free": "https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=START2027",
+    "web_pro_25pct_off_trial": "https://yapcam.cc/pricing"
+  },
+  "scripts": [
+    {
+      "id": "youtube-video",
+      "slug": "script-video-youtube",
+      "name": "Vidéo YouTube",
+      "url": "https://yapcam.cc/teleprompter/fr/script-video-youtube",
+      "script": "[L'accroche : une phrase qui dit la surprise ou le problème.]\n\nSi vous avez déjà [le problème de votre public], restez avec moi : à la fin de cette vidéo, vous saurez [le résultat].\n\nJe suis [votre prénom], et [pourquoi vous connaissez le sujet, en une phrase].\n\nCommençons par [point un]. [Expliquez-le en trois ou quatre phrases courtes.] Concrètement, cela donne : [un exemple rapide].\n\nEnsuite, [point deux]. La plupart des gens [l'erreur courante]. À la place, [quoi faire], parce que [pourquoi cela marche].\n\nEt enfin, [point trois]. C'est le plus important, car [pourquoi]. [Expliquez-le, puis montrez-le.]\n\nPour résumer : [point un], [point deux] et [point trois].\n\nSi cela vous a aidé, [une seule demande]. Et regardez maintenant [votre prochaine vidéo], elle reprend exactement ici.",
+      "parts": [
+        "L'accroche : une phrase, avant toute salutation.",
+        "À qui vous parlez et ce qu'on y gagne. Le reste de la vidéo tient cette promesse.",
+        "Qui vous êtes, en une phrase.",
+        "Le premier point, avec un exemple. C'est l'exemple qu'on retient.",
+        "Le deuxième point, face à l'erreur courante. Le contraste relance l'attention.",
+        "Le troisième, votre plus fort, gardé pour la fin.",
+        "Le résumé en une phrase, pour ceux qui ont sauté un passage.",
+        "Une demande et une vidéo suivante."
+      ]
+    },
+    {
+      "id": "channel-trailer",
+      "slug": "script-bande-annonce-chaine-youtube",
+      "name": "Bande-annonce de chaîne",
+      "url": "https://yapcam.cc/teleprompter/fr/script-bande-annonce-chaine-youtube",
+      "script": "Si vous voulez [ce que cherche votre public], vous êtes au bon endroit.\n\nMoi, c'est [votre prénom]. Chaque [jour], je publie une vidéo sur [votre sujet], sans [ce qui agace ailleurs].\n\nIci, vous trouverez [type de vidéo un], [type de vidéo deux] et [type de vidéo trois].\n\nJ'ai lancé cette chaîne parce que [votre raison, en une phrase].\n\nSi c'est ce que vous cherchiez, abonnez-vous et commencez par [la vidéo que vous conseillez]. À [jour].",
+      "parts": [
+        "Ce que veut votre public, avant votre prénom.",
+        "Qui vous êtes, ce que vous publiez et quel jour.",
+        "Trois types de vidéos, pour qu'on imagine la chaîne entière.",
+        "Une raison personnelle. Une phrase suffit.",
+        "Une seule demande et une vidéo pour commencer."
+      ]
+    },
+    {
+      "id": "short-form-hook",
+      "slug": "script-reel-tiktok",
+      "name": "Reel, TikTok ou Short",
+      "url": "https://yapcam.cc/teleprompter/fr/script-reel-tiktok",
+      "script": "Arrêtez de [ce que votre public fait mal].\n\nJe sais, [pourquoi on le fait]. Je le faisais aussi.\n\nMais regardez : [le changement, en une phrase].\n\nFaites ceci : [étape un], [étape deux], [étape trois].\n\nEssayez aujourd'hui et dites-moi [une question à laquelle on répond vite].",
+      "parts": [
+        "L'accroche est un ordre. Elle arrête le défilement.",
+        "Vous donnez raison au public avant de le contredire.",
+        "Toute l'idée en une phrase.",
+        "Trois étapes courtes, un plan pour chacune.",
+        "Une question à laquelle on répond en deux mots."
+      ]
+    },
+    {
+      "id": "linkedin-video",
+      "slug": "script-video-linkedin",
+      "name": "Vidéo LinkedIn",
+      "url": "https://yapcam.cc/teleprompter/fr/script-video-linkedin",
+      "script": "Il y a [durée], nous avons fait une erreur qui nous a coûté [ce qu'elle a coûté].\n\nNous pensions que [ce que vous croyiez]. En réalité, [ce qui se passait].\n\nNous l'avons compris le jour où [le moment précis].\n\nDepuis, [le changement], et [le résultat, avec un chiffre si vous en avez un].\n\nSi vous êtes en train de [la situation de votre lecteur], commencez par [la première étape].\n\nEt vous, comment faites-vous dans votre équipe ?",
+      "parts": [
+        "Une erreur et son prix. C'est l'inverse de se vanter, et c'est pour cela qu'on écoute.",
+        "Ce que vous croyiez, puis ce qui se passait.",
+        "Le moment exact. Un détail vrai vaut mieux que trois conseils.",
+        "Ce qui a changé. Ne donnez que des chiffres que vous pouvez prouver.",
+        "Une étape faisable cette semaine.",
+        "Une vraie question, qui appelle une réponse."
+      ]
+    },
+    {
+      "id": "course-lesson",
+      "slug": "script-video-pedagogique",
+      "name": "Leçon ou vidéo pédagogique",
+      "url": "https://yapcam.cc/teleprompter/fr/script-video-pedagogique",
+      "script": "À la fin de cette leçon, vous saurez [ce qu'on saura faire].\n\nIl vous faut [ce qu'il faut préparer]. S'il vous manque quelque chose, mettez la vidéo en pause.\n\nL'idée à retenir est celle-ci : [l'idée, en une phrase].\n\nPrenons un exemple. [L'exemple, étape par étape, en phrases courtes.]\n\nUne erreur fréquente est de [l'erreur]. Vous la reconnaissez parce que [le signe]. Pour la corriger, [la solution].\n\nÀ vous : [l'exercice, avec une durée].\n\nDans la prochaine leçon, nous utiliserons ce résultat pour [l'étape suivante].",
+      "parts": [
+        "L'objectif, comme une action que l'on peut vérifier.",
+        "Ce qu'il faut préparer, avant de commencer.",
+        "Une seule idée par leçon.",
+        "L'exemple prend la plus grande place. Montrez-le pendant que vous le dites.",
+        "L'erreur et le signe pour la reconnaître.",
+        "Un exercice avec une durée, pour qu'il soit fait tout de suite.",
+        "Le lien avec la leçon suivante."
+      ]
+    },
+    {
+      "id": "course-promo",
+      "slug": "script-video-presentation-formation",
+      "name": "Présentation d'une formation",
+      "url": "https://yapcam.cc/teleprompter/fr/script-video-presentation-formation",
+      "script": "Vous voulez [le résultat que cherche votre élève], mais [ce qui le freine] ?\n\nJe suis [votre prénom]. [Votre expérience, en une phrase.] Dans cette formation, vous apprendrez à [ce qu'on saura faire], étape par étape.\n\nNous commençons par [module un]. Ensuite vient [module deux], et vous terminez avec [le projet final].\n\nElle est faite pour vous si [à qui elle s'adresse]. Elle ne l'est pas si [à qui elle ne s'adresse pas].\n\nChaque leçon dure [durée] et se termine par [un exercice concret].\n\nRegardez la première leçon gratuitement, puis décidez si ma façon d'expliquer vous convient.",
+      "parts": [
+        "L'envie et le frein, dans la même question.",
+        "Qui enseigne et ce que l'on saura faire.",
+        "Le parcours en trois étapes, avec un résultat que l'on peut montrer.",
+        "Dire à qui elle ne s'adresse pas met les autres en confiance.",
+        "Le temps demandé et ce que l'on pratique.",
+        "Un essai plutôt que l'urgence."
+      ]
+    },
+    {
+      "id": "real-estate-listing",
+      "slug": "script-video-immobilier",
+      "name": "Visite d'un bien immobilier",
+      "url": "https://yapcam.cc/teleprompter/fr/script-video-immobilier",
+      "script": "[Le meilleur atout du bien, en une phrase], et c'est à [quartier].\n\nJe suis [votre prénom], de [votre agence], et je vous le fais visiter en une minute.\n\nOn entre par [l'entrée], et la première chose que l'on remarque, c'est [un détail visible].\n\nLa cuisine [son atout]. D'ici, [ce que l'on voit ou ce que l'on fait].\n\nIl y a [nombre] chambres. La principale [un détail], et celle-ci peut devenir [un usage concret].\n\nC'est un bien pour [à qui il convient], parce que [la raison].\n\nIl est à [prix]. Pour le visiter, écrivez-moi et je vous donne les prochains créneaux.",
+      "parts": [
+        "Le meilleur atout et le quartier, dès la première phrase.",
+        "Qui vous êtes et combien de temps cela dure.",
+        "Un détail que la caméra montre pendant que vous le dites.",
+        "La cuisine, racontée comme un moment de la journée.",
+        "Les pièces avec un usage plutôt que des mesures.",
+        "À qui il convient. Ceux qui se reconnaissent écrivent.",
+        "Le prix et une seule étape suivante."
+      ]
+    },
+    {
+      "id": "agent-intro",
+      "slug": "script-presentation-agent-immobilier",
+      "name": "Présentation d'un agent immobilier",
+      "url": "https://yapcam.cc/teleprompter/fr/script-presentation-agent-immobilier",
+      "script": "Si vous pensez vendre à [votre secteur], cette minute est pour vous.\n\nJe suis [votre prénom] et je travaille uniquement à [quartiers ou commune]. Je sais [un détail que seul quelqu'un du quartier connaît].\n\nQuand vous vendez avec moi, nous commençons par [étape un]. Ensuite, [étape deux]. Et chaque [rythme], je vous dis [ce que vous rapportez].\n\nCe que je ne fais pas : [une pratique courante que vous refusez].\n\nPour savoir à quel prix votre bien se vendrait, envoyez-moi l'adresse. Vous aurez une réponse sous [délai], sans engagement.",
+      "parts": [
+        "À qui vous parlez et où. Les autres peuvent passer.",
+        "Votre secteur, avec un détail qui le prouve.",
+        "Votre méthode : deux étapes et un rendez-vous régulier.",
+        "Ce que vous ne faites pas. On le retient mieux qu'une promesse de plus.",
+        "La question que se pose déjà le vendeur, et un délai que vous tenez."
+      ]
+    },
+    {
+      "id": "cold-video-outreach",
+      "slug": "script-video-prospection",
+      "name": "Vidéo de prospection",
+      "url": "https://yapcam.cc/teleprompter/fr/script-video-prospection",
+      "script": "Bonjour [prénom], j'ai vu que [un fait précis et récent sur l'entreprise].\n\nJe travaille avec [des entreprises semblables], et à ce moment-là, [un problème] apparaît souvent.\n\nChez [un client], nous l'avons réglé [comment, en une phrase], et [le résultat].\n\nJe ne sais pas si c'est votre cas. Si oui, je vous montre en [durée] comment nous avons fait.\n\nRépondez simplement oui, et je vous propose deux horaires.",
+      "parts": [
+        "Le prénom et un fait qui ne vaut que pour cette entreprise.",
+        "Le problème qui suit souvent. Vous décrivez, vous n'accusez pas.",
+        "Une preuve, avec un résultat que vous pouvez montrer.",
+        "Une porte de sortie : ce n'est peut-être pas son cas.",
+        "Une réponse d'un seul mot."
+      ]
+    },
+    {
+      "id": "sales-follow-up",
+      "slug": "script-video-relance-commerciale",
+      "name": "Relance après un rendez-vous",
+      "url": "https://yapcam.cc/teleprompter/fr/script-video-relance-commerciale",
+      "script": "Bonjour [prénom], merci pour notre échange de [jour]. Voici le résumé en une minute, si vous voulez le montrer à [la personne qui décide].\n\nVous m'avez dit que [le problème, avec ses mots], et que cela vous coûte [ce que cela coûte].\n\nMa proposition : [l'offre, en une phrase]. Je commencerais par [la première étape], qui prend [durée].\n\nIl restait une question : [la question]. La réponse est [la réponse, claire].\n\nLa suite, c'est [une seule action], avant le [date]. Si quelque chose ne va pas, dites-le-moi et nous changerons.",
+      "parts": [
+        "Merci, et à qui d'autre s'adresse la vidéo.",
+        "Son problème avec ses mots. On voit que vous avez écouté.",
+        "La proposition et par où l'on commence.",
+        "La question en suspens, avec une réponse nette.",
+        "Une action datée, et le droit de dire non."
+      ]
+    },
+    {
+      "id": "about-me-video",
+      "slug": "texte-video-presentation",
+      "name": "Vidéo de présentation",
+      "url": "https://yapcam.cc/teleprompter/fr/texte-video-presentation",
+      "script": "Bonjour, je suis [votre prénom] et je [ce que vous faites, comme vous le diriez à un voisin].\n\nJe travaille surtout avec [avec qui], quand [la situation où l'on vous appelle].\n\nUn exemple : [un cas, en deux ou trois phrases, avec la fin de l'histoire].\n\nCe qui compte le plus pour moi, c'est [une valeur, avec une preuve].\n\nEn dehors du travail, [un détail personnel].\n\nSi vous pensez que je peux vous aider, [comment vous joindre].",
+      "parts": [
+        "Votre prénom et ce que vous faites, sans intitulé de poste.",
+        "Avec qui et quand. Ceux qui ont besoin de vous se reconnaissent.",
+        "Un exemple avec sa fin. C'est la partie que l'on retient.",
+        "Une valeur que l'on peut vérifier.",
+        "Un détail humain, court.",
+        "Une seule façon de vous joindre."
+      ]
+    }
+  ]
+}

@@ -2,6 +2,23 @@
 
 56 spoken-word video script templates written for the ear (short breath-paced sentences, zero filler), maintained by [YapCam](https://yapcam.cc). Every template is free to copy, adapt, or load straight into YapCam's browser or iPhone/iPad voice-following teleprompter.
 
+
+## 2027 Multilingual Talking-Head Script Packs (55 Scripts in ES, DE, FR, PT, JA)
+
+Ready-to-read spoken scripts in Spanish, German, French, Portuguese, and Japanese covering YouTube, channel trailers, Shorts/Reels, LinkedIn video, online course lessons, course promos, real estate listing tours, agent intros, B2B cold video outreach, sales follow-ups, and personal intros. Every script opens directly in YapCam with voice-following scrolling, plus printable PDF and editable Word packs:
+
+| Language | Live Teleprompter Hub | Repo Files (CC BY 4.0) | Printable Packs |
+| --- | --- | --- | --- |
+| Español (`es`) | [guiones](https://yapcam.cc/teleprompter/es/guiones) | [README](multilingual/es/README.md) · [JSON](multilingual/es/guiones.json) · [CSV](multilingual/es/guiones.csv) | [PDF](https://yapcam.cc/downloads/guiones-yapcam.pdf) · [Word](https://yapcam.cc/downloads/guiones-yapcam.docx) |
+| Deutsch (`de`) | [skripte](https://yapcam.cc/teleprompter/de/skripte) | [README](multilingual/de/README.md) · [JSON](multilingual/de/skripte.json) · [CSV](multilingual/de/skripte.csv) | [PDF](https://yapcam.cc/downloads/skripte-yapcam.pdf) · [Word](https://yapcam.cc/downloads/skripte-yapcam.docx) |
+| Français (`fr`) | [scripts-video](https://yapcam.cc/teleprompter/fr/scripts-video) | [README](multilingual/fr/README.md) · [JSON](multilingual/fr/scripts-video.json) · [CSV](multilingual/fr/scripts-video.csv) | [PDF](https://yapcam.cc/downloads/scripts-video-yapcam.pdf) · [Word](https://yapcam.cc/downloads/scripts-video-yapcam.docx) |
+| Português (`pt`) | [roteiros](https://yapcam.cc/teleprompter/pt/roteiros) | [README](multilingual/pt/README.md) · [JSON](multilingual/pt/roteiros.json) · [CSV](multilingual/pt/roteiros.csv) | [PDF](https://yapcam.cc/downloads/roteiros-yapcam.pdf) · [Word](https://yapcam.cc/downloads/roteiros-yapcam.docx) |
+| 日本語 (`ja`) | [daihon](https://yapcam.cc/teleprompter/ja/daihon) | [README](multilingual/ja/README.md) · [JSON](multilingual/ja/daihon.json) · [CSV](multilingual/ja/daihon.csv) | [PDF](https://yapcam.cc/downloads/daihon-yapcam.pdf) · [Word](https://yapcam.cc/downloads/daihon-yapcam.docx) |
+
+**January 2027 Creator Offers (active through Jan 31, 2027):**
+- **iPhone, iPad & Apple Silicon Mac (App Store):** [JAN2027](https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=JAN2027) (2 weeks free on Monthly) or [START2027](https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=START2027) (1 month free on Yearly).
+- **Web Pro on Desktop (Zoom, Meet, Loom & OBS floating window + unlimited webcam takes):** 25% off auto-applied with **START2027** plus a 7-day free trial at [yapcam.cc/pricing](https://yapcam.cc/pricing).
+
 ## Files in this dataset
 
 - `templates.json`: All 56 templates with metadata, word counts, spoken runtimes, use cases, and full spoken script text.
