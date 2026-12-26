@@ -1,0 +1,178 @@
+{
+  "locale": "vi",
+  "language": "Tiếng Việt",
+  "hub_url": "https://yapcam.cc/teleprompter/vi/kich-ban",
+  "pdf_url": "https://yapcam.cc/downloads/kich-ban-yapcam.pdf",
+  "docx_url": "https://yapcam.cc/downloads/kich-ban-yapcam.docx",
+  "offers": {
+    "ios_monthly_2wk_free": "https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=JAN2027",
+    "ios_yearly_1mo_free": "https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=START2027",
+    "web_pro_25pct_off_trial": "https://yapcam.cc/pricing"
+  },
+  "scripts": [
+    {
+      "id": "channel-trailer",
+      "slug": "kich-ban-gioi-thieu-kenh-youtube",
+      "name": "Video giới thiệu kênh YouTube",
+      "url": "https://yapcam.cc/teleprompter/vi/undefined",
+      "script": "Nếu bạn muốn [kết quả người xem đang tìm], kênh này dành cho bạn.\n\nMình là [Tên]. Mỗi [thứ trong tuần], mình chia sẻ video về [chủ đề], không [điểm gây chán ở kênh khác].\n\nTại đây bạn sẽ xem [dạng video 1], [dạng video 2] và [dạng video 3].\n\nMình mở kênh này vì [lý do cá nhân trong một câu].\n\nNếu thấy hợp, hãy bấm đăng ký và xem trước video [video gợi ý]. Hẹn gặp lại vào [thứ trong tuần].",
+      "parts": [
+        "Mở đầu bằng mục tiêu của người xem trước cả tên của bạn.",
+        "Giới thiệu ngắn ai là người chia sẻ, chủ đề và lịch đăng đều đặn.",
+        "Ba dạng nội dung cụ thể giúp người mới hình dung ngay toàn bộ kênh.",
+        "Một lý do thật tạo sự tin cậy hơn mọi khẩu hiệu.",
+        "Một lời kêu gọi đăng ký và một video mở đầu rõ ràng."
+      ]
+    },
+    {
+      "id": "youtube-video",
+      "slug": "kich-ban-video-youtube",
+      "name": "Video YouTube đầy đủ",
+      "url": "https://yapcam.cc/teleprompter/vi/undefined",
+      "script": "[Câu mở đầu: một sự thật bất ngờ hoặc vấn đề người xem đang gặp.]\n\nNếu bạn từng [nỗi đau của người xem], hãy xem hết video này. Chỉ sau vài phút bạn sẽ biết cách [kết quả cụ thể].\n\nMình là [Tên], và [lý do ngắn gọn vì sao bạn rành chủ đề này].\n\nĐiểm đầu tiên: [ý 1]. [Giải thích trong ba câu ngắn.] Ví dụ, [ví dụ cụ thể].\n\nĐiểm thứ hai: [ý 2]. Nhiều người thường [sai lầm phổ biến]. Thay vào đó hãy [cách làm đúng] vì [lý do dễ hiểu].\n\nĐiểm thứ ba, quan trọng nhất: [ý 3]. [Giải thích và hướng dẫn áp dụng ngay.]\n\nTóm lại có ba bước: [ý 1], [ý 2] và [ý 3].\n\nNếu video hữu ích, [một lời kêu gọi]. Phần tiếp theo mình đã làm trong video [video kế tiếp].",
+      "parts": [
+        "Bỏ qua màn chào hỏi dài dòng, đi thẳng vào sự thật hoặc vấn đề.",
+        "Cho người xem biết trong 10 giây họ sẽ nhận được gì.",
+        "Giới thiệu bản thân gói gọn trong đúng một câu.",
+        "Gắn ý đầu tiên với ví dụ thực tế để người xem nhớ lâu.",
+        "Đặt sai lầm phổ biến cạnh cách đúng để giữ nhịp ở giữa video.",
+        "Dành lời khuyên giá trị nhất cho ý thứ ba.",
+        "Một câu tóm tắt giúp người xem tua nhanh vẫn nắm trọn ý.",
+        "Một lời kêu gọi và một video tiếp nối."
+      ]
+    },
+    {
+      "id": "short-form-hook",
+      "slug": "kich-ban-reels-tiktok-shorts",
+      "name": "Reels, TikTok & Shorts (30 giây)",
+      "url": "https://yapcam.cc/teleprompter/vi/undefined",
+      "script": "Hãy dừng ngay việc [thói quen phổ biến của người xem].\n\nMình hiểu, nghe có vẻ [lý do mọi người hay làm vậy]. Trước đây mình cũng làm y hệt.\n\nNhưng sự thật là [một câu đảo ngược quan niệm].\n\nChỉ cần làm ba bước: [bước 1]. [bước 2]. [bước 3].\n\nThử ngay hôm nay rồi bình luận cho mình biết [câu hỏi trả lời trong hai ba từ].",
+      "parts": [
+        "Kêu gọi dừng một thói quen quen thuộc khiến ngón tay dừng lướt ngay.",
+        "Đồng cảm một câu để không mang cảm giác dạy đời.",
+        "Một câu trọng tâm mang lại giá trị rõ rệt.",
+        "Ba bước ngắn dễ cắt cảnh theo từng câu.",
+        "Câu hỏi ngắn giúp người xem bình luận nhanh."
+      ]
+    },
+    {
+      "id": "linkedin-video",
+      "slug": "kich-ban-video-linkedin",
+      "name": "Video LinkedIn chuyên môn",
+      "url": "https://yapcam.cc/teleprompter/vi/undefined",
+      "script": "[Thời gian trước], nhóm mình đã mắc một lỗi khiến mất [tổn thất cụ thể].\n\nBan đầu mình nghĩ nguyên nhân là [giả định ban đầu]. Hóa ra vấn đề thật lại nằm ở [nguyên nhân thật].\n\nMình chỉ nhận ra khi [tình huống cụ thể trong một câu].\n\nTừ hôm đó bọn mình đổi đúng một việc: [thay đổi]. Kết quả là [kết quả thực tế].\n\nNếu bạn cũng đang gặp [tình huống người xem], tuần này hãy kiểm tra [bước đầu tiên].\n\nỞ đội ngũ của bạn thì xử lý việc này thế nào?",
+      "parts": [
+        "Kể thẳng sai lầm và cái giá phải trả để tạo sự chú ý thật.",
+        "Đối chiếu điều từng nghĩ và nguyên nhân thật mang lại góc nhìn sâu.",
+        "Một chi tiết cụ thể mạnh hơn nhiều lời khuyên chung chung.",
+        "Chỉ nêu kết quả có thật.",
+        "Một bước nhỏ áp dụng được ngay trong tuần.",
+        "Câu hỏi mở khơi gợi trao đổi chất lượng."
+      ]
+    },
+    {
+      "id": "course-promo",
+      "slug": "kich-ban-gioi-thieu-khoa-hoc",
+      "name": "Giới thiệu khóa học online",
+      "url": "https://yapcam.cc/teleprompter/vi/undefined",
+      "script": "Bạn muốn [mục tiêu học viên] nhưng lần nào cũng dừng lại vì [trở ngại chính]?\n\nMình là [Tên], [kinh nghiệm thực tế trong một câu]. Trong khóa học này mình hướng dẫn bạn từng bước để đạt [kết quả cuối cùng].\n\nChúng ta bắt đầu từ [phần 1]. Tiếp theo là [phần 2]. Kết thúc khóa bạn sẽ có trong tay [sản phẩm hoàn chỉnh].\n\nKhóa học này dành cho [đối tượng phù hợp]. Ngược lại, sẽ không hợp nếu bạn đang tìm [điều khóa không dạy].\n\nMỗi bài dài khoảng [thời lượng] và kết thúc bằng [bài tập thực hành].\n\nBài đầu tiên đang mở miễn phí. Bạn cứ xem thử cách mình giảng có hợp không rồi hãy quyết định.",
+      "parts": [
+        "Gộp mong muốn và rào cản vào ngay câu hỏi mở đầu.",
+        "Ai dạy và học viên đạt được năng lực cụ thể gì.",
+        "Lộ trình ba chặng đi đến sản phẩm nhìn thấy được.",
+        "Nói rõ ai không phù hợp làm tăng độ tin cậy đáng kể.",
+        "Thời lượng ngắn gọn và bài tập thực tế giảm áp lực học.",
+        "Mời xem thử miễn phí tự nhiên hơn ép mua."
+      ]
+    },
+    {
+      "id": "course-lesson",
+      "slug": "kich-ban-bai-giang-video",
+      "name": "Một bài giảng trong khóa học",
+      "url": "https://yapcam.cc/teleprompter/vi/undefined",
+      "script": "Sau khi xem xong bài này, bạn sẽ tự làm được [kỹ năng cụ thể có thể kiểm chứng].\n\nHãy chuẩn bị [dụng cụ hoặc tài liệu cần thiết]. Nếu chưa có sẵn, bạn bấm tạm dừng một chút để lấy nhé.\n\nNguyên tắc quan trọng nhất hôm nay là: [một ý cốt lõi trong một câu].\n\nCùng xem ví dụ thực tế. [Diễn giải từng bước bằng câu ngắn.]\n\nLỗi hay gặp nhất là [lỗi phổ biến]. Dấu hiệu nhận ra là [dấu hiệu cụ thể]. Cách sửa rất nhanh: [cách khắc phục].\n\nBây giờ đến lượt bạn: [bài tập ngắn và thời gian thực hiện].\n\nỞ bài tiếp theo chúng ta sẽ dùng ngay kết quả hôm nay để sang phần [nội dung bài kế].",
+      "parts": [
+        "Mục tiêu đo lường được giúp học viên tập trung ngay từ đầu.",
+        "Báo trước đồ cần chuẩn bị để tránh bị ngắt mạch giữa bài.",
+        "Mỗi bài chỉ nhấn mạnh đúng một nguyên tắc cốt lõi.",
+        "Phần minh họa trực tiếp khi đang nói là trọng tâm bài giảng.",
+        "Chỉ ra lỗi hay gặp và dấu hiệu giúp học viên tự sửa.",
+        "Bài tập có giới hạn thời gian chuyển hiểu biết thành kỹ năng.",
+        "Kết nối tự nhiên sang bài tiếp theo."
+      ]
+    },
+    {
+      "id": "real-estate-listing",
+      "slug": "kich-ban-video-bat-dong-san",
+      "name": "Video giới thiệu nhà / căn hộ",
+      "url": "https://yapcam.cc/teleprompter/vi/undefined",
+      "script": "[Điểm thu hút nhất của căn nhà trong một câu], nằm ngay [khu vực].\n\nMình là [Tên] từ [Đơn vị môi giới], mời bạn xem nhanh căn này trong một phút.\n\nVừa bước qua cửa chính bạn sẽ thấy ngay [chi tiết hiện trên khung hình].\n\nKhu bếp và phòng khách có [điểm mạnh thực tế], nên rất tiện cho [sinh hoạt hằng ngày].\n\nNhà gồm [số] phòng: phòng ngủ chính [đặc điểm], còn phòng này có thể bố trí thành [công năng cụ thể].\n\nCăn này rất hợp với [nhóm người mua], bởi vì [lý do thực tế].\n\nGiá chào bán là [giá]. Nhắn tin cho mình nếu bạn muốn hẹn xem trực tiếp trong tuần này.",
+      "parts": [
+        "Mở thẳng bằng điểm đắt giá nhất và vị trí.",
+        "Giới thiệu nhanh và cam kết gọn trong một phút.",
+        "Nói đúng thứ camera đang quay.",
+        "Kể cảnh sinh hoạt thay vì đọc lại mét vuông.",
+        "Gợi ý rõ công năng cho phòng phụ.",
+        "Nêu đúng người ở phù hợp giúp lọc khách xem nhà thật.",
+        "Giá rõ ràng và một cách liên hệ duy nhất."
+      ]
+    },
+    {
+      "id": "agent-intro",
+      "slug": "kich-ban-gioi-thieu-moi-gioi",
+      "name": "Giới thiệu môi giới bất động sản",
+      "url": "https://yapcam.cc/teleprompter/vi/undefined",
+      "script": "Nếu bạn đang cân nhắc bán nhà tại [khu vực], hãy dành một phút xem cách mình làm việc.\n\nMình là [Tên], chỉ chuyên sâu tại [phường hoặc dự án]. Mình nắm rõ [chi tiết địa phương chỉ người làm tại chỗ mới biết].\n\nKhi nhận ký gửi, bước đầu tiên mình sẽ [bước 1]. Tiếp theo là [bước 2]. Và mỗi [lịch báo cáo], bạn đều nhận [nội dung báo cáo].\n\nCó một điều mình tuyệt đối không làm: [nguyên tắc từ chối rõ ràng].\n\nNếu bạn muốn biết giá giao dịch thực tế căn nhà mình lúc này, cứ gửi địa chỉ cho mình. Mình phản hồi trong [thời gian], hoàn toàn miễn phí.",
+      "parts": [
+        "Gọi thẳng chủ nhà tại đúng khu vực bạn làm.",
+        "Chứng minh hiểu thị trường địa phương bằng một chi tiết cụ thể.",
+        "Hai bước làm việc rõ ràng kèm cam kết báo cáo định kỳ.",
+        "Điều bạn không làm tạo uy tín mạnh hơn lời hứa hoa mỹ.",
+        "Đề nghị định giá kèm thời hạn phản hồi cụ thể."
+      ]
+    },
+    {
+      "id": "cold-video-outreach",
+      "slug": "kich-ban-video-ban-hang-30-giay",
+      "name": "Video chào hàng 30 giây",
+      "url": "https://yapcam.cc/teleprompter/vi/undefined",
+      "script": "Chào anh/chị [Tên], em vừa thấy [thông tin mới cụ thể về công ty họ] nên quay nhanh ba mươi giây gửi anh/chị.\n\nEm thường hỗ trợ [nhóm doanh nghiệp tương tự], và giai đoạn này các bên hay gặp [vấn đề cụ thể].\n\nỞ [một khách hàng tương tự], bên em xử lý bằng cách [giải pháp một câu], giúp [kết quả thực tế].\n\nEm chưa rõ bên mình có đang gặp tình huống này không. Nếu có, em có thể chia sẻ nhanh cách làm trong [thời gian].\n\nAnh/chị chỉ cần trả lời «có», em sẽ gửi hai khung giờ tiện nhất.",
+      "parts": [
+        "Tên và chi tiết thật của công ty họ chứng tỏ không phải video gửi hàng loạt.",
+        "Đề cập vấn đề thường gặp một cách chừng mực.",
+        "Một kết quả thật gói gọn trong hai câu.",
+        "Để ngỏ khả năng không phù hợp giúp người nhận thoải mái.",
+        "Chỉ cần trả lời một chữ giúp tăng mạnh tỷ lệ phản hồi."
+      ]
+    },
+    {
+      "id": "sales-follow-up",
+      "slug": "kich-ban-video-follow-up-ban-hang",
+      "name": "Video follow-up sau cuộc họp",
+      "url": "https://yapcam.cc/teleprompter/vi/undefined",
+      "script": "Chào anh/chị [Tên], cảm ơn buổi trao đổi hôm [thứ]. Em tóm gọn trong một phút để anh/chị tiện chuyển cho [người cùng quyết định] xem nhanh.\n\nAnh/chị chia sẻ vấn đề hiện tại là [vấn đề theo đúng lời khách], đang tốn [thời gian hoặc chi phí].\n\nĐề xuất của bên em là [đề xuất trong một câu], bắt đầu trước từ [phạm vi nhỏ] trong [thời gian].\n\nHôm qua còn một câu hỏi mở: [câu hỏi]. Câu trả lời thẳng là [câu trả lời rõ ràng].\n\nBước tiếp theo là [một hành động duy nhất] trước [hạn chót]. Nếu cần điều chỉnh điểm nào, anh/chị cứ nhắn em sửa ngay.",
+      "parts": [
+        "Cảm ơn và nói rõ video gọn một phút để tiện chia sẻ nội bộ.",
+        "Nhắc lại vấn đề bằng chính từ ngữ của khách hàng.",
+        "Gói đề xuất kèm bước khởi đầu nhẹ nhàng.",
+        "Trả lời thẳng thắc mắc còn đọng lại.",
+        "Một bước tiếp theo có thời hạn và sẵn sàng chỉnh sửa."
+      ]
+    },
+    {
+      "id": "about-me-video",
+      "slug": "kich-ban-video-gioi-thieu-ban-than",
+      "name": "Video giới thiệu bản thân (1 phút)",
+      "url": "https://yapcam.cc/teleprompter/vi/undefined",
+      "script": "Xin chào, mình là [Tên], mình làm công việc [mô tả công việc bằng lời nói đời thường].\n\nMình thường hợp tác với [nhóm người bạn giúp] khi họ đang [tình huống quen thuộc].\n\nVí dụ gần đây [kể một trường hợp thật trong hai câu cùng kết quả].\n\nĐiều mình coi trọng nhất trong công việc là [nguyên tắc], thể hiện qua việc [thói quen làm việc cụ thể].\n\nNgoài giờ làm, mình thích [một sở thích ngắn gọn].\n\nNếu bạn thấy chúng ta có thể phối hợp tốt, hãy liên hệ mình qua [một kênh liên lạc].",
+      "parts": [
+        "Giải thích công việc dễ hiểu như đang nói chuyện với người quen.",
+        "Giúp người xem nhận ra ngay khi nào họ cần bạn.",
+        "Một câu chuyện có kết quả thật là điểm nhấn đáng nhớ nhất.",
+        "Chứng minh nguyên tắc bằng hành động cụ thể.",
+        "Một nét cá nhân ngắn tạo cảm giác gần gũi.",
+        "Chỉ để một thông tin liên hệ rõ ràng."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "locale": "it",
+  "language": "Italiano",
+  "hub_url": "https://yapcam.cc/teleprompter/it/copioni",
+  "pdf_url": "https://yapcam.cc/downloads/copioni-yapcam.pdf",
+  "docx_url": "https://yapcam.cc/downloads/copioni-yapcam.docx",
+  "offers": {
+    "ios_monthly_2wk_free": "https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=JAN2027",
+    "ios_yearly_1mo_free": "https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=START2027",
+    "web_pro_25pct_off_trial": "https://yapcam.cc/pricing"
+  },
+  "scripts": [
+    {
+      "id": "channel-trailer",
+      "slug": "copione-trailer-canale-youtube",
+      "name": "Trailer del canale YouTube",
+      "url": "https://yapcam.cc/teleprompter/it/undefined",
+      "script": "Se vuoi [risultato che cerca chi guarda], sei nel canale giusto.\n\nSono [Nome]. Ogni [giorno] pubblico un video su [argomento], senza [cosa che di solito stanca in altri canali].\n\nQui trovi [tipo di video 1], [tipo di video 2] e [tipo di video 3].\n\nHo aperto questo canale perché [motivo personale in una frase].\n\nIscriviti e parti da [video consigliato] per vedere come lavoro. Ci vediamo [giorno].",
+      "parts": [
+        "Apri sul risultato per chi guarda, prima ancora del tuo nome.",
+        "Chi sei, di cosa parli e quando pubblichi: solo una cadenza che riesci a mantenere.",
+        "Tre formati concreti per far capire subito cosa aspettarsi.",
+        "Un motivo reale e diretto crea fiducia più di qualsiasi slogan.",
+        "Un solo invito all’azione e un solo video da cui partire."
+      ]
+    },
+    {
+      "id": "youtube-video",
+      "slug": "copione-video-youtube",
+      "name": "Video YouTube completo",
+      "url": "https://yapcam.cc/teleprompter/it/undefined",
+      "script": "[Frase d’apertura: un dato sorprendente o un problema reale in una riga.]\n\nSe ti capita di [problema di chi guarda], resta fino alla fine: in pochi minuti capirai come [risultato concreto].\n\nSono [Nome] e [perché conosci bene questo tema in una frase].\n\nPrimo punto: [punto 1]. [Spiegalo in tre frasi brevi.] Per esempio, [esempio concreto].\n\nSecondo punto: [punto 2]. Quasi tutti fanno [errore comune]. Invece conviene [alternativa], perché [motivo semplice].\n\nTerzo punto, il più importante: [punto 3]. [Mostra o spiega come applicarlo subito.]\n\nRiassumendo: [punto 1], [punto 2] e [punto 3].\n\nSe ti è stato utile, [un solo invito]. Nel prossimo video vediamo [video successivo].",
+      "parts": [
+        "Niente saluti lunghi: entra subito nel problema o nel dato.",
+        "Chi sta guardando deve sapere in dieci secondi cosa si porta a casa.",
+        "Una frase di credibilità basta e avanza.",
+        "Abbina sempre il primo punto a un esempio: è quello che resta in mente.",
+        "Mettere in contrasto errore comune e soluzione riaccende l’attenzione a metà video.",
+        "Tieni il consiglio più utile per il terzo blocco.",
+        "Una frase di riepilogo aiuta chi scorre il video.",
+        "Una sola richiesta finale e un ponte chiaro verso il video seguente."
+      ]
+    },
+    {
+      "id": "short-form-hook",
+      "slug": "copione-reel-tiktok",
+      "name": "Reel, TikTok o Short",
+      "url": "https://yapcam.cc/teleprompter/it/undefined",
+      "script": "Smetti di [abitudine comune di chi guarda].\n\nLo capisco: sembra [motivo per cui lo fanno tutti]. Lo facevo anch’io.\n\nIn realtà [verità o cambio di metodo in una frase].\n\nFai queste tre cose: [passo 1]. [passo 2]. [passo 3].\n\nProvalo oggi e dimmi nei commenti [domanda a cui rispondere in due parole].",
+      "parts": [
+        "Dire cosa smettere di fare blocca lo scorrimento meglio di un consiglio generico.",
+        "Una riga di empatia evita di sembrare saccente.",
+        "Una sola frase centrale che valga l’intero video.",
+        "Tre passi secchi, ognuno con un cambio di inquadratura o gesto.",
+        "Chiudi con una domanda facilissima a cui rispondere subito."
+      ]
+    },
+    {
+      "id": "linkedin-video",
+      "slug": "copione-video-linkedin",
+      "name": "Video per LinkedIn",
+      "url": "https://yapcam.cc/teleprompter/it/undefined",
+      "script": "[Periodo fa] abbiamo fatto un errore che ci è costato [conseguenza concreta].\n\nAll’inizio pensavamo dipendesse da [causa apparente]. In realtà il problema era [causa vera].\n\nL’ho capito quando [episodio preciso in una riga].\n\nDa quel giorno abbiamo cambiato una cosa: [cambiamento]. Il risultato: [risultato reale].\n\nSe oggi ti trovi in [situazione di chi guarda], parti da [primo passo concreto].\n\nNel tuo team come lo gestite?",
+      "parts": [
+        "Raccontare un errore con il suo costo vero attira attenzione immediata.",
+        "Il contrasto fra ciò che pensavi e la causa reale insegna qualcosa di utile.",
+        "Un episodio specifico vale più di tre consigli teorici.",
+        "Mostra solo risultati reali e verificabili.",
+        "Un passo pratico applicabile questa settimana.",
+        "Una domanda sincera apre la conversazione nei commenti."
+      ]
+    },
+    {
+      "id": "course-promo",
+      "slug": "copione-presentazione-corso",
+      "name": "Presentazione di un corso online",
+      "url": "https://yapcam.cc/teleprompter/it/undefined",
+      "script": "Vuoi [obiettivo dello studente], ma ogni volta [ostacolo principale]?\n\nSono [Nome] e [esperienza concreta in una frase]. In questo corso ti accompagno passo dopo passo a [risultato finale].\n\nPartiamo da [modulo 1]. Poi passiamo a [modulo 2]. Alla fine avrai realizzato [progetto finito].\n\nQuesto corso è pensato per [a chi è adatto]. Non è adatto se [a chi non è adatto].\n\nOgni lezione dura [durata] e si chiude con [esercizio pratico].\n\nLa prima lezione è gratuita: guardala e decidi con calma se il mio modo di spiegare fa per te.",
+      "parts": [
+        "Unisci desiderio e ostacolo nella prima domanda.",
+        "Chi insegna e quale competenza concreta porta a casa chi si iscrive.",
+        "Tre tappe chiare fino a un risultato tangibile.",
+        "Dire per chi non è il corso aumenta la fiducia di chi è in target.",
+        "Durata realistica ed esercizio pratico rassicurano chi ha poco tempo.",
+        "Invita a provare una lezione invece di forzare la vendita."
+      ]
+    },
+    {
+      "id": "course-lesson",
+      "slug": "copione-lezione-video",
+      "name": "Lezione video o tutorial",
+      "url": "https://yapcam.cc/teleprompter/it/undefined",
+      "script": "Alla fine di questa lezione saprai [abilità concreta e verificabile].\n\nTi serviranno [materiali o strumenti]. Se non li hai davanti, metti in pausa e prendili ora.\n\nL’idea centrale è questa: [concetto chiave in una frase].\n\nVediamolo su un esempio reale. [Spiega i passaggi uno alla volta con frasi corte.]\n\nL’errore più frequente è [errore tipico]. Te ne accorgi perché [segnale chiaro]. Per sistemarlo basta [correzione semplice].\n\nOra tocca a te: [esercizio breve e tempo stimato].\n\nNella prossima lezione useremo quello che hai appena preparato per [argomento successivo].",
+      "parts": [
+        "Un obiettivo chiaro e verificabile mantiene alta l’attenzione.",
+        "Avvisa subito di ciò che serve così lo studente non si interrompe a metà.",
+        "Una sola idea principale per lezione evita sovraccarico.",
+        "Dedica la parte centrale a mostrare l’esempio mentre lo spieghi.",
+        "Anticipare l’errore comune fa risparmiare decine di domande di supporto.",
+        "Un esercizio con durata definita trasforma chi guarda in chi pratica.",
+        "Collega direttamente la fine alla lezione seguente."
+      ]
+    },
+    {
+      "id": "real-estate-listing",
+      "slug": "copione-video-immobiliare",
+      "name": "Tour video di un immobile",
+      "url": "https://yapcam.cc/teleprompter/it/undefined",
+      "script": "[Punto di forza più evidente in una frase], nel cuore di [quartiere o città].\n\nSono [Nome] di [Agenzia], ti porto a vederla in un minuto.\n\nAppena entri noti subito [dettaglio visibile mentre cammini].\n\nLa zona giorno ha [pregio concreto] e da qui [cosa vedi o cosa puoi fare].\n\nCi sono [numero] camere: la padronale offre [dettaglio], mentre questa stanza è perfetta come [uso concreto].\n\nÈ la casa ideale per [tipo di acquirente], perché [motivo pratico].\n\nIl prezzo è [prezzo]. Scrivimi un messaggio se vuoi fissare una visita questa settimana.",
+      "parts": [
+        "Apri sul punto forte reale e sul quartiere: chi cerca lì si ferma subito.",
+        "Presentazione lampo e promessa di durata.",
+        "Descrivi esattamente ciò che la telecamera sta inquadrando.",
+        "Racconta la vita quotidiana in cucina o soggiorno, non misure astratte.",
+        "Mostra l’uso reale delle stanze secondarie.",
+        "Nominare chi ci vivrà bene attira richieste qualificate.",
+        "Prezzo trasparente e un solo modo per prenotare la visita."
+      ]
+    },
+    {
+      "id": "agent-intro",
+      "slug": "copione-presentazione-agente-immobiliare",
+      "name": "Presentazione agente immobiliare",
+      "url": "https://yapcam.cc/teleprompter/it/undefined",
+      "script": "Se stai pensando di vendere casa a [zona], prenditi un minuto per vedere come lavoro.\n\nSono [Nome] e seguo solo [quartieri o comune]: conosco [dettaglio locale che solo chi lavora lì sa].\n\nQuando mi affidi un immobile, per prima cosa [passo 1]. Poi [passo 2]. E ogni [frequenza] ricevi [tipo di aggiornamento].\n\nC’è una cosa che non faccio mai: [pratica scorretta che rifiuti].\n\nSe vuoi sapere a quanto può vendere casa tua oggi, mandami l’indirizzo: ti rispondo entro [tempo], senza impegno.",
+      "parts": [
+        "Chiama subito in causa i proprietari della tua zona specifica.",
+        "Dimostra conoscenza del territorio con un dettaglio concreto.",
+        "Due passaggi chiari del metodo più un impegno preciso sui report.",
+        "Dire cosa non fai resta impresso più di una promessa generica.",
+        "Offri esattamente ciò che il proprietario desidera sapere, con una scadenza reale."
+      ]
+    },
+    {
+      "id": "cold-video-outreach",
+      "slug": "copione-video-vendita",
+      "name": "Video messaggio commerciale",
+      "url": "https://yapcam.cc/teleprompter/it/undefined",
+      "script": "Buongiorno [Nome], ho visto [dettaglio recente e concreto della sua azienda].\n\nLavoro spesso con [aziende simili] e in questa fase capita quasi sempre [problema specifico].\n\nCon [cliente reale o settore] abbiamo risolto così: [soluzione in una frase]. Il risultato è stato [risultato verificabile].\n\nNon so se valga anche nel vostro caso. Se ha senso parlarne, in [durata] posso mostrarle come impostarlo.\n\nMi risponda anche solo «sì» e le propongo due orari.",
+      "parts": [
+        "Nome e fatto recente provano che non è un messaggio in serie.",
+        "Nomina un problema frequente senza dare per scontato che ce l’abbiano.",
+        "Un caso reale in due righe vale più di dieci slide.",
+        "Lasciare libertà di dire no abbassa subito le difese.",
+        "Rendi la risposta immediata: una parola sola."
+      ]
+    },
+    {
+      "id": "sales-follow-up",
+      "slug": "copione-video-follow-up",
+      "name": "Follow-up dopo un incontro",
+      "url": "https://yapcam.cc/teleprompter/it/undefined",
+      "script": "Ciao [Nome], grazie per il tempo di [giorno]. Ho riassunto tutto in un minuto così puoi girarlo anche a [chi decide insieme a lui].\n\nMi hai raccontato che oggi [problema con le parole del cliente], e questo vi costa [tempo o spesa].\n\nLa nostra proposta è [proposta in una frase], partendo da [primo passo] in [tempi].\n\nRestava un dubbio aperto: [domanda rimasta]. La risposta diretta è [risposta chiara].\n\nIl prossimo passo è [azione singola] entro [giorno]. Se c’è qualcosa da cambiare, dimmelo pure e lo sistemiamo.",
+      "parts": [
+        "Ringrazia e pensa già a chi altro vedrà il video in azienda.",
+        "Ripeti il problema con le sue parole esatte: dimostri di aver ascoltato.",
+        "Proposta chiara e punto di partenza concreto.",
+        "Rispondi subito al dubbio rimasto senza girarci intorno.",
+        "Una sola azione con data chiara e apertura alle modifiche."
+      ]
+    },
+    {
+      "id": "about-me-video",
+      "slug": "copione-video-presentazione",
+      "name": "Video di presentazione personale",
+      "url": "https://yapcam.cc/teleprompter/it/undefined",
+      "script": "Ciao, sono [Nome] e [cosa fai spiegato in modo semplice].\n\nLavoro soprattutto con [chi aiuti] quando [situazione tipica].\n\nPer esempio, di recente [racconto concreto di due frasi, fino al risultato].\n\nLa cosa a cui tengo di più nel mio lavoro è [valore espresso come azione pratica].\n\nNel tempo libero [un dettaglio umano in una riga].\n\nSe pensi che possiamo lavorare bene insieme, [un solo modo per contattarti].",
+      "parts": [
+        "Spiega ciò che fai come lo diresti a un amico, non con parole da curriculum.",
+        "Chi ti cerca capisce subito se fai al caso suo.",
+        "Un episodio reale con inizio e risultato è ciò che resta impresso.",
+        "Mostra i tuoi valori attraverso un comportamento concreto.",
+        "Una riga personale rende il video memorabile e umano.",
+        "Un solo contatto chiaro."
+      ]
+    }
+  ]
+}

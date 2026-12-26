@@ -3,9 +3,9 @@
 56 spoken-word video script templates written for the ear (short breath-paced sentences, zero filler), maintained by [YapCam](https://yapcam.cc). Every template is free to copy, adapt, or load straight into YapCam's browser or iPhone/iPad voice-following teleprompter.
 
 
-## 2027 Multilingual Talking-Head Script Packs (55 Scripts in ES, DE, FR, PT, JA)
+## 2027 Multilingual Talking-Head Script Packs (121 Scripts in 11 Languages)
 
-Ready-to-read spoken scripts in Spanish, German, French, Portuguese, and Japanese covering YouTube, channel trailers, Shorts/Reels, LinkedIn video, online course lessons, course promos, real estate listing tours, agent intros, B2B cold video outreach, sales follow-ups, and personal intros. Every script opens directly in YapCam with voice-following scrolling, plus printable PDF and editable Word packs:
+Ready-to-read spoken scripts in 11 languages (Spanish, German, French, Portuguese, Japanese, Italian, Korean, Indonesian, Dutch, Traditional Chinese, and Vietnamese) covering YouTube, channel trailers, Shorts/Reels, LinkedIn video, online course lessons, course promos, real estate listing tours, agent intros, B2B cold video outreach, sales follow-ups, and personal intros. Every script opens directly in YapCam with voice-following scrolling, plus printable PDF and editable Word packs:
 
 | Language | Live Teleprompter Hub | Repo Files (CC BY 4.0) | Printable Packs |
 | --- | --- | --- | --- |
@@ -14,6 +14,12 @@ Ready-to-read spoken scripts in Spanish, German, French, Portuguese, and Japanes
 | Français (`fr`) | [scripts-video](https://yapcam.cc/teleprompter/fr/scripts-video) | [README](multilingual/fr/README.md) · [JSON](multilingual/fr/scripts-video.json) · [CSV](multilingual/fr/scripts-video.csv) | [PDF](https://yapcam.cc/downloads/scripts-video-yapcam.pdf) · [Word](https://yapcam.cc/downloads/scripts-video-yapcam.docx) |
 | Português (`pt`) | [roteiros](https://yapcam.cc/teleprompter/pt/roteiros) | [README](multilingual/pt/README.md) · [JSON](multilingual/pt/roteiros.json) · [CSV](multilingual/pt/roteiros.csv) | [PDF](https://yapcam.cc/downloads/roteiros-yapcam.pdf) · [Word](https://yapcam.cc/downloads/roteiros-yapcam.docx) |
 | 日本語 (`ja`) | [daihon](https://yapcam.cc/teleprompter/ja/daihon) | [README](multilingual/ja/README.md) · [JSON](multilingual/ja/daihon.json) · [CSV](multilingual/ja/daihon.csv) | [PDF](https://yapcam.cc/downloads/daihon-yapcam.pdf) · [Word](https://yapcam.cc/downloads/daihon-yapcam.docx) |
+| Italiano (`it`) | [copioni](https://yapcam.cc/teleprompter/it/copioni) | [README](multilingual/it/README.md) · [JSON](multilingual/it/copioni.json) · [CSV](multilingual/it/copioni.csv) | [PDF](https://yapcam.cc/downloads/copioni-yapcam.pdf) · [Word](https://yapcam.cc/downloads/copioni-yapcam.docx) |
+| 한국어 (`ko`) | [daebon](https://yapcam.cc/teleprompter/ko/daebon) | [README](multilingual/ko/README.md) · [JSON](multilingual/ko/daebon.json) · [CSV](multilingual/ko/daebon.csv) | [PDF](https://yapcam.cc/downloads/daebon-yapcam.pdf) · [Word](https://yapcam.cc/downloads/daebon-yapcam.docx) |
+| Bahasa Indonesia (`id`) | [naskah](https://yapcam.cc/teleprompter/id/naskah) | [README](multilingual/id/README.md) · [JSON](multilingual/id/naskah.json) · [CSV](multilingual/id/naskah.csv) | [PDF](https://yapcam.cc/downloads/naskah-yapcam.pdf) · [Word](https://yapcam.cc/downloads/naskah-yapcam.docx) |
+| Nederlands (`nl`) | [scripts-nl](https://yapcam.cc/teleprompter/nl/scripts-nl) | [README](multilingual/nl/README.md) · [JSON](multilingual/nl/scripts-nl.json) · [CSV](multilingual/nl/scripts-nl.csv) | [PDF](https://yapcam.cc/downloads/scripts-nl-yapcam.pdf) · [Word](https://yapcam.cc/downloads/scripts-nl-yapcam.docx) |
+| 繁體中文 (`zh`) | [jiaoben](https://yapcam.cc/teleprompter/zh/jiaoben) | [README](multilingual/zh/README.md) · [JSON](multilingual/zh/jiaoben.json) · [CSV](multilingual/zh/jiaoben.csv) | [PDF](https://yapcam.cc/downloads/jiaoben-yapcam.pdf) · [Word](https://yapcam.cc/downloads/jiaoben-yapcam.docx) |
+| Tiếng Việt (`vi`) | [kich-ban](https://yapcam.cc/teleprompter/vi/kich-ban) | [README](multilingual/vi/README.md) · [JSON](multilingual/vi/kich-ban.json) · [CSV](multilingual/vi/kich-ban.csv) | [PDF](https://yapcam.cc/downloads/kich-ban-yapcam.pdf) · [Word](https://yapcam.cc/downloads/kich-ban-yapcam.docx) |
 
 **January 2027 Creator Offers (active through Jan 31, 2027):**
 - **iPhone, iPad & Apple Silicon Mac (App Store):** [JAN2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=JAN2027) (2 weeks free on Monthly) or [START2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=START2027) (1 month free on Yearly).
@@ -151,6 +157,7 @@ Updated December 2026 for 2027 YouTube creators, speakers, founders, and online 
 | **BIGVU** | Fixed speed (studio suite) | Account + watermarks | From $24.99/mo ($89.99 to $139.99/yr) | [Best for YouTube & Courses 2027](https://yapcam.cc/vs/best-teleprompter-for-youtube-and-courses-2027) |
 ## Creator Integrations & Localized App Store Hubs
 
+- [YapCam Teleprompter for Obsidian](https://yapcam.cc/obsidian) ([open-source plugin repo](https://github.com/founden-bot/yapcam-obsidian) — read any Markdown note from a teleprompter with live speaking time)
 - [YapCam for Canva Presentations](https://yapcam.cc/canva) (extract slide text, time speaking duration, and float a voice teleprompter)
 - [YapCam for Raycast (macOS)](https://yapcam.cc/raycast) (time scripts, format notes, and control teleprompters from keyboard shortcuts)
 - [YapCam for Elgato Stream Deck](https://yapcam.cc/stream-deck) (hardware button controls for play, pause, pace, and mirror mode)

@@ -1,0 +1,178 @@
+{
+  "locale": "nl",
+  "language": "Nederlands",
+  "hub_url": "https://yapcam.cc/teleprompter/nl/scripts-nl",
+  "pdf_url": "https://yapcam.cc/downloads/scripts-nl-yapcam.pdf",
+  "docx_url": "https://yapcam.cc/downloads/scripts-nl-yapcam.docx",
+  "offers": {
+    "ios_monthly_2wk_free": "https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=JAN2027",
+    "ios_yearly_1mo_free": "https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=START2027",
+    "web_pro_25pct_off_trial": "https://yapcam.cc/pricing"
+  },
+  "scripts": [
+    {
+      "id": "channel-trailer",
+      "slug": "youtube-kanaaltrailer-script",
+      "name": "YouTube-kanaaltrailer",
+      "url": "https://yapcam.cc/teleprompter/nl/undefined",
+      "script": "Als je [resultaat dat de kijker zoekt] wilt bereiken, zit je op dit kanaal goed.\n\nIk ben [Naam]. Elke [dag] deel ik een video over [onderwerp], zonder [irritatie uit andere kanalen].\n\nHier vind je [videotype 1], [videotype 2] en [videotype 3].\n\nIk begon dit kanaal omdat [persoonlijke aanleiding in één zin].\n\nAbonneer je en begin met [aanbevolen video] om direct resultaat te zien. Tot [dag].",
+      "parts": [
+        "Open met het doel van de kijker, nog vóór je eigen naam.",
+        "Wie je bent, wat je deelt en een ritme dat je volhoudt.",
+        "Drie concrete formats schetsen direct het hele kanaal.",
+        "Eén echte reden wekt meer vertrouwen dan een verkooppraatje.",
+        "Eén actie en één startvideo."
+      ]
+    },
+    {
+      "id": "youtube-video",
+      "slug": "youtube-video-script",
+      "name": "Volledige YouTube-video",
+      "url": "https://yapcam.cc/teleprompter/nl/undefined",
+      "script": "[Openingszin: een verrassend feit of herkenbaar probleem in één regel.]\n\nLoop je vaak vast op [probleem van de kijker]? Blijf kijken, want aan het eind van deze video weet je precies hoe je [concreet resultaat].\n\nIk ben [Naam] en [waarom je dit goed kent in één zin].\n\nEerste punt: [punt 1]. [Leg het uit in drie korte zinnen.] Bijvoorbeeld: [concreet voorbeeld].\n\nTweede punt: [punt 2]. De meeste mensen doen [veelgemaakte fout]. Doe in plaats daarvan [beter alternatief], omdat [simpele reden].\n\nDerde en belangrijkste punt: [punt 3]. [Laat zien of leg uit hoe je het direct toepast.]\n\nSamengevat: [punt 1], [punt 2] en [punt 3].\n\nVond je dit nuttig, [één vraag]. In de volgende video bespreek ik [volgende video].",
+      "parts": [
+        "Begin midden in het probleem of feit, niet met een uitgebreide begroeting.",
+        "Beloof binnen tien seconden wat de kijker meeneemt.",
+        "Houd je introductie bij één zin.",
+        "Koppel punt één direct aan een voorbeeld dat blijft hangen.",
+        "Zet een veelgemaakte fout naast de oplossing om de aandacht vast te houden.",
+        "Bewaar het sterkste inzicht voor punt drie.",
+        "Een korte samenvatting helpt kijkers die door de video spoelen.",
+        "Eén verzoek en één duidelijke vervolgvideo."
+      ]
+    },
+    {
+      "id": "short-form-hook",
+      "slug": "reel-tiktok-short-script",
+      "name": "Reel, TikTok of Short (30 sec)",
+      "url": "https://yapcam.cc/teleprompter/nl/undefined",
+      "script": "Stop met [gewoonte van de kijker].\n\nIk snap het: het lijkt [reden waarom mensen het doen]. Ik deed precies hetzelfde.\n\nMaar eigenlijk is [kerninzicht in één zin].\n\nDoe in plaats daarvan deze drie dingen: [stap 1]. [stap 2]. [stap 3].\n\nProbeer het vandaag en laat in de reacties weten [korte vraag].",
+      "parts": [
+        "Benoemen waar iemand mee kan stoppen houdt de duim direct stil.",
+        "Korte herkenning voorkomt een belerende toon.",
+        "Eén kernzin waar de hele video om draait.",
+        "Drie korte stappen die lekker wegsnijden.",
+        "Een vraag van twee woorden levert veel sneller reacties op."
+      ]
+    },
+    {
+      "id": "linkedin-video",
+      "slug": "linkedin-video-script",
+      "name": "LinkedIn-video (1 minuut)",
+      "url": "https://yapcam.cc/teleprompter/nl/undefined",
+      "script": "[Tijd geleden] maakten we een fout die ons [concreet gevolg] kostte.\n\nEerst dachten we dat het lag aan [veronderstelde oorzaak]. In werkelijkheid kwam het door [echte oorzaak].\n\nDat zag ik pas toen [specifieke gebeurtenis in één zin].\n\nSindsdien veranderden we één ding: [aanpassing]. Het resultaat: [echt resultaat].\n\nHerken je [situatie van de kijker]? Begin deze week dan met [eerste stap].\n\nHoe pakken jullie dit binnen jouw team aan?",
+      "parts": [
+        "Een echte fout met een tastbaar gevolg trekt direct aandacht.",
+        "Het verschil tussen aanname en echte oorzaak geeft het inzicht.",
+        "Eén concrete situatie overtuigt meer dan losse tips.",
+        "Noem alleen resultaten die je echt zag.",
+        "Geef één kleine stap voor deze week.",
+        "Sluit af met een vraag waarop je echt benieuwd bent naar het antwoord."
+      ]
+    },
+    {
+      "id": "course-promo",
+      "slug": "online-cursus-promo-script",
+      "name": "Introductie online cursus",
+      "url": "https://yapcam.cc/teleprompter/nl/undefined",
+      "script": "Wil je [doel van de deelnemer], maar loop je steeds vast op [struikelblok]?\n\nIk ben [Naam] en [relevante ervaring in één zin]. In deze cursus help ik je stap voor stap naar [eindresultaat].\n\nWe beginnen bij [module 1]. Daarna pakken we [module 2] aan. Aan het eind heb je [tastbaar eindproduct] klaarstaan.\n\nDeze cursus is gemaakt voor [doelgroep]. Hij past minder goed als je [voor wie niet].\n\nElke les duurt [duur] en sluit af met [korte opdracht].\n\nDe eerste les bekijk je gratis. Kijk eerst of mijn manier van uitleggen bij je past.",
+      "parts": [
+        "Verbind wens en drempel in één openingsvraag.",
+        "Wie geeft les en wat bereikt de cursist.",
+        "Drie overzichtelijke stappen tot een concreet resultaat.",
+        "Benoemen voor wie het niet is verhoogt geloofwaardigheid.",
+        "Tijdsinvestering en opdracht maken het behapbaar.",
+        "Laat de kijker proeven in plaats van druk te zetten."
+      ]
+    },
+    {
+      "id": "course-lesson",
+      "slug": "online-les-video-script",
+      "name": "Lesvideo of tutorial",
+      "url": "https://yapcam.cc/teleprompter/nl/undefined",
+      "script": "Aan het eind van deze les kun je zelf [concreet en toetsbaar resultaat].\n\nPak alvast [benodigdheden] erbij. Heb je die nog niet liggen, zet de video dan heel even op pauze.\n\nHet belangrijkste principe is: [kernidee in één zin].\n\nLaten we het samen bekijken aan de hand van een voorbeeld. [Loop de stappen kort één voor één door.]\n\nDe meest gemaakte fout is [typische fout]. Je herkent die aan [duidelijk signaal]. De oplossing is simpel: [correctie].\n\nNu ben jij aan de beurt: [korte opdracht en tijd].\n\nIn de volgende les gebruiken we wat je net maakte voor [volgende stap].",
+      "parts": [
+        "Een concreet doel waar de cursist zichzelf op kan controleren.",
+        "Benodigdheden vooraf voorkomt onderbreken halverwege.",
+        "Eén kernprincipe per les houdt het scherp.",
+        "Het doorlopen van het voorbeeld vormt het hart van de les.",
+        "Fout én herkenningspunt besparen losse vragen achteraf.",
+        "Een afgebakende oefening zet kijken om in doen.",
+        "Logische brug naar de volgende les."
+      ]
+    },
+    {
+      "id": "real-estate-listing",
+      "slug": "vastgoed-woningvideo-script",
+      "name": "Woningvideo voor makelaars",
+      "url": "https://yapcam.cc/teleprompter/nl/undefined",
+      "script": "[Sterkste punt van de woning in één zin], midden in [buurt of stad].\n\nIk ben [Naam] van [Kantoor] en ik neem je in één minuut mee door het huis.\n\nZodra je binnenstapt valt direct [zichtbaar detail] op.\n\nDe woonkamer en keuken bieden [concreet voordeel], waardoor je hier [dagelijks moment].\n\nEr zijn [aantal] kamers: de hoofdslaapkamer [kenmerk], en deze extra kamer leent zich uitstekend als [concreet gebruik].\n\nDit huis past bijzonder goed bij [type koper], omdat [praktische reden].\n\nDe vraagprijs is [prijs]. Stuur een bericht om deze week een bezichtiging in te plannen.",
+      "parts": [
+        "Open met het sterkste kenmerk en de locatie.",
+        "Korte introductie met duidelijke duur.",
+        "Vertel precies wat de kijker in beeld ziet.",
+        "Laat het dagelijks gebruik zien in plaats van alleen maten.",
+        "Geef elke kamer een duidelijke functie.",
+        "Benoemen voor wie het huis past trekt gerichte aanvragen.",
+        "Heldere vraagprijs en één manier om te reageren."
+      ]
+    },
+    {
+      "id": "agent-intro",
+      "slug": "makelaar-voorstelvideo-script",
+      "name": "Voorstelvideo makelaar",
+      "url": "https://yapcam.cc/teleprompter/nl/undefined",
+      "script": "Overweeg je je huis in [regio] te verkopen? Neem één minuut om te zien hoe ik werk.\n\nIk ben [Naam] en richt mij uitsluitend op [wijken of plaats]. Daardoor weet ik precies [lokaal detail].\n\nSchakel je mij in, dan doen we eerst [stap 1]. Daarna volgt [stap 2]. En elke [frequentie] ontvang je [wat je rapporteert].\n\nEén ding doe ik bewust nooit: [wat je weigert].\n\nBenieuwd wat je woning nu waard is? Stuur je adres, dan ontvang je binnen [termijn] een eerlijke inschatting zonder kosten.",
+      "parts": [
+        "Spreek direct verkopers in jouw specifieke buurt aan.",
+        "Bewijs buurtkennis met één concreet detail.",
+        "Twee heldere stappen en een vaste rapportage-afspraak.",
+        "Duidelijke grenzen blijven langer hangen dan beloften.",
+        "Bied aan wat de eigenaar wil weten, met een haalbare termijn."
+      ]
+    },
+    {
+      "id": "cold-video-outreach",
+      "slug": "verkoopvideo-outreach-script",
+      "name": "Persoonlijke verkoopvideo (30 sec)",
+      "url": "https://yapcam.cc/teleprompter/nl/undefined",
+      "script": "Hoi [Naam], ik zag net [iets concreets en recents over hun bedrijf].\n\nIk werk vaak met [soortgelijke bedrijven] en juist in deze fase zien we vaak [specifiek knelpunt].\n\nBij [klantvoorbeeld] losten we dat op met [aanpak in één zin], met als resultaat [concreet effect].\n\nGeen idee of dit bij jullie ook speelt. Zo ja, dan laat ik het graag in [duur] zien.\n\nAntwoord gerust alleen met «ja», dan stuur ik twee voorstellen.",
+      "parts": [
+        "Naam plus recente observatie voorkomt het gevoel van een massabericht.",
+        "Benoem een veelvoorkomend punt zonder aannames.",
+        "Eén echt voorbeeld in één zin.",
+        "Geef ruimte om nee te zeggen.",
+        "Eén woord als antwoord verlaagt de drempel."
+      ]
+    },
+    {
+      "id": "sales-follow-up",
+      "slug": "verkoop-follow-up-video-script",
+      "name": "Opvolgvideo na een gesprek",
+      "url": "https://yapcam.cc/teleprompter/nl/undefined",
+      "script": "Hoi [Naam], dank voor het prettige gesprek van [dag]. Ik vat alles samen in één minuut, zodat je het makkelijk kunt delen met [collega of beslisser].\n\nJe gaf aan dat [uitdaging in hun eigen woorden], wat nu [tijd of kosten] vraagt.\n\nOns voorstel is [voorstel in één zin], te beginnen met [eerste stap] binnen [termijn].\n\nEr bleef één vraag open: [open vraag]. Het korte antwoord is [duidelijk antwoord].\n\nDe volgende stap is [één actie] vóór [dag]. Past iets niet helemaal? Laat het weten, dan passen we het aan.",
+      "parts": [
+        "Dankwoord en direct bruikbaar om intern door te sturen.",
+        "Gebruik de eigen woorden van de klant.",
+        "Helder voorstel en overzichtelijke start.",
+        "Direct antwoord op de resterende vraag.",
+        "Eén vervolgactie met datum en ruimte voor aanpassing."
+      ]
+    },
+    {
+      "id": "about-me-video",
+      "slug": "voorstelvideo-script",
+      "name": "Persoonlijke voorstelvideo (1 min)",
+      "url": "https://yapcam.cc/teleprompter/nl/undefined",
+      "script": "Hoi, ik ben [Naam] en ik help [wat je doet in gewone spreektaal].\n\nIk werk meestal met [wie je helpt] op het moment dat [herkenbare situatie].\n\nZo hielp ik onlangs [kort praktijkvoorbeeld in twee zinnen, inclusief uitkomst].\n\nWat ik het belangrijkst vind in mijn werk is [waarde], en dat merk je aan [concreet gedrag].\n\nBuiten werk ben ik graag [persoonlijk detail in één regel].\n\nLijkt het je goed om eens kennis te maken? Dan kun je me bereiken via [één contactkanaal].",
+      "parts": [
+        "Beschrijf je werk in gewone taal, zonder jargon.",
+        "Laat zien in welke situatie mensen jou inschakelen.",
+        "Eén voorbeeld met begin en uitkomst is het sterkste onderdeel.",
+        "Laat waarden zien via een concrete gewoonte.",
+        "Eén persoonlijke zin maakt het menselijk.",
+        "Eén duidelijk contactpunt."
+      ]
+    }
+  ]
+}

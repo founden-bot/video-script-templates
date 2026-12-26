@@ -1,0 +1,178 @@
+{
+  "locale": "id",
+  "language": "Bahasa Indonesia",
+  "hub_url": "https://yapcam.cc/teleprompter/id/naskah",
+  "pdf_url": "https://yapcam.cc/downloads/naskah-yapcam.pdf",
+  "docx_url": "https://yapcam.cc/downloads/naskah-yapcam.docx",
+  "offers": {
+    "ios_monthly_2wk_free": "https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=JAN2027",
+    "ios_yearly_1mo_free": "https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=START2027",
+    "web_pro_25pct_off_trial": "https://yapcam.cc/pricing"
+  },
+  "scripts": [
+    {
+      "id": "channel-trailer",
+      "slug": "naskah-trailer-channel-youtube",
+      "name": "Trailer channel YouTube",
+      "url": "https://yapcam.cc/teleprompter/id/undefined",
+      "script": "Kalau Anda ingin [hasil yang dicari penonton], channel ini dibuat untuk Anda.\n\nSaya [Nama]. Setiap hari [hari], saya membahas [topik] tanpa [hal membosankan di channel lain].\n\nDi sini Anda akan menemukan [jenis video 1], [jenis video 2], dan [jenis video 3].\n\nSaya memulai channel ini karena [alasan pribadi dalam satu kalimat].\n\nKalau terasa cocok, klik subscribe dan mulai tonton dari [video rekomendasi]. Sampai jumpa hari [hari].",
+      "parts": [
+        "Mulai dari tujuan penonton sebelum menyebut nama Anda.",
+        "Siapa Anda, topik utama, dan jadwal yang realistis untuk dijaga.",
+        "Tiga format konten konkret agar penonton langsung terbayang isi channel.",
+        "Alasan jujur dalam satu kalimat lebih kuat daripada slogan.",
+        "Satu ajakan subscribe dan satu video awal yang jelas."
+      ]
+    },
+    {
+      "id": "youtube-video",
+      "slug": "naskah-video-youtube",
+      "name": "Video YouTube lengkap",
+      "url": "https://yapcam.cc/teleprompter/id/undefined",
+      "script": "[Kalimat pembuka: fakta mengejutkan atau masalah nyata penonton dalam satu baris.]\n\nKalau Anda sering mengalami [masalah penonton], tonton sampai selesai. Di akhir video ini Anda akan tahu cara [hasil konkret].\n\nSaya [Nama], dan [alasan singkat mengapa Anda paham topik ini].\n\nPertama, [poin 1]. [Jelaskan dalam tiga kalimat pendek.] Contohnya, [contoh nyata].\n\nKedua, [poin 2]. Banyak orang melakukan [kesalahan umum]. Sebaiknya lakukan [alternatif] karena [alasan sederhana].\n\nKetiga, bagian terpenting: [poin 3]. [Jelaskan langkah langsung yang bisa dipraktikkan.]\n\nJadi intinya ada tiga: [poin 1], [poin 2], dan [poin 3].\n\nKalau bermanfaat, [satu ajakan]. Lanjutannya sudah saya bahas di [video berikutnya].",
+      "parts": [
+        "Langsung masuk ke masalah atau fakta tanpa basa-basi panjang.",
+        "Berikan janji hasil yang jelas dalam 10 detik pertama.",
+        "Perkenalan diri cukup satu kalimat.",
+        "Pasangkan poin pertama dengan contoh agar langsung menempel.",
+        "Bandingkan kesalahan umum dengan cara yang benar untuk menjaga retensi di tengah video.",
+        "Simpan langkah paling berdampak di poin ketiga.",
+        "Rangkuman satu kalimat membantu penonton yang melompat-lompat.",
+        "Satu ajakan dan satu video lanjutan."
+      ]
+    },
+    {
+      "id": "short-form-hook",
+      "slug": "naskah-reels-tiktok-shorts",
+      "name": "Reels, TikTok & Shorts (30 detik)",
+      "url": "https://yapcam.cc/teleprompter/id/undefined",
+      "script": "Berhenti melakukan [kebiasaan umum penonton].\n\nSaya paham, rasanya [alasan orang melakukannya]. Dulu saya juga begitu.\n\nPadahal sebenarnya [fakta inti dalam satu kalimat].\n\nCukup lakukan tiga hal ini: [langkah 1]. [langkah 2]. [langkah 3].\n\nCoba hari ini, lalu tulis di komentar [pertanyaan singkat].",
+      "parts": [
+        "Mengajak berhenti dari kebiasaan umum langsung menahan jari penonton.",
+        "Empati singkat agar tidak terdengar menggurui.",
+        "Satu kalimat inti yang memberi nilai bahkan jika ditonton sekilas.",
+        "Tiga langkah pendek yang mudah dipotong per adegan.",
+        "Pertanyaan dua-tiga kata memicu komentar lebih cepat."
+      ]
+    },
+    {
+      "id": "linkedin-video",
+      "slug": "naskah-video-linkedin",
+      "name": "Video LinkedIn bisnis",
+      "url": "https://yapcam.cc/teleprompter/id/undefined",
+      "script": "[Waktu lalu], kami membuat kesalahan yang membuat kami kehilangan [dampak nyata].\n\nAwalnya kami mengira penyebabnya [dugaan awal]. Ternyata akar masalahnya [penyebab asli].\n\nSaya menyadarinya saat [kejadian spesifik dalam satu baris].\n\nSejak itu kami mengubah satu hal: [perubahan]. Hasilnya, [hasil nyata].\n\nKalau saat ini Anda sedang mengalami [situasi penonton], coba mulai dari [langkah pertama].\n\nDi tim Anda, bagaimana biasanya menangani hal ini?",
+      "parts": [
+        "Mulai dari kesalahan nyata dan dampaknya untuk membangun kredibilitas.",
+        "Kontras antara dugaan dan penyebab asli memberi wawasan nyata.",
+        "Satu momen konkret lebih kuat daripada teori panjang.",
+        "Sebutkan hasil yang benar-benar terjadi.",
+        "Satu langkah praktis yang bisa dicoba minggu ini.",
+        "Tutup dengan pertanyaan diskusi yang tulus."
+      ]
+    },
+    {
+      "id": "course-promo",
+      "slug": "naskah-promo-kursus-online",
+      "name": "Promosi kursus online",
+      "url": "https://yapcam.cc/teleprompter/id/undefined",
+      "script": "Ingin bisa [tujuan peserta], tapi selalu terhenti karena [hambatan utama]?\n\nSaya [Nama], dan [pengalaman singkat satu kalimat]. Di kelas ini saya memandu Anda langkah demi langkah hingga bisa [hasil akhir].\n\nKita mulai dari [bab 1]. Lanjut ke [bab 2]. Di akhir kelas Anda punya [hasil jadi yang bisa dipakai].\n\nKelas ini cocok untuk [peserta ideal]. Sebaliknya, belum cocok kalau Anda mencari [yang tidak dibahas].\n\nSetiap sesi berdurasi [durasi] dan ditutup dengan [latihan praktik].\n\nSesi pertama bisa ditonton gratis. Lihat dulu apakah cara mengajar saya cocok dengan Anda.",
+      "parts": [
+        "Gabungkan tujuan dan hambatan dalam satu pertanyaan pembuka.",
+        "Siapa pengajar dan hasil nyata apa yang dicapai peserta.",
+        "Alur tiga tahap menuju satu karya nyata.",
+        "Menyebut siapa yang tidak cocok justru meningkatkan kepercayaan.",
+        "Durasi singkat dan latihan jelas mengurangi keraguan calon peserta.",
+        "Ajak mencoba sesi gratis alih-alih memaksa beli."
+      ]
+    },
+    {
+      "id": "course-lesson",
+      "slug": "naskah-pelajaran-video-kursus",
+      "name": "Satu sesi pelajaran video",
+      "url": "https://yapcam.cc/teleprompter/id/undefined",
+      "script": "Setelah menyelesaikan video ini, Anda akan bisa [keterampilan konkret].\n\nSiapkan dulu [alat atau file yang dibutuhkan]. Kalau belum ada di meja, jeda sebentar video ini.\n\nPrinsip terpenting hari ini adalah [satu konsep inti].\n\nMari lihat contohnya langsung. [Jelaskan langkah demi langkah dengan kalimat singkat.]\n\nKesalahan paling sering adalah [kesalahan umum]. Tandanya terlihat saat [ciri kesalahan]. Cara memperbaikinya cukup [solusi cepat].\n\nSekarang giliran Anda: [tugas latihan dan durasi].\n\nDi sesi berikutnya kita akan memakai hasil latihan ini untuk masuk ke [materi selanjutnya].",
+      "parts": [
+        "Target belajar yang bisa langsung diukur hasilnya.",
+        "Beritahu perlengkapan di awal agar peserta tidak terpotong di tengah.",
+        "Satu ide utama per sesi menjaga materi tetap mudah dicerna.",
+        "Contoh langsung sambil berbicara adalah bagian terpenting.",
+        "Kesalahan umum beserta cirinya mencegah peserta kebingungan.",
+        "Latihan singkat berbatas waktu mengunci pemahaman.",
+        "Jembatan rapi ke pelajaran berikutnya."
+      ]
+    },
+    {
+      "id": "real-estate-listing",
+      "slug": "naskah-video-properti",
+      "name": "Tur video properti",
+      "url": "https://yapcam.cc/teleprompter/id/undefined",
+      "script": "[Keunggulan utama dalam satu kalimat], lokasinya di [area atau kawasan].\n\nSaya [Nama] dari [Nama Agen], mari lihat isinya dalam satu menit.\n\nBegitu masuk pintu utama, yang langsung terasa adalah [fitur yang tampak di kamera].\n\nArea dapur dan ruang keluarga punya [kelebihan nyata], sehingga [aktivitas yang nyaman dilakukan].\n\nAda [jumlah] kamar: kamar utama [keunggulan], dan kamar kedua ini cocok untuk [fungsi konkret].\n\nRumah ini paling pas untuk [tipe pembeli], karena [alasan praktis].\n\nHarganya [harga]. Kirim pesan kalau Anda ingin jadwal survei minggu ini.",
+      "parts": [
+        "Daya tarik terkuat dan lokasi langsung di kalimat pertama.",
+        "Perkenalan singkat plus janji durasi satu menit.",
+        "Jelaskan persis apa yang sedang disorot kamera.",
+        "Gambarkan keseharian di ruang utama, bukan sekadar ukuran meter.",
+        "Tunjukkan fungsi nyata setiap kamar.",
+        "Menyebut tipe penghuni ideal menarik calon pembeli serius.",
+        "Harga jelas dan satu cara untuk mengatur kunjungan."
+      ]
+    },
+    {
+      "id": "agent-intro",
+      "slug": "naskah-perkenalan-agen-properti",
+      "name": "Perkenalan agen properti",
+      "url": "https://yapcam.cc/teleprompter/id/undefined",
+      "script": "Kalau Anda berencana menjual properti di [area], luangkan satu menit untuk melihat cara kerja saya.\n\nSaya [Nama], fokus khusus di kawasan [nama area]. Saya paham [detail lokal yang hanya diketahui agen setempat].\n\nSaat Anda menitipkan properti, langkah pertama saya adalah [langkah 1]. Kedua, [langkah 2]. Dan setiap [jadwal], Anda menerima [isi laporan].\n\nAda satu hal yang tidak pernah saya lakukan: [hal yang Anda tolak demi kejujuran].\n\nKalau ingin tahu kisaran harga jual rumah Anda hari ini, kirim saja alamatnya. Saya balas dalam [waktu], gratis tanpa komitmen.",
+      "parts": [
+        "Sapa langsung pemilik properti di area spesialisasi Anda.",
+        "Buktikan penguasaan lokal lewat satu contoh nyata.",
+        "Dua langkah kerja plus jadwal laporan rutin.",
+        "Menyebut batas yang tidak Anda langgar membangun kepercayaan kuat.",
+        "Tawaran estimasi harga dengan batas waktu yang bisa ditepati."
+      ]
+    },
+    {
+      "id": "cold-video-outreach",
+      "slug": "naskah-video-penjualan-30-detik",
+      "name": "Video pesan penjualan (30 detik)",
+      "url": "https://yapcam.cc/teleprompter/id/undefined",
+      "script": "Halo Pak/Bu [Nama], saya baru melihat [hal spesifik terbaru dari perusahaan mereka].\n\nSaya sering membantu [jenis bisnis serupa], dan di tahap ini biasanya muncul kendala [masalah spesifik].\n\nDi [klien serupa], kami mengubah [solusi dalam satu kalimat] sehingga [hasil nyata].\n\nSaya belum tahu apakah ini relevan untuk tim Anda. Kalau iya, dalam [durasi] saya bisa tunjukkan cara kerjanya.\n\nCukup balas «ya» dan saya kirimkan dua pilihan waktu.",
+      "parts": [
+        "Nama dan detail spesifik membuktikan bukan video massal.",
+        "Angkat kendala umum tanpa sok tahu kondisi internal mereka.",
+        "Satu contoh hasil nyata dalam satu kalimat.",
+        "Beri ruang menolak agar pesan terasa santai dan profesional.",
+        "Balasan satu kata memudahkan prospek merespons."
+      ]
+    },
+    {
+      "id": "sales-follow-up",
+      "slug": "naskah-video-follow-up-rapat",
+      "name": "Follow-up setelah rapat",
+      "url": "https://yapcam.cc/teleprompter/id/undefined",
+      "script": "Halo [Nama], terima kasih untuk diskusi hari [hari]. Saya rangkum dalam satu menit agar mudah dibagikan ke [rekan atau atasan mereka].\n\nAnda menyampaikan bahwa saat ini [masalah dengan kata-kata klien], yang memakan [waktu atau biaya].\n\nUsulan kami adalah [ringkasan solusi satu kalimat], dimulai dari [tahap awal] dalam [durasi].\n\nKemarin ada satu pertanyaan tersisa: [pertanyaan]. Jawabannya jelas: [jawaban langsung].\n\nLangkah berikutnya adalah [satu tindakan] sebelum [hari]. Kalau ada yang perlu disesuaikan, kabari saja.",
+      "parts": [
+        "Ucapan terima kasih sekaligus memudahkan video diteruskan ke tim internal.",
+        "Ulangi masalah dengan bahasa klien sendiri.",
+        "Solusi ringkas dan titik mulai yang rendah risiko.",
+        "Jawab tuntas pertanyaan yang sempat tertunda.",
+        "Satu langkah dengan tenggat waktu dan ruang revisi."
+      ]
+    },
+    {
+      "id": "about-me-video",
+      "slug": "naskah-video-perkenalan-diri",
+      "name": "Video perkenalan diri (1 menit)",
+      "url": "https://yapcam.cc/teleprompter/id/undefined",
+      "script": "Halo, saya [Nama]. Sehari-hari saya membantu [apa yang Anda kerjakan dengan bahasa sederhana].\n\nSaya paling sering bekerja dengan [siapa yang Anda bantu] saat mereka menghadapi [situasi spesifik].\n\nMisalnya belum lama ini [cerita nyata dua kalimat sampai hasilnya].\n\nPrinsip yang paling saya jaga dalam bekerja adalah [prinsip utama], yang terlihat dari [kebiasaan kerja nyata].\n\nDi luar pekerjaan, saya suka [hobi singkat satu baris].\n\nKalau dirasa bisa saling membantu, silakan hubungi saya lewat [satu kontak].",
+      "parts": [
+        "Jelaskan pekerjaan dengan bahasa sehari-hari, bukan istilah kaku.",
+        "Bantu penonton langsung mengenali kapan mereka membutuhkan Anda.",
+        "Satu kisah berujung hasil nyata adalah inti perkenalan.",
+        "Buktikan nilai kerja lewat tindakan konkret.",
+        "Sentuhan personal singkat membuat Anda mudah diingat.",
+        "Satu jalur kontak yang jelas."
+      ]
+    }
+  ]
+}
