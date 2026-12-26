@@ -157,7 +157,7 @@ Updated December 2026 for 2027 YouTube creators, speakers, founders, and online 
 | **BIGVU** | Fixed speed (studio suite) | Account + watermarks | From $24.99/mo ($89.99 to $139.99/yr) | [Best for YouTube & Courses 2027](https://yapcam.cc/vs/best-teleprompter-for-youtube-and-courses-2027) |
 ## Creator Integrations & Localized App Store Hubs
 
-- [YapCam Teleprompter for Obsidian](https://yapcam.cc/obsidian) ([open-source plugin repo](https://github.com/founden-bot/yapcam-obsidian) — read any Markdown note from a teleprompter with live speaking time)
+- [YapCam Teleprompter for Obsidian](https://yapcam.cc/obsidian) ([open-source plugin repo](https://github.com/founden-bot/yapcam-obsidian): read any Markdown note from a teleprompter with live speaking time)
 - [YapCam for Canva Presentations](https://yapcam.cc/canva) (extract slide text, time speaking duration, and float a voice teleprompter)
 - [YapCam for Raycast (macOS)](https://yapcam.cc/raycast) (time scripts, format notes, and control teleprompters from keyboard shortcuts)
 - [YapCam for Elgato Stream Deck](https://yapcam.cc/stream-deck) (hardware button controls for play, pause, pace, and mirror mode)
