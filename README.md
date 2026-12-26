@@ -3,9 +3,9 @@
 56 spoken-word video script templates written for the ear (short breath-paced sentences, zero filler), maintained by [YapCam](https://yapcam.cc). Every template is free to copy, adapt, or load straight into YapCam's browser or iPhone/iPad voice-following teleprompter.
 
 
-## 2027 Multilingual Talking-Head Script Packs (121 Scripts in 11 Languages)
+## 2027 Multilingual Talking-Head Script Packs (132 Scripts in 12 Languages)
 
-Ready-to-read spoken scripts in 11 languages (Spanish, German, French, Portuguese, Japanese, Italian, Korean, Indonesian, Dutch, Traditional Chinese, and Vietnamese) covering YouTube, channel trailers, Shorts/Reels, LinkedIn video, online course lessons, course promos, real estate listing tours, agent intros, B2B cold video outreach, sales follow-ups, and personal intros. Every script opens directly in YapCam with voice-following scrolling, plus printable PDF and editable Word packs:
+Ready-to-read spoken scripts in 12 languages (Spanish, German, French, Portuguese, Japanese, Italian, Korean, Indonesian, Dutch, Traditional Chinese, Vietnamese, and Turkish) covering YouTube, channel trailers, Shorts/Reels, LinkedIn video, online course lessons, course promos, real estate listing tours, agent intros, B2B cold video outreach, sales follow-ups, and personal intros. Every script opens directly in YapCam with voice-following scrolling, plus printable PDF and editable Word packs:
 
 | Language | Live Teleprompter Hub | Repo Files (CC BY 4.0) | Printable Packs |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@ Ready-to-read spoken scripts in 11 languages (Spanish, German, French, Portugues
 | Nederlands (`nl`) | [scripts-nl](https://yapcam.cc/teleprompter/nl/scripts-nl) | [README](multilingual/nl/README.md) · [JSON](multilingual/nl/scripts-nl.json) · [CSV](multilingual/nl/scripts-nl.csv) | [PDF](https://yapcam.cc/downloads/scripts-nl-yapcam.pdf) · [Word](https://yapcam.cc/downloads/scripts-nl-yapcam.docx) |
 | 繁體中文 (`zh`) | [jiaoben](https://yapcam.cc/teleprompter/zh/jiaoben) | [README](multilingual/zh/README.md) · [JSON](multilingual/zh/jiaoben.json) · [CSV](multilingual/zh/jiaoben.csv) | [PDF](https://yapcam.cc/downloads/jiaoben-yapcam.pdf) · [Word](https://yapcam.cc/downloads/jiaoben-yapcam.docx) |
 | Tiếng Việt (`vi`) | [kich-ban](https://yapcam.cc/teleprompter/vi/kich-ban) | [README](multilingual/vi/README.md) · [JSON](multilingual/vi/kich-ban.json) · [CSV](multilingual/vi/kich-ban.csv) | [PDF](https://yapcam.cc/downloads/kich-ban-yapcam.pdf) · [Word](https://yapcam.cc/downloads/kich-ban-yapcam.docx) |
+| Türkçe (`tr`) | [senaryolar](https://yapcam.cc/teleprompter/tr/senaryolar) | [README](multilingual/tr/README.md) · [JSON](multilingual/tr/senaryolar.json) · [CSV](multilingual/tr/senaryolar.csv) | [PDF](https://yapcam.cc/downloads/senaryolar-yapcam.pdf) · [Word](https://yapcam.cc/downloads/senaryolar-yapcam.docx) |
 
 **January 2027 Creator Offers (active through Jan 31, 2027):**
 - **iPhone, iPad & Apple Silicon Mac (App Store):** [JAN2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=JAN2027) (2 weeks free on Monthly) or [START2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=START2027) (1 month free on Yearly).

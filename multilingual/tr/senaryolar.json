@@ -1,0 +1,173 @@
+{
+  "locale": "tr",
+  "language": "Türkçe",
+  "hub_url": "https://yapcam.cc/teleprompter/tr/senaryolar",
+  "pdf_url": "https://yapcam.cc/downloads/senaryolar-yapcam.pdf",
+  "docx_url": "https://yapcam.cc/downloads/senaryolar-yapcam.docx",
+  "offers": {
+    "ios_monthly_2wk_free": "https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=JAN2027",
+    "ios_yearly_1mo_free": "https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=START2027",
+    "web_pro_25pct_off_trial": "https://yapcam.cc/pricing"
+  },
+  "scripts": [
+    {
+      "id": "channel-trailer",
+      "slug": "youtube-kanal-tanitim-senaryosu",
+      "name": "YouTube kanal tanıtım videosu",
+      "url": "https://yapcam.cc/teleprompter/tr/undefined",
+      "script": "Eğer [izleyicinin ulaşmak istediği sonuç] istiyorsanız doğru yerdesiniz.\n\nBen [Adınız]. Her [yayın günü], [kanal konusu] üzerine [başka kanallarda sıkıcı olan şey] olmadan doğrudan işe yarayan videolar paylaşıyorum.\n\nBu kanalda [video türü 1], [video türü 2] ve [video türü 3] bulacaksınız.\n\nBu kanalı açtım çünkü [tek cümlelik gerçek neden].\n\nSize uygunsa abone olun ve ilk olarak [önerilen video] videosunu izleyin. [Yayın günü] görüşmek üzere.",
+      "parts": [
+        "Kendi adınızdan önce izleyicinin hedefiyle açılış yapın.",
+        "Kim olduğunuz, konunuz ve yayın gününüz tek nefeste.",
+        "Üç somut video türü yeni izleyiciye kanalın çerçevesini gösterir.",
+        "Kısa ve gerçek bir neden, süslü sloganlardan daha çok güven verir.",
+        "Tek bir abone çağrısı ve başlayacağı ilk video."
+      ]
+    },
+    {
+      "id": "youtube-video",
+      "slug": "youtube-video-senaryosu",
+      "name": "Tam YouTube videosu",
+      "url": "https://yapcam.cc/teleprompter/tr/undefined",
+      "script": "[İlk cümle: şaşırtıcı bir gözlem ya da izleyicinin yaşadığı sorun.]\n\n[İzleyicinin yaşadığı durum] ile karşılaştıysanız videoyu sonuna kadar izleyin; bitirdiğinizde [elde edeceği sonuç] elinizde olacak.\n\nBen [Adınız], [bu konudaki deneyiminiz tek cümlede].\n\nİlk nokta: [Nokta 1]. [Üç kısa cümlede açıklayın.] Örneğin, [somut örnek].\n\nİkinci nokta: [Nokta 2]. Çoğu kişi burada [yaygın hata] yapıyor. Bunun yerine [yapılması gereken] çünkü [kısa gerekçe].\n\nÜçüncü ve en kritik nokta: [Nokta 3]. [Neden fark yarattığını anlatıp kısaca gösterin.]\n\nÖzetleyelim: [Nokta 1], [Nokta 2] ve [Nokta 3].\n\nİşinize yaradıysa [tek aksiyon]. Devamı için ekrandaki [sonraki video] videosuna geçebilirsiniz.",
+      "parts": [
+        "Merhaba demeden önce dikkat çeken tek bir kanca cümlesi.",
+        "İzleyiciye videonun sonunda ne kazanacağını baştan söyleyin.",
+        "Kendinizi uzun uzun değil, tek cümleyle tanıtın.",
+        "İlk noktayı mutlaka kısa bir örnekle destekleyin.",
+        "İkinci noktada sık yapılan hatayı göstermek ilgiyi canlı tutar.",
+        "En güçlü fikri sona bırakmak izlenme süresini artırır.",
+        "Üç ana noktayı tek cümlede toparlayıp akılda bırakın.",
+        "Tek bir aksiyon çağrısı ve sıradaki videoya net geçiş."
+      ]
+    },
+    {
+      "id": "short-form-hook",
+      "slug": "shorts-reels-senaryosu",
+      "name": "Shorts, Reels ve TikTok (30 saniye)",
+      "url": "https://yapcam.cc/teleprompter/tr/undefined",
+      "script": "[Yaygın yanlış veya şaşırtıcı kanca] yapmayı bırakın.\n\nÇoğu kişi [herkesin yaptığı şey] yapıyor ve sonunda [istenmeyen sonuç] yaşıyor.\n\nBunun yerine şunu deneyin: [net çözüm bir cümlede].\n\n[Bu çözümün hemen işe yaramasının tek somut nedeni.]\n\nSonuç: [somut çıktı veya zaman kazancı].\n\nBir sonraki [ilgili görev] öncesi elinizin altında kalsın diye bu videoyu kaydedin.",
+      "parts": [
+        "İlk iki saniyede kaydırmayı durduran doğrudan bir açılış.",
+        "İzleyicinin kendi alışkanlığını tanıdığı kısa sorun cümlesi.",
+        "Hemen uygulanabilir tek bir alternatif.",
+        "Neden işe yaradığının somut kanıtı.",
+        "İzleyicinin kazanacağı net sonuç.",
+        "Bir sonraki sefer hatırlaması için kaydetme çağrısı."
+      ]
+    },
+    {
+      "id": "linkedin-video",
+      "slug": "linkedin-video-senaryosu",
+      "name": "LinkedIn video paylaşımı",
+      "url": "https://yapcam.cc/teleprompter/tr/undefined",
+      "script": "Kendi işimizde fark ettiğim bir şey var: [sektörünüzde tartışma yaratacak net bir gözlem].\n\nGeçen [zaman dilimi], [yaşanan gerçek proje veya olay] üzerinde çalışırken [beklenmeyen sonuç] gördük.\n\nBaşta [ilk varsayımınız] sanıyorduk. Ama rakamlara bakınca [asıl neden] ortaya çıktı.\n\nArtık [uyguladığınız yeni yöntem] yapıyoruz ve [ölçülebilir fayda] aldık.\n\nSizin ekibinizde bu durum nasıl işliyor, yorumlarda merak ediyorum.",
+      "parts": [
+        "İlk cümlede kendi fikrinizi net koyun.",
+        "Teori yerine yakın tarihli gerçek bir olaydan söz edin.",
+        "Yanıldığınız noktayı dürüstçe söylemek inandırıcılığı artırır.",
+        "Bugün neyi farklı yaptığınızı tek cümlede paylaşın.",
+        "Gerçek cevap getiren açık uçlu bir soruyla kapatın."
+      ]
+    },
+    {
+      "id": "course-promo",
+      "slug": "online-kurs-tanitim-senaryosu",
+      "name": "Online kurs tanıtım videosu",
+      "url": "https://yapcam.cc/teleprompter/tr/undefined",
+      "script": "[Öğrencinin yaşadığı somut zorluk] yüzünden ilerlemekte zorlanıyor musunuz?\n\nBen [Adınız]. [Alanın adı] alanında [yıl veya proje sayısı] çalıştıktan sonra, yeni başlayanların en çok takıldığı yerleri tek bir pratik programda topladım.\n\nBu kursu bitirdiğinizde sadece teori dinlemiş olmayacaksınız; [somut proje veya beceri 1], [beceri 2] ve [beceri 3] konularını baştan sona kendiniz yapabileceksiniz.\n\nKurs [kimin için uygun] için hazırlandı; [gerekli ön bilgi veya sıfırdan başlanabilir notu].\n\nİlk [ücretsiz ders sayısı] dersi önizleme olarak açık bıraktım. Aşağıdan hemen inceleyip başlayabilirsiniz.",
+      "parts": [
+        "Öğrencinin kendi durumunu hemen tanıdığı açılış sorusu.",
+        "Kısa eğitmen güveni: abartısız, somut deneyim.",
+        "Konu başlıkları yerine öğrencinin yapabileceği üç somut çıktı.",
+        "Kursun kimler için uygun olduğunu açıkça belirtin.",
+        "Ücretsiz önizleme dersiyle risksiz ilk adım."
+      ]
+    },
+    {
+      "id": "course-lesson",
+      "slug": "online-kurs-ders-acilis-senaryosu",
+      "name": "Online kurs ders açılışı",
+      "url": "https://yapcam.cc/teleprompter/tr/undefined",
+      "script": "[Ders numarası]. derse hoş geldiniz. Bir önceki derste [önceki dersin kazanımı] konusunu tamamladık.\n\nBugün [bu dersin tek hedefi] üzerine çalışacağız; dersin sonunda [somut çıktı] hazır olacak.\n\nBunun önemli olmasının nedeni şu: [gerçek hayattaki kullanım].\n\nŞimdi ekrana geçip adım adım uygulayalım.\n\n[Uygulama sonrası kapanış]\nHarika, artık [kazanılan beceri] nasıl yapılır biliyorsunuz. Bir sonraki derse geçmeden önce [5 dakikalık kısa ödev] uygulamasını kendi projenizde deneyin. Sonraki derste [sonraki dersin konusu] ile devam ediyoruz.",
+      "parts": [
+        "Önceki derse tek cümlelik köprü kurun.",
+        "Bu dersin tek bir net hedefini söyleyin.",
+        "Bu bilginin gerçek işte ne zaman lazım olacağını hatırlatın.",
+        "Ekrana ve uygulamalı bölüme doğal geçiş yapın.",
+        "Ders sonunda kısa bir uygulama ödevi ve sonraki dersin habercisi."
+      ]
+    },
+    {
+      "id": "real-estate-listing",
+      "slug": "emlak-portfoy-tanitim-senaryosu",
+      "name": "Emlak portföy tanıtım turu",
+      "url": "https://yapcam.cc/teleprompter/tr/undefined",
+      "script": "[Mahalle veya semt] bölgesinde, [oda sayısı] [mülk tipi] ve [bu evi ayıran en güçlü özellik] arıyorsanız bu daireye yakından bakalım.\n\nİlk olarak [giriş veya salon] bölümündeyiz. Burada alıcıların en çok dikkat ettiği iki detay [detay 1, örn. gün boyu güney cephe ışığı] ve [detay 2].\n\n[Mutfak veya balkon/bahçe] tarafında [kullanım avantajı bir cümlede].\n\n[Yatak odaları veya kat planı] tarafında [alan ve mahremiyet avantajı] öne çıkıyor.\n\nKonum olarak [ulaşım, okul veya sahil/park] sadece [yürüme/sürüş süresi] mesafede.\n\nPortföyün güncel satış fiyatı [fiyat]. Yerinde görmek veya kat planını almak için [iletişim yöntemi] üzerinden bana ulaşabilirsiniz.",
+      "parts": [
+        "İlk cümlede konum, oda sayısı ve evi özel kılan tek fark.",
+        "Alıcının fotoğraftan anlayamayacağı ışık, ferahlık ve malzeme detayları.",
+        "Mutfak, balkon veya bahçe gibi günlük kullanım alanını öne çıkarın.",
+        "Yatak odaları ve kat planının sunduğu konforu belirtin.",
+        "Çevre ve ulaşım mesafelerini somut dakikalarla verin.",
+        "Açık fiyat ve net randevu çağrısı."
+      ]
+    },
+    {
+      "id": "agent-intro",
+      "slug": "emlak-danismani-tanitim-senaryosu",
+      "name": "Emlak danışmanı tanıtım videosu",
+      "url": "https://yapcam.cc/teleprompter/tr/undefined",
+      "script": "[Bölge adı] bölgesinde ev almayı ya da satmayı düşünüyorsanız bu bir dakika size zaman kazandıracak.\n\nBen [Adınız], [yıl sayısı] yıldır özellikle [uzmanlık mahalleleri] piyasasında çalışıyorum.\n\nBu bölgede fiyat sadece metrekareye göre belirlenmiyor; [yerel piyasa detayı: cephe, bina yaşı, sokak farkı gibi] sonucu doğrudan değiştiriyor.\n\nBenim çalışma şeklim basit: abartılı fiyat sözü vermek yerine son gerçekleşen satış rakamlarıyla gerçekçi bir plan çıkarıyor, fotoğraf, video ve alıcı elemesini baştan sona yönetiyorum.\n\nEvinizin bugünkü piyasa değerini merak ediyorsanız [iletişim yöntemi] üzerinden yazın; hiçbir yükümlülük olmadan kısa bir değerlendirme paylaşayım.",
+      "parts": [
+        "Bölge adını ilk cümlede vererek doğru kişiyi yakalayın.",
+        "Genel unvan yerine uzman olduğunuz mahalleleri söyleyin.",
+        "Yerel piyasa bilginizi tek bir gerçek detayla gösterin.",
+        "Müşterinin sizden ne bekleyebileceğini netleştirin.",
+        "Düşük baskılı, faydalı bir ilk adım teklif edin."
+      ]
+    },
+    {
+      "id": "cold-video-outreach",
+      "slug": "satis-tanisma-videosu-senaryosu",
+      "name": "30 saniyelik B2B satış videosu",
+      "url": "https://yapcam.cc/teleprompter/tr/undefined",
+      "script": "Merhaba [İsim], az önce [şirket veya web sitesi] sayfanıza baktım ve [gördüğünüz somut bir detay] dikkatimi çekti.\n\nBiz [benzer şirket türü] ekiplerinin [somut sorun] konusunu çözmesine yardımcı oluyoruz.\n\nÖrneğin yakın zamanda [benzer müşteri tanımı] ile çalışırken [elde edilen somut sonuç] sağladık.\n\nSizin [ilgili sayfa veya süreç] tarafında da hızlı bir iyileştirme fırsatı var gibi görünüyor.\n\nİsterseniz birkaç maddelik kısa bir not göndereyim ya da [gün] on dakikalık bir görüşme yapalım. Hangisi uygunsa bu e-postaya tek satırla dönebilirsiniz.",
+      "parts": [
+        "İlk beş saniyede videonun toplu değil kişiye özel olduğunu gösterin.",
+        "Ne yaptığınızı bir cümlede, jargon kullanmadan söyleyin.",
+        "Benzer bir müşteriden kısa ve gerçekçi bir kanıt.",
+        "Kendi sayfalarında veya süreçlerinde gördüğünüz somut fırsat.",
+        "Takvim dayatmak yerine kolay cevap verilebilecek yumuşak kapanış."
+      ]
+    },
+    {
+      "id": "sales-follow-up",
+      "slug": "satis-sonraki-adim-videosu-senaryosu",
+      "name": "Görüşme sonrası takip videosu",
+      "url": "https://yapcam.cc/teleprompter/tr/undefined",
+      "script": "Merhaba [İsim], [gün] yaptığımız güzel görüşme için tekrar teşekkürler.\n\nEkibinizle kolayca paylaşabilmeniz için konuştuklarımızı kısaca özetlemek istedim.\n\nÖnceliğiniz [müşterinin 1 numaralı hedefi] ve bunu [hedef tarih] tarihine kadar hayata geçirmek.\n\nBunun için önerdiğimiz plan iki adımdan oluşuyor: ilk olarak [adım 1], ardından [adım 2]. Teklif dosyasını ve zaman planını bu videonun altına ekledim.\n\nAklınıza takılan tek bir soru bile olursa doğrudan yazın. Onaylarsanız [bir sonraki adım] için [tarih/saat] hazırız.",
+      "parts": [
+        "Sıcak ve kısa teşekkürle başlayın.",
+        "Videonun ekiple paylaşılabilecek bir özet olduğunu belirtin.",
+        "Kendi sözlerinizle müşterinin hedefini ve zamanını teyit edin.",
+        "Teklifi iki sade adıma indirin ve detayların linkini hatırlatın.",
+        "Sorulara açık, sonraki adımı netleştiren kısa kapanış."
+      ]
+    },
+    {
+      "id": "about-me-video",
+      "slug": "kendini-tanitma-videosu-senaryosu",
+      "name": "Hakkımda / profil tanıtım videosu",
+      "url": "https://yapcam.cc/teleprompter/tr/undefined",
+      "script": "Merhaba, ben [Adınız]. [Çalıştığınız kişi veya şirket türü] için [sunduğunuz temel fayda] üzerine çalışıyorum.\n\nGenellikle bana [müşterinin yaşadığı tipik sorun] noktasında ulaşıyorlar.\n\nBu alanda [yıl sayısı] yıldır çalışıyorum ve en çok [sevdiğiniz veya güçlü olduğunuz yön] kısmına odaklanıyorum.\n\nÖrneğin yakın zamanda [kısa bir gerçek proje sonucu] tamamladık.\n\nEğer [hedef kitlenin şu anki ihtiyacı] üzerine bir desteğe ihtiyacınız varsa [iletişim sayfası veya takvim bağlantısı] üzerinden bana ulaşabilirsiniz. Tanıştığımıza memnun oldum.",
+      "parts": [
+        "Adınızla birlikte hemen kime nasıl yardımcı olduğunuzu söyleyin.",
+        "Ziyaretçinin kendi sorununu duyduğu tek cümle.",
+        "Uzun özgeçmiş yerine çalışma odağınızı anlatın.",
+        "Tek bir somut örnek güveni pekiştirir.",
+        "Sıcak ve sade iletişim çağrısı."
+      ]
+    }
+  ]
+}
