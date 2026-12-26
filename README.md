@@ -164,3 +164,14 @@ Updated December 2026 for 2027 YouTube creators, speakers, founders, and online 
 - [YapCam for Elgato Stream Deck](https://yapcam.cc/stream-deck) (hardware button controls for play, pause, pace, and mirror mode)
 - [Free Floating Teleprompter for Zoom, Meet & OBS](https://yapcam.cc/floating-teleprompter)
 - App Store localized hubs (iPhone, iPad & Apple Silicon Mac): [English](https://yapcam.cc/) · [Español](https://yapcam.cc/es) · [Português](https://yapcam.cc/pt) · [Français](https://yapcam.cc/fr) · [Italiano](https://yapcam.cc/it) · [Nederlands](https://yapcam.cc/nl) · [Deutsch](https://yapcam.cc/de) · [日本語](https://yapcam.cc/ja) · [Tiếng Việt](https://yapcam.cc/vi) · [Bahasa Indonesia](https://yapcam.cc/id) · [한국어](https://yapcam.cc/ko) · [Türkçe](https://yapcam.cc/tr)
+## One-Tap Apple Shortcuts & Logseq Plugin (2027)
+
+Move any script from **Apple Notes**, **ChatGPT**, **Claude**, **Notion**, **Obsidian**, or **Logseq** straight beneath your iPhone front lens in one tap:
+
+- **Signed Apple Shortcuts for iPhone, iPad & Mac ([yapcam.cc/shortcuts](https://yapcam.cc/shortcuts)):**
+  - `Read-in-YapCam.shortcut`: Share Sheet and clipboard handoff directly into [YapCam on iPhone/iPad](https://apps.apple.com/app/id6809358324).
+  - `YapCam-Speaking-Time.shortcut`: On-device word count and 150 WPM duration check with 1-tap camera launch.
+  - `YapCam-2027-Video-Script.shortcut`: 5 ready-to-film 2027 creator, founder, and educator templates from your Home Screen or Action Button.
+- **Logseq Teleprompter Plugin ([yapcam.cc/logseq](https://yapcam.cc/logseq)):** MIT-licensed plugin (`yapcam-logseq-plugin.zip`) that strips Logseq properties, task markers, and embeds, checks 130/157/180 WPM speaking time locally, and creates 1-tap iPhone 4K QR handoff codes.
+- **Obsidian Teleprompter Plugin ([yapcam.cc/obsidian](https://yapcam.cc/obsidian)):** MIT-licensed plugin (`founden-bot/yapcam-obsidian`) for reading Markdown notes from a teleprompter pane with live speaking time.
+- **January 2027 App Store Offers (through Jan 31, 2027):** Code `START2027` ([1 month free Yearly](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=START2027)) or `JAN2027` ([2 weeks free Monthly](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=JAN2027)).
