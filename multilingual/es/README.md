@@ -5,7 +5,7 @@ Once guiones listos para leer en voz alta frente a la cámara, redactados en esp
 - [Abrir teleprompter en español](https://yapcam.cc/teleprompter/es/guiones)
 - [Descargar los 11 guiones en PDF](https://yapcam.cc/downloads/guiones-yapcam.pdf)
 - [Descargar los 11 guiones en Word (.docx)](https://yapcam.cc/downloads/guiones-yapcam.docx)
-- App Store (iPhone, iPad y Mac Apple Silicon): usa **JAN2027** (2 semanas gratis en el plan mensual) o **START2027** (1 mes gratis en el plan anual). ([JAN2027](https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=JAN2027) / [START2027](https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=START2027))
+- App Store (iPhone, iPad y Mac Apple Silicon): usa **JAN2027** (2 semanas gratis en el plan mensual) o **START2027** (1 mes gratis en el plan anual). ([JAN2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=JAN2027) / [START2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=START2027))
 - Web Pro en navegador (grabación webcam, ventana flotante sobre Zoom/OBS/Loom): 25% de descuento automático con **START2027** + 7 días de prueba gratis en [yapcam.cc/pricing](https://yapcam.cc/pricing).
 
 ## Scripts (11)

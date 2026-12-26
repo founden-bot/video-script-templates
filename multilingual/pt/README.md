@@ -5,7 +5,7 @@ Onze roteiros prontos para ler em voz alta olhando para a câmera, em português
 - [Abrir teleprompter em português](https://yapcam.cc/teleprompter/pt/roteiros)
 - [Baixar os 11 roteiros em PDF](https://yapcam.cc/downloads/roteiros-yapcam.pdf)
 - [Baixar os 11 roteiros em Word (.docx)](https://yapcam.cc/downloads/roteiros-yapcam.docx)
-- App Store (iPhone, iPad e Mac Apple Silicon): código **JAN2027** (2 semanas grátis no plano mensal) ou **START2027** (1 mês grátis no plano anual). ([JAN2027](https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=JAN2027) / [START2027](https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=START2027))
+- App Store (iPhone, iPad e Mac Apple Silicon): código **JAN2027** (2 semanas grátis no plano mensal) ou **START2027** (1 mês grátis no plano anual). ([JAN2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=JAN2027) / [START2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=START2027))
 - Web Pro no navegador (gravação webcam e janela flutuante sobre Zoom/OBS/Loom): 25% de desconto automático com **START2027** + 7 dias grátis em [yapcam.cc/pricing](https://yapcam.cc/pricing).
 
 ## Scripts (11)

@@ -5,7 +5,7 @@
 - [日本語オンラインテレプロンプターを開く](https://yapcam.cc/teleprompter/ja/daihon)
 - [11本すべてをPDFでダウンロード](https://yapcam.cc/downloads/daihon-yapcam.pdf)
 - [11本すべてをWord (.docx) でダウンロード](https://yapcam.cc/downloads/daihon-yapcam.docx)
-- App Store（iPhone・iPad・Apple Silicon Mac）：コード **JAN2027**（月額プラン2週間無料）または **START2027**（年額プラン1ヶ月無料）。 ([JAN2027](https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=JAN2027) / [START2027](https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=START2027))
+- App Store（iPhone・iPad・Apple Silicon Mac）：コード **JAN2027**（月額プラン2週間無料）または **START2027**（年額プラン1ヶ月無料）。 ([JAN2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=JAN2027) / [START2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=START2027))
 - ブラウザ版 Web Pro（Webカメラ録画・Zoom/OBS/Loom上のフローティング表示）：**START2027** で25%オフ自動適用＋7日間無料トライアル（[yapcam.cc/pricing](https://yapcam.cc/pricing)）。
 
 ## Scripts (11)

@@ -5,7 +5,7 @@ Onze scripts prêts à lire face caméra en français naturel pour créateurs Yo
 - [Ouvrir le téléprompteur en français](https://yapcam.cc/teleprompter/fr/scripts-video)
 - [Télécharger les 11 scripts en PDF](https://yapcam.cc/downloads/scripts-video-yapcam.pdf)
 - [Télécharger les 11 scripts en Word (.docx)](https://yapcam.cc/downloads/scripts-video-yapcam.docx)
-- App Store (iPhone, iPad et Mac Apple Silicon) : code **JAN2027** (2 semaines offertes sur le mensuel) ou **START2027** (1 mois offert sur l annuel). ([JAN2027](https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=JAN2027) / [START2027](https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=START2027))
+- App Store (iPhone, iPad et Mac Apple Silicon) : code **JAN2027** (2 semaines offertes sur le mensuel) ou **START2027** (1 mois offert sur l annuel). ([JAN2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=JAN2027) / [START2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=START2027))
 - Web Pro dans le navigateur (enregistrement webcam, fenêtre flottante sur Zoom/OBS/Loom) : -25% appliqués automatiquement avec **START2027** + essai gratuit 7 jours sur [yapcam.cc/pricing](https://yapcam.cc/pricing).
 
 ## Scripts (11)

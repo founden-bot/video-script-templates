@@ -5,7 +5,7 @@ Elf sofort einsatzbereite Sprechskripte auf Deutsch für YouTube-Creator, Kursan
 - [Deutschen Online-Teleprompter öffnen](https://yapcam.cc/teleprompter/de/skripte)
 - [Alle 11 Skripte als PDF herunterladen](https://yapcam.cc/downloads/skripte-yapcam.pdf)
 - [Alle 11 Skripte als Word (.docx) herunterladen](https://yapcam.cc/downloads/skripte-yapcam.docx)
-- App Store (iPhone, iPad & Apple Silicon Mac): Code **JAN2027** (2 Wochen kostenlos im Monatsabo) oder **START2027** (1 Monat kostenlos im Jahresabo). ([JAN2027](https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=JAN2027) / [START2027](https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=START2027))
+- App Store (iPhone, iPad & Apple Silicon Mac): Code **JAN2027** (2 Wochen kostenlos im Monatsabo) oder **START2027** (1 Monat kostenlos im Jahresabo). ([JAN2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=JAN2027) / [START2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=START2027))
 - Web Pro im Browser (Webcam-Aufnahme, schwebender Teleprompter über Zoom/OBS/Loom): 25% Rabatt automatisch mit **START2027** + 7 Tage kostenlos testen unter [yapcam.cc/pricing](https://yapcam.cc/pricing).
 
 ## Scripts (11)

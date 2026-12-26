@@ -16,7 +16,7 @@ Ready-to-read spoken scripts in Spanish, German, French, Portuguese, and Japanes
 | 日本語 (`ja`) | [daihon](https://yapcam.cc/teleprompter/ja/daihon) | [README](multilingual/ja/README.md) · [JSON](multilingual/ja/daihon.json) · [CSV](multilingual/ja/daihon.csv) | [PDF](https://yapcam.cc/downloads/daihon-yapcam.pdf) · [Word](https://yapcam.cc/downloads/daihon-yapcam.docx) |
 
 **January 2027 Creator Offers (active through Jan 31, 2027):**
-- **iPhone, iPad & Apple Silicon Mac (App Store):** [JAN2027](https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=JAN2027) (2 weeks free on Monthly) or [START2027](https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=START2027) (1 month free on Yearly).
+- **iPhone, iPad & Apple Silicon Mac (App Store):** [JAN2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=JAN2027) (2 weeks free on Monthly) or [START2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=START2027) (1 month free on Yearly).
 - **Web Pro on Desktop (Zoom, Meet, Loom & OBS floating window + unlimited webcam takes):** 25% off auto-applied with **START2027** plus a 7-day free trial at [yapcam.cc/pricing](https://yapcam.cc/pricing).
 
 ## Files in this dataset
