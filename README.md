@@ -24,7 +24,7 @@ Ready-to-read spoken scripts in 12 languages (Spanish, German, French, Portugues
 
 **January 2027 Creator Offers (active through Jan 31, 2027):**
 - **iPhone, iPad & Apple Silicon Mac (App Store):** [JAN2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=JAN2027) (2 weeks free on Monthly) or [START2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=START2027) (1 month free on Yearly).
-- **Web Pro on Desktop (Zoom, Meet, Loom & OBS floating window + unlimited webcam takes):** 25% off auto-applied with **START2027** plus a 7-day free trial at [yapcam.cc/pricing](https://yapcam.cc/pricing).
+- **Web Pro on Desktop (Zoom, Meet, Loom & OBS floating window + unlimited webcam takes):** 25% off auto-applied with **START2027** plus a 7-day free trial at [yapcam.cc/pricing](https://yapcam.cc/pricing?utm_source=github&utm_medium=oss&utm_campaign=video_script_templates).
 
 ## Files in this dataset
 
@@ -39,7 +39,7 @@ Ready-to-read spoken scripts in 12 languages (Spanish, German, French, Portugues
 
 - [20 Flagship Video Script Templates Gallery](https://yapcam.cc/templates) (1-click teleprompter & iPhone/iPad handoff)
 - [Free Embeddable Script Timer Widget](https://yapcam.cc/embed) (1-line HTML iframe for creator blogs, courses, and newsletters)
-- [Free Voice-Following Web Teleprompter](https://yapcam.cc/teleprompter)
+- [Free Voice-Following Web Teleprompter](https://yapcam.cc/teleprompter?utm_source=github&utm_medium=oss&utm_campaign=video_script_templates)
 - [Short-Form 60s Hook & Pacing Script Timer](https://yapcam.cc/short-form-script-timer)
 - [SRT, VTT & YouTube Transcript to Teleprompter Converter](https://yapcam.cc/srt-teleprompter)
 - [Teleprompter Camera Eye-Line & Reading-Distance Calculator](https://yapcam.cc/eye-line-calculator)
@@ -127,7 +127,7 @@ Published under **CC BY 4.0** (Attribution 4.0 International). Credit [YapCam](h
 ## Live Creator Tools & Localized Hubs
 
 - [Interactive Script Timer & Smooth-Scroll Pacing Tool (110 to 180 WPM)](https://yapcam.cc/tools/script-timer)
-- [Free Voice-Following Browser Teleprompter](https://yapcam.cc/teleprompter)
+- [Free Voice-Following Browser Teleprompter](https://yapcam.cc/teleprompter?utm_source=github&utm_medium=oss&utm_campaign=video_script_templates)
 - Comparisons: [Elgato Prompter](https://yapcam.cc/compare/elgato) · [Descript Eye Contact](https://yapcam.cc/compare/descript) · [PromptSmart](https://yapcam.cc/compare/promptsmart) · [BIGVU](https://yapcam.cc/compare/bigvu) · [Captions](https://yapcam.cc/compare/captions)
 - Localized App Store Hubs: [Español](https://yapcam.cc/es) · [Italiano](https://yapcam.cc/it) · [Nederlands](https://yapcam.cc/nl) · [Português](https://yapcam.cc/pt) · [Français](https://yapcam.cc/fr)
 
@@ -142,7 +142,7 @@ Updated December 2026 for 2027 YouTube creators, speakers, founders, and online 
 
 - **January 2027 New Year Video Script Pack:** [yapcam.cc/new-year-video-scripts](https://yapcam.cc/new-year-video-scripts) (8 ready-to-read 2027 scripts for first YouTube videos, LinkedIn founder kickoffs, 30-day short-form challenges, Q1 course welcomes, roadmap Looms, sales pitches, and podcasts, anchored to our 391-audiobook 157 WPM reading-aloud study).
 - **Perplexity, ChatGPT, Claude & Gemini to Teleprompter:** [yapcam.cc/assistants](https://yapcam.cc/assistants) | Free zero-auth Streamable HTTP MCP endpoint: `https://yapcam.cc/api/mcp` (`cc.yapcam/teleprompter`, live in the Claude Connectors Directory; custom remote MCP in Perplexity Pro/Max, ChatGPT, Gemini CLI, Cursor, VS Code, and Mistral Le Chat).
-- **Free Voice-Following Browser Teleprompter & OBS Dock:** [yapcam.cc/teleprompter](https://yapcam.cc/teleprompter) (no sign-up, unlimited script length, mirror mode, Document Picture-in-Picture floating window over Zoom/Loom/Meet) and [yapcam.cc/obs-dock](https://yapcam.cc/obs-dock) (free dark-mode OBS Studio Custom Browser Dock in 10 languages).
+- **Free Voice-Following Browser Teleprompter & OBS Dock:** [yapcam.cc/teleprompter](https://yapcam.cc/teleprompter?utm_source=github&utm_medium=oss&utm_campaign=video_script_templates) (no sign-up, unlimited script length, mirror mode, Document Picture-in-Picture floating window over Zoom/Loom/Meet) and [yapcam.cc/obs-dock](https://yapcam.cc/obs-dock?utm_source=github&utm_medium=oss&utm_campaign=video_script_templates) (free dark-mode OBS Studio Custom Browser Dock in 10 languages).
 - **iPhone & iPad 4K Camera App (iOS 26+):** [App Store (YapCam Pro: Voice Teleprompter)](https://apps.apple.com/app/id6809358324) : on-device Follow voice in 33 languages, 4K 60fps, 11 real-time looks, custom `.cube` LUTs, screen Edge light, zero account, zero watermark.
 
 ### Verified 2027 Voice-Activated Teleprompter Comparison (US Pricing, Checked Dec 2026)
@@ -162,7 +162,7 @@ Updated December 2026 for 2027 YouTube creators, speakers, founders, and online 
 - [YapCam for Canva Presentations](https://yapcam.cc/canva) (extract slide text, time speaking duration, and float a voice teleprompter)
 - [YapCam for Raycast (macOS)](https://yapcam.cc/raycast) (time scripts, format notes, and control teleprompters from keyboard shortcuts)
 - [YapCam for Elgato Stream Deck](https://yapcam.cc/stream-deck) (hardware button controls for play, pause, pace, and mirror mode)
-- [Free Floating Teleprompter for Zoom, Meet & OBS](https://yapcam.cc/floating-teleprompter)
+- [Free Floating Teleprompter for Zoom, Meet & OBS](https://yapcam.cc/floating-teleprompter?utm_source=github&utm_medium=oss&utm_campaign=video_script_templates)
 - App Store localized hubs (iPhone, iPad & Apple Silicon Mac): [English](https://yapcam.cc/) · [Español](https://yapcam.cc/es) · [Português](https://yapcam.cc/pt) · [Français](https://yapcam.cc/fr) · [Italiano](https://yapcam.cc/it) · [Nederlands](https://yapcam.cc/nl) · [Deutsch](https://yapcam.cc/de) · [日本語](https://yapcam.cc/ja) · [Tiếng Việt](https://yapcam.cc/vi) · [Bahasa Indonesia](https://yapcam.cc/id) · [한국어](https://yapcam.cc/ko) · [Türkçe](https://yapcam.cc/tr)
 ## One-Tap Apple Shortcuts & Logseq Plugin (2027)
 
