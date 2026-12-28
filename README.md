@@ -3,6 +3,15 @@
 56 spoken-word video script templates written for the ear (short breath-paced sentences, zero filler), maintained by [YapCam](https://yapcam.cc). Every template is free to copy, adapt, or load straight into YapCam's browser or iPhone/iPad voice-following teleprompter.
 
 
+
+## New in v2027.8: Course Instructors, B2B Sales Teams & Localized (DE / JA / ES) Playbooks
+
+Download the ready-to-print PDF playbooks and speaking-pace CSV directly from **[Release v2027.8](https://github.com/founden-bot/video-script-templates/releases/tag/v2027.8)**:
+
+- **Online Course Instructors & Faculty:** Slide Notes to Teleprompter ([yapcam.cc/slide-notes-teleprompter](https://yapcam.cc/slide-notes-teleprompter?utm_source=github&utm_medium=readme&utm_campaign=course_sales_multilingual_2027)) and 5-seat / 15-seat self-serve passes ([yapcam.cc/education](https://yapcam.cc/education?utm_source=github&utm_medium=readme&utm_campaign=course_sales_multilingual_2027)).
+- **B2B Sales, Agencies & Executive Comms Teams:** Floating Zoom/Teams/Loom prompt + async Send-a-Script filming links for up to 20 speakers ([yapcam.cc/teams](https://yapcam.cc/teams?utm_source=github&utm_medium=readme&utm_campaign=course_sales_multilingual_2027)).
+- **Localized Creator Playbooks (EN / DE / JA / ES):** [Deutsch (yapcam.cc/de)](https://yapcam.cc/de?utm_source=github&utm_medium=readme&utm_campaign=course_sales_multilingual_2027) | [日本語 (yapcam.cc/ja)](https://yapcam.cc/ja?utm_source=github&utm_medium=readme&utm_campaign=course_sales_multilingual_2027) | [Español (yapcam.cc/es)](https://yapcam.cc/es?utm_source=github&utm_medium=readme&utm_campaign=course_sales_multilingual_2027).
+
 ## 2027 Multilingual Talking-Head Script Packs (132 Scripts in 12 Languages)
 
 Ready-to-read spoken scripts in 12 languages (Spanish, German, French, Portuguese, Japanese, Italian, Korean, Indonesian, Dutch, Traditional Chinese, Vietnamese, and Turkish) covering YouTube, channel trailers, Shorts/Reels, LinkedIn video, online course lessons, course promos, real estate listing tours, agent intros, B2B cold video outreach, sales follow-ups, and personal intros. Every script opens directly in YapCam with voice-following scrolling, plus printable PDF and editable Word packs:
