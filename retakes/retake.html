@@ -221,7 +221,7 @@ function change(){
  u.search=new URLSearchParams({mode:'record',utm_source:"github",utm_medium:'rehearsal',utm_campaign:'jan27_retake',utm_content:kind});
  if(!unspaced&&wpm>=60&&wpm<=260)u.searchParams.set('wpm',wpm);
  const encoded=btoa(Array.from(new TextEncoder().encode(text),v=>String.fromCharCode(v)).join('')).replaceAll('+','-').replaceAll('/','_').replace(/=+$/,'');
- u.hash=new URLSearchParams({s:encoded,via:'template-retake-'+"github"+'-'+kind,reading:'speed'});
+ u.hash=new URLSearchParams({s:encoded,via:'template-retake-'+"github"+'-'+kind,reading:'speed',...(kind!=='captions'&&text===cue.original.trim()?{sample:'1'}:{})});
  record.href=u.href;
 }
 function select(i){
