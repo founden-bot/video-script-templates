@@ -6,7 +6,7 @@
 
 ## Fix a line after filming
 
-Have five seconds for a replacement sentence? [Practice the cut in Google Colab](https://colab.research.google.com/github/founden-bot/video-script-templates/blob/main/retakes/retake.ipynb) or [get the offline timer and worksheet](retakes/README.md). Work with a video essay, course lesson or sales demo. In VS Code, [the Copilot retake prompt](.github/prompts/retake.prompt.md) helps shorten the line while keeping the facts.
+Have five seconds for a replacement sentence? [Practice the cut in Google Colab](https://colab.research.google.com/github/founden-bot/video-script-templates/blob/main/retakes/retake.ipynb) or [preview the Excel worksheet](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Ffounden-bot%2Fvideo-script-templates%2Fmain%2Fretakes%2Fretake-worksheet.xlsx). You can also [download the offline timer](retakes/README.md). Work with a video essay, course lesson or sales demo. In VS Code, [the Copilot retake prompt](.github/prompts/retake.prompt.md) helps shorten the line while keeping the facts.
 
 ## Rehearse a first take
 
