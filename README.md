@@ -6,7 +6,7 @@
 
 ## Fix a line after filming
 
-[Download the workshop ZIP](https://github.com/founden-bot/video-script-templates/releases/download/v2027.9/one-line-two-takes.zip) for all three exercises, a printable four-page worksheet and a silent screen recording. To shorten a line with Claude, [read the skill](skills/yapcam-retake/SKILL.md) and [get the import ZIP](https://github.com/founden-bot/video-script-templates/releases/download/v2027.9/yapcam-retake.zip).
+[Download the workshop ZIP](https://github.com/founden-bot/video-script-templates/releases/download/v2027.9.1/one-line-two-takes.zip) for all three exercises, a printable four-page worksheet and a silent screen recording. To shorten a line with Claude, [read the skill](skills/yapcam-retake/SKILL.md) and [get the import ZIP](https://github.com/founden-bot/video-script-templates/releases/download/v2027.9.1/yapcam-retake.zip).
 
 Have five seconds for a replacement sentence? [Practice the cut in Google Colab](https://colab.research.google.com/github/founden-bot/video-script-templates/blob/main/retakes/retake.ipynb) or [preview the Excel worksheet](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Ffounden-bot%2Fvideo-script-templates%2Fmain%2Fretakes%2Fretake-worksheet.xlsx). You can also [download the offline timer](retakes/README.md). Work with a video essay, course lesson or sales demo. In VS Code, [the Copilot retake prompt](.github/prompts/retake.prompt.md) helps shorten the line while keeping the facts.
 
