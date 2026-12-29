@@ -9,8 +9,17 @@
 For a YouTube intro, LinkedIn update, course welcome or sales follow-up, [download the filming kit](https://github.com/founden-bot/obs-teleprompter-dock/releases/download/v2.1.0/first-take.zip). It has a ten-day shot list and 16 openings in English, German, Japanese and Spanish. Each includes the link to an editable webcam example.
 
 - **Claude** · [Read the skill](skills/yapcam-first-take/SKILL.md) or [download the ready-to-import ZIP](https://github.com/founden-bot/obs-teleprompter-dock/releases/download/v2.1.0/first-take-skill.zip). Try “Help me open a course on organizing my first audio edit. The learner needs to identify the track with the voice on it.”
-- **Gemini or Perplexity** · Start with a prompt in [English](prompts/en.md), [Deutsch](prompts/de.md), [日本語](prompts/ja.md) or [Español](prompts/es.md). Paste the spoken part of the answer over the sample in the recorder. Press Record when ready.
+- **Gemini** · For recurring rehearsals, copy the [First Take instructions](prompts/Gemini-instructions.txt) into your own Gem. Choose one task to show and a person to show it to.
+- **Paste-in prompts for Gemini or Perplexity** · Start with a prompt in [English](prompts/en.md), [Deutsch](prompts/de.md), [日本語](prompts/ja.md) or [Español](prompts/es.md). Paste the spoken part of the answer over the sample in the recorder. Press Record when ready.
 - **OBS Studio** · The [single-file dock](https://github.com/founden-bot/obs-teleprompter-dock/releases/download/v2.1.0/teleprompter-dock.html) works offline. Open Scripts and select the language and format.
+
+### One example for a remote sales team
+
+A buyer asks how to send a single sheet from a workbook. Record two versions with sample data. Start the first with the buyer’s question. Start the second by showing the finished PDF.
+
+> You asked how to share just one sheet. I opened the January tab, chose Print, then selected Current sheet. Here’s the PDF. Is that the view you want to send your team?
+
+[Rehearse these exact lines in your browser](https://yapcam.cc/teleprompter?mode=record&utm_source=github&utm_medium=sales_demo&utm_campaign=jan27_first_take#s=WW91IGFza2VkIGhvdyB0byBzaGFyZSBqdXN0IG9uZSBzaGVldC4KCkkgb3BlbmVkIHRoZSBKYW51YXJ5IHRhYiwgY2hvc2UgUHJpbnQsIHRoZW4gc2VsZWN0ZWQgQ3VycmVudCBzaGVldC4KCkhlcmXigJlzIHRoZSBQREYuIElzIHRoYXQgdGhlIHZpZXcgeW91IHdhbnQgdG8gc2VuZCB5b3VyIHRlYW0_&l=en-US&via=creators&reading=voice&sample=1). The link includes the public example, so you can practice without uploading a spreadsheet. Ask a teammate which version answers the question sooner. If several people are recording, [see the team options](https://yapcam.cc/teams?utm_source=github&utm_medium=sales_demo&utm_campaign=jan27_first_take#team-passes).
 
 ## New in v2027.8: Course Instructors, B2B Sales Teams & Localized (DE / JA / ES) Playbooks
 
