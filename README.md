@@ -4,6 +4,10 @@
 
 
 
+## Fix a line after filming
+
+Have five seconds for a replacement sentence? [Practice the cut in Google Colab](https://colab.research.google.com/github/founden-bot/video-script-templates/blob/main/retakes/retake.ipynb) or [get the offline timer and worksheet](retakes/README.md). Work with a video essay, course lesson or sales demo. In VS Code, [the Copilot retake prompt](.github/prompts/retake.prompt.md) helps shorten the line while keeping the facts.
+
 ## Rehearse a first take
 
 For a YouTube intro, LinkedIn update, course welcome or sales follow-up, [download the filming kit](https://github.com/founden-bot/obs-teleprompter-dock/releases/download/v2.1.0/first-take.zip). It has a ten-day shot list and 16 openings in English, German, Japanese and Spanish. Each includes the link to an editable webcam example.
