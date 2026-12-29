@@ -4,6 +4,14 @@
 
 
 
+## Rehearse a first take
+
+For a YouTube intro, LinkedIn update, course welcome or sales follow-up, [download the filming kit](https://github.com/founden-bot/obs-teleprompter-dock/releases/download/v2.1.0/first-take.zip). It has a ten-day shot list and 16 openings in English, German, Japanese and Spanish. Each includes the link to an editable webcam example.
+
+- **Claude** · [Read the skill](skills/yapcam-first-take/SKILL.md) or [download the ready-to-import ZIP](https://github.com/founden-bot/obs-teleprompter-dock/releases/download/v2.1.0/first-take-skill.zip). Try “Help me open a course on organizing my first audio edit. The learner needs to identify the track with the voice on it.”
+- **Gemini or Perplexity** · Start with a prompt in [English](prompts/en.md), [Deutsch](prompts/de.md), [日本語](prompts/ja.md) or [Español](prompts/es.md). Paste the spoken part of the answer over the sample in the recorder. Press Record when ready.
+- **OBS Studio** · The [single-file dock](https://github.com/founden-bot/obs-teleprompter-dock/releases/download/v2.1.0/teleprompter-dock.html) works offline. Open Scripts and select the language and format.
+
 ## New in v2027.8: Course Instructors, B2B Sales Teams & Localized (DE / JA / ES) Playbooks
 
 Download the ready-to-print PDF playbooks and speaking-pace CSV directly from **[Release v2027.8](https://github.com/founden-bot/video-script-templates/releases/tag/v2027.8)**:
