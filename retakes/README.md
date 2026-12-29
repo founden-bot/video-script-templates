@@ -17,6 +17,8 @@ Now try the middle sentence as “Tap the window. Take a photo. Now tap the shad
 
 ## Choose a way to practice
 
+[Follow the workshop in Canva](https://www.canva.com/design/DAHfE3UvdCM/l1uvC7QBF1vi4dFV4Y6LjQ/view). Each of the first three pages opens a retake in the browser recorder. Use the last page to time your own line.
+
 [Download the workshop ZIP](https://github.com/founden-bot/video-script-templates/releases/download/v2027.9/one-line-two-takes.zip) for all three exercises, a printable four-page worksheet and a silent screen recording. To shorten a line with Claude, [read the skill](../skills/yapcam-retake/SKILL.md) and [get the import ZIP](https://github.com/founden-bot/video-script-templates/releases/download/v2027.9/yapcam-retake.zip).
 
 [Print the four workshop pages](https://github.com/founden-bot/video-script-templates/releases/download/v2027.9/retake-workshop.pdf) for a class or a team practice session.
