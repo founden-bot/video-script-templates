@@ -17,6 +17,10 @@ Now try the middle sentence as “Tap the window. Take a photo. Now tap the shad
 
 ## Choose a way to practice
 
+[Download the workshop ZIP](https://github.com/founden-bot/video-script-templates/releases/download/v2027.9/one-line-two-takes.zip) for all three exercises, a printable four-page worksheet and a silent screen recording. To shorten a line with Claude, [read the skill](../skills/yapcam-retake/SKILL.md) and [get the import ZIP](https://github.com/founden-bot/video-script-templates/releases/download/v2027.9/yapcam-retake.zip).
+
+[Print the four workshop pages](https://github.com/founden-bot/video-script-templates/releases/download/v2027.9/retake-workshop.pdf) for a class or a team practice session.
+
 - [Open the Google Colab exercise](https://colab.research.google.com/github/founden-bot/video-script-templates/blob/main/retakes/retake.ipynb). The three examples open in a recorder without running code. The optional Python cells check a replacement line and export its timestamped cue.
 - [Preview all three tabs in Excel for the web](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Ffounden-bot%2Fvideo-script-templates%2Fmain%2Fretakes%2Fretake-worksheet.xlsx) or [download the worksheet](https://raw.githubusercontent.com/founden-bot/video-script-templates/main/retakes/retake-worksheet.xlsx). Use a separate tab for a video essay, a course lesson or a sales demo. Edit the blue cells in a private copy. The links open the original examples.
 - [Save the offline rehearsal tool](https://raw.githubusercontent.com/founden-bot/video-script-templates/main/retakes/retake.html) as `retake.html`. If source text appears, use Save As. Open the file in a browser. Choose a sample or load an SRT, WebVTT or Whisper JSON file with timed segments. Pick a line, edit it and start the timer. **Save cue** keeps the original in and out points. Save before switching files or examples.
