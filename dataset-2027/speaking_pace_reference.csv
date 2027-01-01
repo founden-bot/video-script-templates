@@ -1,0 +1,8 @@
+target_label,target_seconds,calm_135wpm_words,natural_median_157wpm_words,brisk_170wpm_words,use_case
+30 seconds,30,68,79,85,"Short hook, ad opener, elevator intro"
+60 seconds,60,135,157,170,"YouTube Short, Reel, TikTok, investor pitch"
+90 seconds,90,203,236,255,"LinkedIn founder update, client check-in, prospect intro"
+2 minutes,120,270,314,340,"Proposal walkthrough, recruiting outreach, product demo"
+3 minutes,180,405,471,510,"Coaching Q&A, mini-lesson, case study"
+5 minutes,300,675,785,850,"Course module, deep tutorial, quarterly review"
+10 minutes,600,1350,1570,1700,"Long-form YouTube talking-head video"
