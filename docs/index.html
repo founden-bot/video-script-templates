@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video Script Pacing & Voice Teleprompter Prep | YapCam</title>
+<style>
+  :root { --bg:#ffffff; --surface:#f7f8fa; --border:#e2e6ee; --ink:#141821; --muted:#525c70; --accent:#1856d6; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; }
+  .wrap { max-width:920px; margin:0 auto; padding:28px 20px 48px; }
+  h1 { font-size:1.75rem; margin:0 0 8px; letter-spacing:-0.02em; }
+  .sub { color:var(--muted); margin:0 0 20px; font-size:0.98rem; }
+  .presets { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+  .presets button { background:var(--surface); border:1px solid var(--border); border-radius:999px; padding:7px 14px; font-size:0.86rem; cursor:pointer; color:var(--ink); }
+  .presets button:hover { border-color:var(--accent); }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+  @media (max-width:740px) { .grid { grid-template-columns:1fr; } }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:16px; }
+  label { display:block; font-weight:600; font-size:0.88rem; margin-bottom:6px; }
+  textarea { width:100%; min-height:220px; border:1px solid var(--border); border-radius:10px; padding:12px; font-size:0.95rem; font-family:inherit; resize:vertical; background:#fff; color:var(--ink); }
+  .controls { display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-top:12px; font-size:0.88rem; color:var(--muted); }
+  input[type=range] { width:140px; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-bottom:14px; }
+  .stat { background:#fff; border:1px solid var(--border); border-radius:10px; padding:10px 12px; }
+  .stat .k { font-size:0.75rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.04em; }
+  .stat .v { font-size:1.25rem; font-weight:700; margin-top:2px; }
+  .out { background:#11151d; color:#f3f6fc; border-radius:10px; padding:14px; min-height:170px; max-height:260px; overflow:auto; font-size:1rem; line-height:1.7; white-space:pre-wrap; }
+  .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; padding:10px 16px; border-radius:10px; font-weight:600; font-size:0.92rem; text-decoration:none; cursor:pointer; border:1px solid transparent; }
+  .btn-primary { background:var(--accent); color:#fff; }
+  .btn-secondary { background:#fff; color:var(--ink); border-color:var(--border); }
+  .foot { margin-top:24px; padding-top:18px; border-top:1px solid var(--border); font-size:0.88rem; color:var(--muted); }
+  .foot a { color:var(--accent); }
+  code { background:#eef1f6; padding:2px 6px; border-radius:5px; font-size:0.84rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Video Script Pacing &amp; Voice Teleprompter Prep</h1>
+  <p class="sub">Paste a YouTube intro, video podcast ad read, Loom sales walkthrough, or online-course lesson. Time it against real camera pace (130-160 WPM), split it into eye-line cue lines, and open it in a free voice-following browser teleprompter.</p>
+
+  <div class="presets">
+    <button type="button" data-preset="youtube">YouTube Hook &amp; Intro (45s)</button>
+    <button type="button" data-preset="podcast">Video Podcast Cold Open &amp; Sponsor (60s)</button>
+    <button type="button" data-preset="loom">Loom / Sales Demo Walkthrough (75s)</button>
+    <button type="button" data-preset="course">Online Course Module Lesson (90s)</button>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <label for="script">Your draft script</label>
+      <textarea id="script"></textarea>
+      <div class="controls">
+        <span>Target pace: <strong id="wpmVal">145</strong> WPM</span>
+        <input id="wpm" type="range" min="110" max="185" value="145">
+        <span>Max words/line: <strong id="cplVal">9</strong></span>
+        <input id="cpl" type="range" min="5" max="14" value="9">
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="stats">
+        <div class="stat"><div class="k">Words</div><div class="v" id="sWords">0</div></div>
+        <div class="stat"><div class="k">Spoken Time</div><div class="v" id="sTime">0:00</div></div>
+        <div class="stat"><div class="k">Cue Lines</div><div class="v" id="sLines">0</div></div>
+      </div>
+      <label>Breath-paced teleprompter preview</label>
+      <div class="out" id="preview"></div>
+      <div class="actions">
+        <a id="launchLink" class="btn btn-primary" target="_blank" rel="noopener">Start Voice Teleprompter Free</a>
+        <a class="btn btn-secondary" href="https://yapcam.cc/pricing?utm_source=github_pages&utm_medium=tool&utm_campaign=jan2027_creator" target="_blank" rel="noopener">Web Pro (7-Day Free Trial)</a>
+        <a class="btn btn-secondary" href="https://apps.apple.com/app/id6751797635?pt=128172579&ct=github_pages_jan27&mt=8" target="_blank" rel="noopener">iPhone &amp; iPad App</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <strong>Using Claude, Perplexity, Gemini, or Cursor?</strong> Connect YapCam's zero-auth Remote MCP server at <code>https://yapcam.cc/api/mcp</code> (11 tools: send scripts, time spoken delivery, format cues, clean SRT/VTT). Setup snippets at <a href="https://yapcam.cc/assistants?utm_source=github_pages&utm_medium=tool&utm_campaign=jan2027_creator" target="_blank" rel="noopener">yapcam.cc/assistants</a>.
+    New Year code <code>START2027</code> gives 25% off Web Pro, or <code>TEAM2027</code> for 5-seat and 15-seat educator/creator team passes.
+  </div>
+</div>
+
+<script>
+const PRESETS = {
+  youtube: "Most creators lose half their viewers in the first twenty seconds because they look off to the side at messy notes. Today I am showing the exact three-step setup I use in 2027 to record crisp talking-head takes in one pass without buying hardware. Step one: format your script into nine-word breath lines so your eyes never scan wide across the monitor. Step two: dock the text right below your webcam lens. Step three: let your voice drive the scroll speed so natural pauses never throw you off.",
+  podcast: "Welcome back to the show. Before we dive into today's conversation with our guest, a quick word on how we keep our weekly video episodes on schedule without spending Sunday night editing out stumbles. We keep our intro, sponsor copy, and key transition questions right below the lens in a voice-following browser teleprompter. When I pause to laugh or riff, the script waits automatically. Hit subscribe, and let's jump straight into episode forty-two.",
+  loom: "Hi team, I recorded this quick ninety-second walkthrough so we can skip a thirty-minute status call. On screen you are seeing our Q1 rollout timeline and the two decisions we need before Friday. First, onboarding takes under five minutes with zero install required for new reps. Second, every objection reply is timed for sixty seconds so outreach clips stay punchy. Drop your pick in the thread below and I will lock the schedule today.",
+  course: "Welcome to Module One, Lesson Two. By the end of this three-minute walkthrough, you will know how to structure a repeatable weekly lesson so students finish what they start. Keep each concept focused on one concrete outcome, show the real screen or worksheet immediately, and end with a two-minute practice prompt. Pause the video here, open the linked worksheet, and I will meet you in Lesson Three."
+};
+
+const scriptEl = document.getElementById("script");
+const wpmEl = document.getElementById("wpm");
+const cplEl = document.getElementById("cpl");
+const wpmVal = document.getElementById("wpmVal");
+const cplVal = document.getElementById("cplVal");
+const sWords = document.getElementById("sWords");
+const sTime = document.getElementById("sTime");
+const sLines = document.getElementById("sLines");
+const preview = document.getElementById("preview");
+const launchLink = document.getElementById("launchLink");
+
+function formatCueLines(text, maxWords) {
+  const sentences = text.trim().replace(/\s+/g, " ").split(/(?<=[.!?])\s+/).filter(Boolean);
+  const out = [];
+  for (const s of sentences) {
+    const words = s.split(/\s+/);
+    for (let i = 0; i < words.length; i += maxWords) {
+      out.push(words.slice(i, i + maxWords).join(" "));
+    }
+    out.push("");
+  }
+  return out.join("
+").trim();
+}
+
+function update() {
+  const text = scriptEl.value.trim();
+  const wpm = Number(wpmEl.value);
+  const maxW = Number(cplEl.value);
+  wpmVal.textContent = wpm;
+  cplVal.textContent = maxW;
+  const words = text ? text.split(/\s+/).filter(Boolean).length : 0;
+  const secs = Math.round((words / wpm) * 60);
+  const mins = Math.floor(secs / 60);
+  const rem = secs % 60;
+  const formatted = text ? formatCueLines(text, maxW) : "";
+  const lines = formatted ? formatted.split("
+").filter(l => l.trim()).length : 0;
+  sWords.textContent = words;
+  sTime.textContent = `${mins}:${String(rem).padStart(2, "0")}`;
+  sLines.textContent = lines;
+  preview.textContent = formatted || "Paste a script on the left to preview breath-paced lines.";
+  const params = new URLSearchParams({
+    autostart: "1",
+    utm_source: "huggingface",
+    utm_medium: "space",
+    utm_campaign: "jan2027_creator",
+  });
+  if (formatted) params.set("script", formatted.slice(0, 1400));
+  launchLink.href = `https://yapcam.cc/teleprompter?${params.toString()}`;
+}
+
+document.querySelectorAll("[data-preset]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    scriptEl.value = PRESETS[btn.dataset.preset] || "";
+    update();
+  });
+});
+scriptEl.addEventListener("input", update);
+wpmEl.addEventListener("input", update);
+cplEl.addEventListener("input", update);
+scriptEl.value = PRESETS.youtube;
+update();
+</script>
+</body>
+</html>
