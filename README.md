@@ -4,6 +4,11 @@
 
 
 
+
+## Live Interactive Script Pacing & Teleprompter Prep Tool (2027)
+
+Use the free browser tool directly at **[founden-bot.github.io/video-script-templates](https://founden-bot.github.io/video-script-templates/)** to time YouTube intros, video podcast sponsor reads, Loom sales walkthroughs, and online-course lessons, format breath-paced cue lines, and launch straight into [YapCam free voice-following browser teleprompter](https://yapcam.cc/teleprompter?autostart=1&utm_source=github&utm_medium=readme&utm_campaign=jan2027_creator). Structured 12-template dataset: [`templates/jan2027-creator-pack.jsonl`](./templates/jan2027-creator-pack.jsonl).
+
 ## Fix a line after filming
 
 [Rehearse a retake](https://yapcam.itch.io/rehearse-a-retake) in your browser. Pick a tutorial, sales demo, video essay or devlog. Try a shorter line against the original clock and save the subtitle.
