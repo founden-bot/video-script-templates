@@ -1,0 +1,589 @@
+{
+  "schema_version": "2027-01-02",
+  "publisher": "YapCam (O-mega Enterprise, Inc.)",
+  "homepage": "https://yapcam.cc",
+  "suite_page": "https://yapcam.cc/apps",
+  "pricing_page": "https://yapcam.cc/pricing",
+  "llms_txt": "https://yapcam.cc/llms.txt",
+  "mcp_zero_auth_endpoint": "https://yapcam.cc/api/mcp",
+  "mcp_oauth_endpoint": "https://yapcam.cc/api/mcp/connect",
+  "total_live_ios_apps": 37,
+  "one_pro_shared_companion_apps": 32,
+  "newly_launched_jan_2027_apps": 13,
+  "ios_offer_code": {
+    "code": "START2027",
+    "benefit": "1 month free on Yearly Pro for new subscribers (through 2027-02-28)",
+    "yearly_trial": "7-day free trial in 175 App Store territories"
+  },
+  "web_pro_pricing": {
+    "free_tier": "Zero sign-in, zero watermark, 15 min/week Follow voice, 3 free webcam or floating sessions/week, unlimited fixed-speed scroll",
+    "plans_usd": {
+      "monthly": 5.99,
+      "annual": 19.0,
+      "lifetime": 49.0,
+      "voice_once": 9.99,
+      "team_5_annual": 69.0,
+      "team_15_annual": 149.0
+    },
+    "promo_code": "START2027 (25% off first payment through 2027-01-31)"
+  },
+  "apps": [
+    {
+      "name": "YapCam",
+      "app_store_id": "6809358324",
+      "subtitle": "Voice-following teleprompter and 4K camera",
+      "category": "Record",
+      "web_url": "https://yapcam.cc/teleprompter",
+      "app_store_url": "https://apps.apple.com/app/id6809358324",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad",
+        "Apple Silicon Mac",
+        "Web Browser"
+      ]
+    },
+    {
+      "name": "Yapsteady",
+      "app_store_id": "6852172370",
+      "subtitle": "Fix shaky video on-device",
+      "category": "Polish",
+      "web_url": "https://yapcam.cc/stabilize-video",
+      "app_store_url": "https://apps.apple.com/app/id6852172370",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yaptwin",
+      "app_store_id": "6852051515",
+      "subtitle": "Dual cam: film both at once",
+      "category": "Record",
+      "web_url": "https://yapcam.cc/dual-camera",
+      "app_store_url": "https://apps.apple.com/app/id6852051515",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yaptitle",
+      "app_store_id": "6852001741",
+      "subtitle": "Add subtitles to your videos",
+      "category": "Captions",
+      "web_url": "https://yapcam.cc/captions",
+      "app_store_url": "https://apps.apple.com/app/id6852001741",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapclear",
+      "app_store_id": "6852102180",
+      "subtitle": "Clean audio in any video",
+      "category": "Audio",
+      "web_url": "https://yapcam.cc",
+      "app_store_url": "https://apps.apple.com/app/id6852102180",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapspeed",
+      "app_store_id": "6852228086",
+      "subtitle": "Slow Motion & Fast Timelapse",
+      "category": "Edit & Format",
+      "web_url": "https://yapcam.cc/video-speed",
+      "app_store_url": "https://apps.apple.com/app/id6852228086",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapaudio",
+      "app_store_id": "6852211420",
+      "subtitle": "Video to M4A, WAV & Lossless",
+      "category": "Audio",
+      "web_url": "https://yapcam.cc/extract-audio",
+      "app_store_url": "https://apps.apple.com/app/id6852211420",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapjoin",
+      "app_store_id": "6852234779",
+      "subtitle": "Join & Combine Clips Offline",
+      "category": "Edit & Format",
+      "web_url": "https://yapcam.cc/merge-videos",
+      "app_store_url": "https://apps.apple.com/app/id6852234779",
+      "one_pro_family": false,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapmask",
+      "app_store_id": "6852159470",
+      "subtitle": "Remove & change BG on-device",
+      "category": "Polish",
+      "web_url": "https://yapcam.cc/remove-video-background",
+      "app_store_url": "https://apps.apple.com/app/id6852159470",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapscribe",
+      "app_store_id": "6852201720",
+      "subtitle": "Video & Audio to Text Offline",
+      "category": "Captions",
+      "web_url": "https://yapcam.cc/transcribe-video",
+      "app_store_url": "https://apps.apple.com/app/id6852201720",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapshrink",
+      "app_store_id": "6852191596",
+      "subtitle": "Shrink video size on-device",
+      "category": "Edit & Format",
+      "web_url": "https://yapcam.cc/compress-video",
+      "app_store_url": "https://apps.apple.com/app/id6852191596",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapcrop",
+      "app_store_id": "6852242580",
+      "subtitle": "Rotate, Flip & Resize Offline",
+      "category": "Edit & Format",
+      "web_url": "https://yapcam.cc/crop-video",
+      "app_store_url": "https://apps.apple.com/app/id6852242580",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapgif",
+      "app_store_id": "6852264718",
+      "subtitle": "Loop, Bounce & Reverse Offline",
+      "category": "Edit & Format",
+      "web_url": "https://yapcam.cc/video-to-gif",
+      "app_store_url": "https://apps.apple.com/app/id6852264718",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapmark",
+      "app_store_id": "6852273182",
+      "subtitle": "Add text, logo & tiled stamps",
+      "category": "Polish",
+      "web_url": "https://yapcam.cc/watermark-video",
+      "app_store_url": "https://apps.apple.com/app/id6852273182",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapcut",
+      "app_store_id": "6852285522",
+      "subtitle": "Auto cut pauses & jump cuts",
+      "category": "Audio",
+      "web_url": "https://yapcam.cc/remove-silence",
+      "app_store_url": "https://apps.apple.com/app/id6852285522",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapframe",
+      "app_store_id": "6852292957",
+      "subtitle": "Save 4K frames & thumbnails",
+      "category": "Edit & Format",
+      "web_url": "https://yapcam.cc/video-to-photo",
+      "app_store_url": "https://apps.apple.com/app/id6852292957",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapboost",
+      "app_store_id": "6852298586",
+      "subtitle": "Make Quiet Videos Louder +24dB",
+      "category": "Audio",
+      "web_url": "https://yapcam.cc/boost-video-volume",
+      "app_store_url": "https://apps.apple.com/app/id6852298586",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yaprewind",
+      "app_store_id": "6852303819",
+      "subtitle": "Play Video Backwards & Loop",
+      "category": "Edit & Format",
+      "web_url": "https://yapcam.cc/reverse-video",
+      "app_store_url": "https://apps.apple.com/app/id6852303819",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapmix",
+      "app_store_id": "6852318373",
+      "subtitle": "Audio Mixer & Replace Sound",
+      "category": "Audio",
+      "web_url": "https://yapcam.cc/add-music-to-video",
+      "app_store_url": "https://apps.apple.com/app/id6852318373",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapgrid",
+      "app_store_id": "6852311746",
+      "subtitle": "Side by Side & Video Collage",
+      "category": "Edit & Format",
+      "web_url": "https://yapcam.cc/split-screen-video",
+      "app_store_url": "https://apps.apple.com/app/id6852311746",
+      "one_pro_family": false,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapslide",
+      "app_store_id": "6852325832",
+      "subtitle": "Slideshow Maker with Music",
+      "category": "Edit & Format",
+      "web_url": "https://yapcam.cc/photo-to-video",
+      "app_store_url": "https://apps.apple.com/app/id6852325832",
+      "one_pro_family": false,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yaptone",
+      "app_store_id": "6852337503",
+      "subtitle": "Brighten, Filters & Grading",
+      "category": "Polish",
+      "web_url": "https://yapcam.cc/video-color-grading",
+      "app_store_url": "https://apps.apple.com/app/id6852337503",
+      "one_pro_family": false,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yaptrim",
+      "app_store_id": "6852252003",
+      "subtitle": "Cut Edges & Middle Offline",
+      "category": "Edit & Format",
+      "web_url": "https://yapcam.cc/trim-video",
+      "app_store_url": "https://apps.apple.com/app/id6852252003",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapblur",
+      "app_store_id": "6852143718",
+      "subtitle": "Auto face track, mosaic, photo",
+      "category": "Polish",
+      "web_url": "https://yapcam.cc/blur-video",
+      "app_store_url": "https://apps.apple.com/app/id6852143718",
+      "one_pro_family": true,
+      "launched_jan_2027": false,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapscene",
+      "app_store_id": "6853919642",
+      "subtitle": "Line learner & scene partner",
+      "category": "Record",
+      "web_url": "https://yapcam.cc/self-tape",
+      "app_store_url": "https://apps.apple.com/app/id6853919642",
+      "one_pro_family": true,
+      "launched_jan_2027": true,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapconv",
+      "app_store_id": "6854022592",
+      "subtitle": "Convert video & fix HDR",
+      "category": "Edit & Format",
+      "web_url": "https://yapcam.cc/mov-to-mp4",
+      "app_store_url": "https://apps.apple.com/app/id6854022592",
+      "one_pro_family": true,
+      "launched_jan_2027": true,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapvoice",
+      "app_store_id": "6854039894",
+      "subtitle": "Record voiceover & narration",
+      "category": "Audio",
+      "web_url": "https://yapcam.cc/voiceover-video",
+      "app_store_url": "https://apps.apple.com/app/id6854039894",
+      "one_pro_family": true,
+      "launched_jan_2027": true,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yaptext",
+      "app_store_id": "6854052754",
+      "subtitle": "Timed titles, hooks & callouts",
+      "category": "Captions",
+      "web_url": "https://yapcam.cc/add-text-to-video",
+      "app_store_url": "https://apps.apple.com/app/id6854052754",
+      "one_pro_family": true,
+      "launched_jan_2027": true,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yaploop",
+      "app_store_id": "6854082633",
+      "subtitle": "Repeat, Bounce & Crossfade",
+      "category": "Edit & Format",
+      "web_url": "https://yapcam.cc/loop-video",
+      "app_store_url": "https://apps.apple.com/app/id6854082633",
+      "one_pro_family": true,
+      "launched_jan_2027": true,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapflip",
+      "app_store_id": "6854103086",
+      "subtitle": "Mirror, Turn 90\u00b0 & Straighten",
+      "category": "Edit & Format",
+      "web_url": "https://yapcam.cc/rotate-video",
+      "app_store_url": "https://apps.apple.com/app/id6854103086",
+      "one_pro_family": true,
+      "launched_jan_2027": true,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yaplive",
+      "app_store_id": "6854112553",
+      "subtitle": "Live Wallpaper & MP4 Converter",
+      "category": "Edit & Format",
+      "web_url": "https://yapcam.cc/live-photo-to-video",
+      "app_store_url": "https://apps.apple.com/app/id6854112553",
+      "one_pro_family": true,
+      "launched_jan_2027": true,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapmute",
+      "app_store_id": "6854167015",
+      "subtitle": "Remove Audio & Silence Clips",
+      "category": "Audio",
+      "web_url": "https://yapcam.cc/mute-video",
+      "app_store_url": "https://apps.apple.com/app/id6854167015",
+      "one_pro_family": true,
+      "launched_jan_2027": true,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapfit",
+      "app_store_id": "6854178567",
+      "subtitle": "No Crop 9:16, 1:1 & 16:9 Fit",
+      "category": "Edit & Format",
+      "web_url": "https://yapcam.cc/resize-video",
+      "app_store_url": "https://apps.apple.com/app/id6854178567",
+      "one_pro_family": true,
+      "launched_jan_2027": true,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapsplit",
+      "app_store_id": "6854219049",
+      "subtitle": "Cut Clips Into Equal Parts",
+      "category": "Edit & Format",
+      "web_url": "https://yapcam.cc/split-video",
+      "app_store_url": "https://apps.apple.com/app/id6854219049",
+      "one_pro_family": true,
+      "launched_jan_2027": true,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yappip",
+      "app_store_id": "6854221609",
+      "subtitle": "Video Over Video & Reactions",
+      "category": "Edit & Format",
+      "web_url": "https://yapcam.cc/picture-in-picture-video",
+      "app_store_url": "https://apps.apple.com/app/id6854221609",
+      "one_pro_family": true,
+      "launched_jan_2027": true,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapsharp",
+      "app_store_id": "6854305177",
+      "subtitle": "Sharpen, Denoise & 4K Upscale",
+      "category": "Polish",
+      "web_url": "https://yapcam.cc/enhance-video",
+      "app_store_url": "https://apps.apple.com/app/id6854305177",
+      "one_pro_family": true,
+      "launched_jan_2027": true,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    },
+    {
+      "name": "Yapsub",
+      "app_store_id": "6854319950",
+      "subtitle": "Burn SRT & VTT Into Video",
+      "category": "Captions",
+      "web_url": "https://yapcam.cc/add-subtitles-to-video",
+      "app_store_url": "https://apps.apple.com/app/id6854319950",
+      "one_pro_family": true,
+      "launched_jan_2027": true,
+      "on_device_private": true,
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ]
+    }
+  ]
+}
