@@ -110,8 +110,7 @@ function formatCueLines(text, maxWords) {
     }
     out.push("");
   }
-  return out.join("
-").trim();
+  return out.join("\n").trim();
 }
 
 function update() {
@@ -125,8 +124,7 @@ function update() {
   const mins = Math.floor(secs / 60);
   const rem = secs % 60;
   const formatted = text ? formatCueLines(text, maxW) : "";
-  const lines = formatted ? formatted.split("
-").filter(l => l.trim()).length : 0;
+  const lines = formatted ? formatted.split("\n").filter(l => l.trim()).length : 0;
   sWords.textContent = words;
   sTime.textContent = `${mins}:${String(rem).padStart(2, "0")}`;
   sLines.textContent = lines;
